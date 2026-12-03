@@ -5,6 +5,32 @@ Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and dr
 
 Last update: **2026-12-03** · 10 tables · License: **CC BY 4.0**
 
+## Quick start
+
+Python with pandas, reading straight from GitHub:
+
+```python
+import pandas as pd
+base = "https://raw.githubusercontent.com/nightlydata-official/afl-analytics-open-data/main/data/"
+df = pd.read_csv(base + "elo.csv")
+```
+
+Hugging Face `datasets` (each table is a config):
+
+```python
+from datasets import load_dataset
+ds = load_dataset("nightlydata/afl-analytics-open-data", "elo")
+```
+
+## Where to get it
+
+- GitHub: https://github.com/nightlydata-official/afl-analytics-open-data
+- Hugging Face: https://huggingface.co/datasets/nightlydata/afl-analytics-open-data
+- Kaggle: https://www.kaggle.com/datasets/nightlydata/afl-analytics-open-data
+- Zenodo (monthly versions with a DOI): https://doi.org/10.5281/zenodo.24786108
+- Live JSON API: https://speccynightly.com/api/open
+- Column types and descriptions: `datapackage.json`
+
 ## Tables
 
 ### elo
@@ -85,6 +111,17 @@ DOI: [10.5281/zenodo.24786108](https://doi.org/10.5281/zenodo.24786108) (Zenodo,
 
 You are free to use, share and adapt the data, including commercially, as long as you credit Speccy Nightly with a link to https://speccynightly.com.
 Full terms: https://speccynightly.com/data-license
+
+```bibtex
+@dataset{afl_analytics_open_data,
+  title     = {AFL Analytics Open Data (Speccy Nightly)},
+  author    = {Speccy Nightly},
+  year      = {2026},
+  publisher = {Zenodo},
+  url       = {https://speccynightly.com/data-license},
+  doi       = {10.5281/zenodo.24786108}
+}
+```
 
 ## Notes
 
