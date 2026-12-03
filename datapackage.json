@@ -3,7 +3,7 @@
  "title": "AFL Analytics Open Data (Speccy Nightly)",
  "description": "Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated weekly from https://speccynightly.com.",
  "version": "2026.12.03",
- "created": "2026-12-03T14:21:38.610Z",
+ "created": "2026-12-03T14:49:22.778Z",
  "homepage": "https://speccynightly.com/data-license",
  "licenses": [
   {
@@ -44,18 +44,22 @@
     "fields": [
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "elo",
+      "description": "Elo rating",
       "type": "number"
      },
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      }
     ]
@@ -72,38 +76,47 @@
     "fields": [
      {
       "name": "match_id",
+      "description": "Match identifier",
       "type": "integer"
      },
      {
       "name": "round",
+      "description": "Round",
       "type": "integer"
      },
      {
       "name": "start_utc",
+      "description": "Start (UTC)",
       "type": "string"
      },
      {
       "name": "home",
+      "description": "Home team",
       "type": "string"
      },
      {
       "name": "away",
+      "description": "Away team",
       "type": "string"
      },
      {
       "name": "venue",
+      "description": "Venue (ground or arena)",
       "type": "string"
      },
      {
       "name": "home_win_prob",
+      "description": "Home win probability",
       "type": "number"
      },
      {
       "name": "expected_margin",
+      "description": "Expected margin",
       "type": "number"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      }
     ]
@@ -120,46 +133,57 @@
     "fields": [
      {
       "name": "match_id",
+      "description": "Match identifier",
       "type": "integer"
      },
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "round",
+      "description": "Round",
       "type": "integer"
      },
      {
       "name": "home",
+      "description": "Home team",
       "type": "string"
      },
      {
       "name": "away",
+      "description": "Away team",
       "type": "string"
      },
      {
       "name": "home_win_prob",
+      "description": "Home win probability",
       "type": "number"
      },
      {
       "name": "expected_margin",
+      "description": "Expected margin",
       "type": "number"
      },
      {
       "name": "tip",
+      "description": "Team the model tipped to win",
       "type": "string"
      },
      {
       "name": "home_score",
+      "description": "Home score",
       "type": "integer"
      },
      {
       "name": "away_score",
+      "description": "Away score",
       "type": "integer"
      },
      {
       "name": "correct",
+      "description": "1 if the model's pick was right, 0 if wrong, 0.5 for a draw",
       "type": "number"
      }
     ]
@@ -176,34 +200,42 @@
     "fields": [
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "round",
+      "description": "Round",
       "type": "integer"
      },
      {
       "name": "after",
+      "description": "After",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "flag",
+      "description": "Flag",
       "type": "number"
      },
      {
       "name": "top4",
+      "description": "Top 4",
       "type": "number"
      },
      {
       "name": "top8",
+      "description": "Top 8",
       "type": "number"
      },
      {
       "name": "ladder_pos",
+      "description": "Ladder position",
       "type": "integer"
      }
     ]
@@ -220,42 +252,52 @@
     "fields": [
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "player_id",
+      "description": "Player identifier",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "predicted_votes",
+      "description": "Predicted votes",
       "type": "number"
      },
      {
       "name": "real_votes",
+      "description": "Real votes",
       "type": "integer"
      },
      {
       "name": "p_three_votes_sum",
+      "description": "Probability three votes sum",
       "type": "number"
      },
      {
       "name": "likely_three_vote_games",
+      "description": "Likely three vote games",
       "type": "integer"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      }
     ]
@@ -272,38 +314,47 @@
     "fields": [
      {
       "name": "season",
+      "description": "Season (year the season starts or is played)",
       "type": "integer"
      },
      {
       "name": "predicted_winner",
+      "description": "Predicted winner",
       "type": "string"
      },
      {
       "name": "predicted_votes",
+      "description": "Predicted votes",
       "type": "number"
      },
      {
       "name": "real_winner",
+      "description": "Real winner",
       "type": "string"
      },
      {
       "name": "real_votes",
+      "description": "Real votes",
       "type": "integer"
      },
      {
       "name": "real_winner_rank_in_prediction",
+      "description": "Real winner rank in prediction",
       "type": "integer"
      },
      {
       "name": "top10_overlap",
+      "description": "Top 10 overlap",
       "type": "integer"
      },
      {
       "name": "three_vote_hit_rate",
+      "description": "Three vote hit rate",
       "type": "number"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      }
     ]
@@ -320,18 +371,22 @@
     "fields": [
      {
       "name": "pick",
+      "description": "Pick",
       "type": "integer"
      },
      {
       "name": "expected_games_5y",
+      "description": "Expected games 5y",
       "type": "number"
      },
      {
       "name": "raw_mean_games_5y",
+      "description": "Raw mean games 5y",
       "type": "number"
      },
      {
       "name": "sample",
+      "description": "Sample",
       "type": "integer"
      }
     ]
@@ -348,26 +403,32 @@
     "fields": [
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "picks",
+      "description": "Picks",
       "type": "integer"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "expected_games",
+      "description": "Expected games",
       "type": "number"
      },
      {
       "name": "return_pct",
+      "description": "Return percentage",
       "type": "number"
      }
     ]
@@ -384,42 +445,52 @@
     "fields": [
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "venue",
+      "description": "Venue (ground or arena)",
       "type": "string"
      },
      {
       "name": "city",
+      "description": "City",
       "type": "string"
      },
      {
       "name": "games",
+      "description": "Games",
       "type": "integer"
      },
      {
       "name": "wins",
+      "description": "Wins",
       "type": "integer"
      },
      {
       "name": "draws",
+      "description": "Draws",
       "type": "integer"
      },
      {
       "name": "losses",
+      "description": "Losses",
       "type": "integer"
      },
      {
       "name": "win_pct",
+      "description": "Win percentage",
       "type": "number"
      },
      {
       "name": "points_for",
+      "description": "Points for",
       "type": "integer"
      },
      {
       "name": "points_against",
+      "description": "Points against",
       "type": "integer"
      }
     ]
@@ -436,42 +507,52 @@
     "fields": [
      {
       "name": "player_id",
+      "description": "Player identifier",
       "type": "string"
      },
      {
       "name": "name",
+      "description": "Name",
       "type": "string"
      },
      {
       "name": "team",
+      "description": "Team (abbreviation or name)",
       "type": "string"
      },
      {
       "name": "stat",
+      "description": "Stat",
       "type": "string"
      },
      {
       "name": "career",
+      "description": "Career",
       "type": "integer"
      },
      {
       "name": "target",
+      "description": "Target",
       "type": "integer"
      },
      {
       "name": "to_go",
+      "description": "To go",
       "type": "integer"
      },
      {
       "name": "season_pace_per_game",
+      "description": "Season pace per game",
       "type": "number"
      },
      {
       "name": "games_to_go",
+      "description": "Games to go",
       "type": "integer"
      },
      {
       "name": "url",
+      "description": "Page with more detail on the source site",
       "type": "string"
      }
     ]
