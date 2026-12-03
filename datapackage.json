@@ -1,0 +1,481 @@
+{
+ "name": "afl-analytics-open-data",
+ "title": "AFL Analytics Open Data (Speccy Nightly)",
+ "description": "Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated weekly from https://speccynightly.com.",
+ "version": "2026.12.03",
+ "created": "2026-12-03T14:14:11.069Z",
+ "homepage": "https://speccynightly.com/data-license",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Speccy Nightly",
+   "path": "https://speccynightly.com"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Speccy Nightly",
+   "path": "https://speccynightly.com",
+   "role": "author"
+  }
+ ],
+ "keywords": [
+  "australian-football",
+  "sports",
+  "tabular",
+  "sports analytics",
+  "open data"
+ ],
+ "resources": [
+  {
+   "name": "elo",
+   "path": "data/elo.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Team Elo ratings now (all games since 2012, with the off-season regression applied before a new season).",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "elo",
+      "type": "number"
+     },
+     {
+      "name": "season",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "match-odds",
+   "path": "data/match-odds.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Win probability and expected margin for every remaining game of the season, from the Elo model.",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "type": "integer"
+     },
+     {
+      "name": "round",
+      "type": "integer"
+     },
+     {
+      "name": "start_utc",
+      "type": "string"
+     },
+     {
+      "name": "home",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "type": "string"
+     },
+     {
+      "name": "home_win_prob",
+      "type": "number"
+     },
+     {
+      "name": "expected_margin",
+      "type": "number"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "model-tips",
+   "path": "data/model-tips.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every game since 2012 as the Elo model saw it before the bounce: home win probability, expected margin, the tip and the result.",
+   "schema": {
+    "fields": [
+     {
+      "name": "match_id",
+      "type": "integer"
+     },
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "round",
+      "type": "integer"
+     },
+     {
+      "name": "home",
+      "type": "string"
+     },
+     {
+      "name": "away",
+      "type": "string"
+     },
+     {
+      "name": "home_win_prob",
+      "type": "number"
+     },
+     {
+      "name": "expected_margin",
+      "type": "number"
+     },
+     {
+      "name": "tip",
+      "type": "string"
+     },
+     {
+      "name": "home_score",
+      "type": "integer"
+     },
+     {
+      "name": "away_score",
+      "type": "integer"
+     },
+     {
+      "name": "correct",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "premiership-odds",
+   "path": "data/premiership-odds.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Premiership, top-4 and finals odds per club after each round, from 6,000 simulated seasons including the finals series.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "round",
+      "type": "integer"
+     },
+     {
+      "name": "after",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "flag",
+      "type": "number"
+     },
+     {
+      "name": "top4",
+      "type": "number"
+     },
+     {
+      "name": "top8",
+      "type": "number"
+     },
+     {
+      "name": "ladder_pos",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "brownlow",
+   "path": "data/brownlow.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Predicted Brownlow votes per player per season from the Speccy Nightly vote model, with the real votes once counted.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "player_id",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "predicted_votes",
+      "type": "number"
+     },
+     {
+      "name": "real_votes",
+      "type": "integer"
+     },
+     {
+      "name": "p_three_votes_sum",
+      "type": "number"
+     },
+     {
+      "name": "likely_three_vote_games",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "brownlow-backtest",
+   "path": "data/brownlow-backtest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Brownlow model backtest: predicted against real winner, rank of the real winner and top-10 overlap per season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "type": "integer"
+     },
+     {
+      "name": "predicted_winner",
+      "type": "string"
+     },
+     {
+      "name": "predicted_votes",
+      "type": "number"
+     },
+     {
+      "name": "real_winner",
+      "type": "string"
+     },
+     {
+      "name": "real_votes",
+      "type": "integer"
+     },
+     {
+      "name": "real_winner_rank_in_prediction",
+      "type": "integer"
+     },
+     {
+      "name": "top10_overlap",
+      "type": "integer"
+     },
+     {
+      "name": "three_vote_hit_rate",
+      "type": "number"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "pick-value",
+   "path": "data/pick-value.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Draft pick value curve: expected AFL games in the first five seasons for each National Draft pick number since 2011.",
+   "schema": {
+    "fields": [
+     {
+      "name": "pick",
+      "type": "integer"
+     },
+     {
+      "name": "expected_games_5y",
+      "type": "number"
+     },
+     {
+      "name": "raw_mean_games_5y",
+      "type": "number"
+     },
+     {
+      "name": "sample",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "draft-returns",
+   "path": "data/draft-returns.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "National Draft returns per club since 2011: games played against what the pick numbers usually return.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "picks",
+      "type": "integer"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "expected_games",
+      "type": "number"
+     },
+     {
+      "name": "return_pct",
+      "type": "number"
+     }
+    ]
+   }
+  },
+  {
+   "name": "club-venues",
+   "path": "data/club-venues.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Every club's win-loss record at every ground since 2012, finals included.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "venue",
+      "type": "string"
+     },
+     {
+      "name": "city",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "type": "integer"
+     },
+     {
+      "name": "wins",
+      "type": "integer"
+     },
+     {
+      "name": "draws",
+      "type": "integer"
+     },
+     {
+      "name": "losses",
+      "type": "integer"
+     },
+     {
+      "name": "win_pct",
+      "type": "number"
+     },
+     {
+      "name": "points_for",
+      "type": "integer"
+     },
+     {
+      "name": "points_against",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "milestones",
+   "path": "data/milestones.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Career milestones players are closest to (games, goals, disposals, tackles), with the season pace.",
+   "schema": {
+    "fields": [
+     {
+      "name": "player_id",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "type": "string"
+     },
+     {
+      "name": "stat",
+      "type": "string"
+     },
+     {
+      "name": "career",
+      "type": "integer"
+     },
+     {
+      "name": "target",
+      "type": "integer"
+     },
+     {
+      "name": "to_go",
+      "type": "integer"
+     },
+     {
+      "name": "season_pace_per_game",
+      "type": "number"
+     },
+     {
+      "name": "games_to_go",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "type": "string"
+     }
+    ]
+   }
+  }
+ ]
+}

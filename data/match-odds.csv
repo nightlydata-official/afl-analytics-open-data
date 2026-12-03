@@ -1,0 +1,208 @@
+match_id,round,start_utc,home,away,venue,home_win_prob,expected_margin,url
+9091,1,2027-03-17 08:30:00+00,SYD,GEEL,SCG,0.598,8.6,https://speccynightly.com/matches/2027-round-1-sydney-swans-vs-geelong-cats
+9083,1,2027-03-18 09:10:00+00,FRE,WB,Optus Stadium,0.718,20.3,https://speccynightly.com/matches/2027-round-1-fremantle-vs-western-bulldogs
+9084,1,2027-03-19 08:50:00+00,HAW,BL,MCG,0.5,0,https://speccynightly.com/matches/2027-round-1-hawthorn-vs-brisbane-lions
+9088,1,2027-03-20 01:35:00+00,RICH,CARL,MCG,0.227,-26.6,https://speccynightly.com/matches/2027-round-1-richmond-vs-carlton
+9085,1,2027-03-20 05:15:00+00,ADEL,GWS,Adelaide Oval,0.709,19.4,https://speccynightly.com/matches/2027-round-1-adelaide-crows-vs-gws-giants
+9086,1,2027-03-20 08:40:00+00,STK,COLL,MCG,0.452,-4.2,https://speccynightly.com/matches/2027-round-1-st-kilda-vs-collingwood
+9087,1,2027-03-21 02:10:00+00,NMFC,PORT,Marvel Stadium,0.586,7.5,https://speccynightly.com/matches/2027-round-1-north-melbourne-vs-port-adelaide
+9089,1,2027-03-21 04:15:00+00,MELB,ESS,MCG,0.848,37.4,https://speccynightly.com/matches/2027-round-1-melbourne-vs-essendon
+9090,1,2027-03-21 07:10:00+00,WCE,GCFC,Optus Stadium,0.331,-15.3,https://speccynightly.com/matches/2027-round-1-west-coast-eagles-vs-gold-coast-suns
+9092,2,2027-03-25 08:50:00+00,BL,COLL,Gabba,0.758,24.8,https://speccynightly.com/matches/2027-round-2-brisbane-lions-vs-collingwood
+9093,2,2027-03-26 04:15:00+00,NMFC,CARL,Marvel Stadium,0.37,-11.6,https://speccynightly.com/matches/2027-round-2-north-melbourne-vs-carlton
+9094,2,2027-03-26 08:15:00+00,FRE,ADEL,Optus Stadium,0.661,14.5,https://speccynightly.com/matches/2027-round-2-fremantle-vs-adelaide-crows
+9095,2,2027-03-27 03:10:00+00,GWS,WCE,Corroboree Group Oval Manuka,0.831,34.6,https://speccynightly.com/matches/2027-round-2-gws-giants-vs-west-coast-eagles
+9096,2,2027-03-27 06:10:00+00,GCFC,RICH,People First Stadium,0.806,30.9,https://speccynightly.com/matches/2027-round-2-gold-coast-suns-vs-richmond
+9097,2,2027-03-27 09:10:00+00,PORT,MELB,Adelaide Oval,0.438,-5.4,https://speccynightly.com/matches/2027-round-2-port-adelaide-vs-melbourne
+9098,2,2027-03-28 04:15:00+00,ESS,SYD,MCG,0.169,-34.5,https://speccynightly.com/matches/2027-round-2-essendon-vs-sydney-swans
+9099,2,2027-03-28 08:20:00+00,WB,STK,Marvel Stadium,0.705,18.9,https://speccynightly.com/matches/2027-round-2-western-bulldogs-vs-st-kilda
+9100,2,2027-03-29 04:15:00+00,GEEL,HAW,MCG,0.606,9.4,https://speccynightly.com/matches/2027-round-2-geelong-cats-vs-hawthorn
+9101,3,2027-04-01 08:30:00+00,COLL,FRE,MCG,0.459,-3.6,https://speccynightly.com/matches/2027-round-3-collingwood-vs-fremantle
+9102,3,2027-04-02 08:15:00+00,SYD,GWS,SCG,0.748,23.6,https://speccynightly.com/matches/2027-round-3-sydney-swans-vs-gws-giants
+9103,3,2027-04-02 08:50:00+00,CARL,BL,Marvel Stadium,0.432,-5.9,https://speccynightly.com/matches/2027-round-3-carlton-vs-brisbane-lions
+9104,3,2027-04-03 02:35:00+00,STK,MELB,Marvel Stadium,0.48,-1.8,https://speccynightly.com/matches/2027-round-3-st-kilda-vs-melbourne
+9105,3,2027-04-03 05:35:00+00,ADEL,WB,Adelaide Oval,0.656,14,https://speccynightly.com/matches/2027-round-3-adelaide-crows-vs-western-bulldogs
+9106,3,2027-04-03 08:45:00+00,HAW,ESS,MCG,0.901,48.1,https://speccynightly.com/matches/2027-round-3-hawthorn-vs-essendon
+9107,3,2027-04-04 02:30:00+00,GEEL,RICH,GMHBA Stadium,0.922,53.7,https://speccynightly.com/matches/2027-round-3-geelong-cats-vs-richmond
+9108,3,2027-04-04 05:15:00+00,GCFC,NMFC,People First Stadium,0.675,15.8,https://speccynightly.com/matches/2027-round-3-gold-coast-suns-vs-north-melbourne
+9110,3,2027-04-04 08:10:00+00,WCE,PORT,Optus Stadium,0.404,-8.4,https://speccynightly.com/matches/2027-round-3-west-coast-eagles-vs-port-adelaide
+9109,4,2027-04-08 09:40:00+00,ADEL,BL,Adelaide Oval,0.469,-2.7,https://speccynightly.com/matches/2027-round-4-adelaide-crows-vs-brisbane-lions
+9112,4,2027-04-09 09:40:00+00,SYD,COLL,Adelaide Oval,0.696,18,https://speccynightly.com/matches/2027-round-4-sydney-swans-vs-collingwood
+9111,4,2027-04-10 02:35:00+00,GCFC,GWS,Barossa Park,0.545,3.9,https://speccynightly.com/matches/2027-round-4-gold-coast-suns-vs-gws-giants
+9113,4,2027-04-10 03:35:00+00,CARL,MELB,Adelaide Oval,0.638,12.3,https://speccynightly.com/matches/2027-round-4-carlton-vs-melbourne
+9114,4,2027-04-10 06:35:00+00,RICH,WCE,Norwood Oval,0.596,8.4,https://speccynightly.com/matches/2027-round-4-richmond-vs-west-coast-eagles
+9115,4,2027-04-10 09:45:00+00,FRE,HAW,Adelaide Oval,0.624,11,https://speccynightly.com/matches/2027-round-4-fremantle-vs-hawthorn
+9116,4,2027-04-11 02:30:00+00,ESS,NMFC,Norwood Oval,0.408,-8,https://speccynightly.com/matches/2027-round-4-essendon-vs-north-melbourne
+9117,4,2027-04-11 05:15:00+00,STK,GEEL,Barossa Park,0.34,-14.4,https://speccynightly.com/matches/2027-round-4-st-kilda-vs-geelong-cats
+9118,4,2027-04-11 09:15:00+00,PORT,WB,Adelaide Oval,0.414,-7.5,https://speccynightly.com/matches/2027-round-4-port-adelaide-vs-western-bulldogs
+9119,5,2027-04-15 09:30:00+00,CARL,COLL,MCG,0.612,9.9,https://speccynightly.com/matches/2027-round-5-carlton-vs-collingwood
+9120,5,2027-04-16 09:40:00+00,MELB,SYD,MCG,0.447,-4.7,https://speccynightly.com/matches/2027-round-5-melbourne-vs-sydney-swans
+9121,5,2027-04-16 10:10:00+00,FRE,WCE,Optus Stadium,0.917,52,https://speccynightly.com/matches/2027-round-5-fremantle-vs-west-coast-eagles
+9123,5,2027-04-17 03:15:00+00,ADEL,GCFC,Adelaide Oval,0.742,23,https://speccynightly.com/matches/2027-round-5-adelaide-crows-vs-gold-coast-suns
+9122,5,2027-04-17 06:15:00+00,RICH,NMFC,MCG,0.414,-7.5,https://speccynightly.com/matches/2027-round-5-richmond-vs-north-melbourne
+9125,5,2027-04-17 09:35:00+00,WB,HAW,Marvel Stadium,0.488,-1,https://speccynightly.com/matches/2027-round-5-western-bulldogs-vs-hawthorn
+9124,5,2027-04-18 02:30:00+00,ESS,GEEL,MCG,0.167,-35,https://speccynightly.com/matches/2027-round-5-essendon-vs-geelong-cats
+9126,5,2027-04-18 05:15:00+00,STK,PORT,Marvel Stadium,0.641,12.6,https://speccynightly.com/matches/2027-round-5-st-kilda-vs-port-adelaide
+9127,5,2027-04-18 08:10:00+00,BL,GWS,Gabba,0.802,30.3,https://speccynightly.com/matches/2027-round-5-brisbane-lions-vs-gws-giants
+9128,6,2027-04-22 09:30:00+00,GCFC,HAW,People First Stadium,0.396,-9.2,https://speccynightly.com/matches/2027-round-6-gold-coast-suns-vs-hawthorn
+9129,6,2027-04-23 09:40:00+00,SYD,ADEL,SCG,0.648,13.2,https://speccynightly.com/matches/2027-round-6-sydney-swans-vs-adelaide-crows
+9130,6,2027-04-24 03:15:00+00,BL,WCE,Gabba,0.934,57.5,https://speccynightly.com/matches/2027-round-6-brisbane-lions-vs-west-coast-eagles
+9131,6,2027-04-24 06:15:00+00,GEEL,NMFC,GMHBA Stadium,0.856,38.7,https://speccynightly.com/matches/2027-round-6-geelong-cats-vs-north-melbourne
+9132,6,2027-04-24 09:40:00+00,MELB,RICH,MCG,0.845,36.9,https://speccynightly.com/matches/2027-round-6-melbourne-vs-richmond
+9135,6,2027-04-24 10:10:00+00,PORT,CARL,Adelaide Oval,0.385,-10.1,https://speccynightly.com/matches/2027-round-6-port-adelaide-vs-carlton
+9133,6,2027-04-25 02:15:00+00,GWS,WB,Corroboree Group Oval Manuka,0.525,2.1,https://speccynightly.com/matches/2027-round-6-gws-giants-vs-western-bulldogs
+9134,6,2027-04-25 05:15:00+00,COLL,ESS,MCG,0.862,39.8,https://speccynightly.com/matches/2027-round-6-collingwood-vs-essendon
+9140,6,2027-04-25 10:15:00+00,FRE,STK,Optus Stadium,0.812,31.8,https://speccynightly.com/matches/2027-round-6-fremantle-vs-st-kilda
+9136,7,2027-04-29 09:30:00+00,BL,SYD,Gabba,0.658,14.2,https://speccynightly.com/matches/2027-round-7-brisbane-lions-vs-sydney-swans
+9137,7,2027-04-30 09:40:00+00,HAW,CARL,MCG,0.65,13.4,https://speccynightly.com/matches/2027-round-7-hawthorn-vs-carlton
+9138,7,2027-05-01 03:15:00+00,MELB,ADEL,TIO Traeger Park,0.495,-0.5,https://speccynightly.com/matches/2027-round-7-melbourne-vs-adelaide-crows
+9139,7,2027-05-01 06:15:00+00,ESS,FRE,Marvel Stadium,0.161,-35.8,https://speccynightly.com/matches/2027-round-7-essendon-vs-fremantle
+9141,7,2027-05-01 06:35:00+00,GWS,GEEL,ENGIE Stadium,0.414,-7.5,https://speccynightly.com/matches/2027-round-7-gws-giants-vs-geelong-cats
+9142,7,2027-05-01 09:35:00+00,WCE,COLL,Optus Stadium,0.245,-24.5,https://speccynightly.com/matches/2027-round-7-west-coast-eagles-vs-collingwood
+9143,7,2027-05-02 02:30:00+00,WB,GCFC,Mars Stadium,0.688,17.2,https://speccynightly.com/matches/2027-round-7-western-bulldogs-vs-gold-coast-suns
+9144,7,2027-05-02 05:15:00+00,RICH,PORT,Ninja Stadium,0.406,-8.2,https://speccynightly.com/matches/2027-round-7-richmond-vs-port-adelaide
+9145,7,2027-05-02 08:10:00+00,NMFC,STK,Marvel Stadium,0.528,2.4,https://speccynightly.com/matches/2027-round-7-north-melbourne-vs-st-kilda
+9146,8,2027-05-06 09:30:00+00,CARL,GEEL,MCG,0.496,-0.3,https://speccynightly.com/matches/2027-round-8-carlton-vs-geelong-cats
+9147,8,2027-05-07 09:40:00+00,COLL,WB,Marvel Stadium,0.588,7.7,https://speccynightly.com/matches/2027-round-8-collingwood-vs-western-bulldogs
+9148,8,2027-05-07 10:10:00+00,PORT,ADEL,Adelaide Oval,0.343,-14.1,https://speccynightly.com/matches/2027-round-8-port-adelaide-vs-adelaide-crows
+9149,8,2027-05-08 03:15:00+00,GCFC,ESS,People First Stadium,0.809,31.4,https://speccynightly.com/matches/2027-round-8-gold-coast-suns-vs-essendon
+9150,8,2027-05-08 06:15:00+00,STK,RICH,Marvel Stadium,0.781,27.6,https://speccynightly.com/matches/2027-round-8-st-kilda-vs-richmond
+9151,8,2027-05-08 09:35:00+00,SYD,NMFC,SCG,0.837,35.5,https://speccynightly.com/matches/2027-round-8-sydney-swans-vs-north-melbourne
+9152,8,2027-05-09 02:30:00+00,HAW,GWS,UTAS Stadium,0.728,21.4,https://speccynightly.com/matches/2027-round-8-hawthorn-vs-gws-giants
+9153,8,2027-05-09 05:15:00+00,MELB,WCE,MCG,0.855,38.6,https://speccynightly.com/matches/2027-round-8-melbourne-vs-west-coast-eagles
+9154,8,2027-05-09 09:20:00+00,FRE,BL,Optus Stadium,0.541,3.6,https://speccynightly.com/matches/2027-round-8-fremantle-vs-brisbane-lions
+9155,9,2027-05-13 09:30:00+00,ADEL,GEEL,Adelaide Oval,0.542,3.6,https://speccynightly.com/matches/2027-round-9-adelaide-crows-vs-geelong-cats
+9156,9,2027-05-14 09:45:00+00,RICH,ESS,MCG,0.591,8,https://speccynightly.com/matches/2027-round-9-richmond-vs-essendon
+9157,9,2027-05-15 03:15:00+00,GWS,FRE,ENGIE Stadium,0.396,-9.2,https://speccynightly.com/matches/2027-round-9-gws-giants-vs-fremantle
+9158,9,2027-05-15 03:45:00+00,MELB,GCFC,MCG,0.666,15,https://speccynightly.com/matches/2027-round-9-melbourne-vs-gold-coast-suns
+9159,9,2027-05-15 06:15:00+00,WCE,SYD,Optus Stadium,0.167,-35,https://speccynightly.com/matches/2027-round-9-west-coast-eagles-vs-sydney-swans
+9161,9,2027-05-15 09:35:00+00,HAW,PORT,Marvel Stadium,0.818,32.6,https://speccynightly.com/matches/2027-round-9-hawthorn-vs-port-adelaide
+9160,9,2027-05-16 02:30:00+00,BL,STK,Gabba,0.843,36.4,https://speccynightly.com/matches/2027-round-9-brisbane-lions-vs-st-kilda
+9163,9,2027-05-16 05:15:00+00,CARL,WB,MCG,0.614,10.1,https://speccynightly.com/matches/2027-round-9-carlton-vs-western-bulldogs
+9162,9,2027-05-16 08:10:00+00,NMFC,COLL,Marvel Stadium,0.395,-9.2,https://speccynightly.com/matches/2027-round-9-north-melbourne-vs-collingwood
+9164,10,2027-05-20 10:10:00+00,FRE,MELB,Optus Stadium,0.738,22.5,https://speccynightly.com/matches/2027-round-10-fremantle-vs-melbourne
+9166,10,2027-05-21 09:40:00+00,SYD,HAW,SCG,0.618,10.5,https://speccynightly.com/matches/2027-round-10-sydney-swans-vs-hawthorn
+9165,10,2027-05-22 03:15:00+00,PORT,BL,Adelaide Oval,0.246,-24.3,https://speccynightly.com/matches/2027-round-10-port-adelaide-vs-brisbane-lions
+9167,10,2027-05-22 06:15:00+00,GEEL,WCE,GMHBA Stadium,0.928,55.4,https://speccynightly.com/matches/2027-round-10-geelong-cats-vs-west-coast-eagles
+9168,10,2027-05-22 06:35:00+00,WB,NMFC,Marvel Stadium,0.751,24,https://speccynightly.com/matches/2027-round-10-western-bulldogs-vs-north-melbourne
+9169,10,2027-05-22 09:35:00+00,COLL,RICH,MCG,0.859,39.3,https://speccynightly.com/matches/2027-round-10-collingwood-vs-richmond
+9171,10,2027-05-23 02:30:00+00,STK,GWS,Marvel Stadium,0.525,2.2,https://speccynightly.com/matches/2027-round-10-st-kilda-vs-gws-giants
+9170,10,2027-05-23 05:15:00+00,ESS,ADEL,MCG,0.204,-29.6,https://speccynightly.com/matches/2027-round-10-essendon-vs-adelaide-crows
+9172,10,2027-05-23 08:10:00+00,GCFC,CARL,TIO Stadium,0.454,-4,https://speccynightly.com/matches/2027-round-10-gold-coast-suns-vs-carlton
+9173,11,2027-05-27 09:30:00+00,WB,SYD,Marvel Stadium,0.471,-2.5,https://speccynightly.com/matches/2027-round-11-western-bulldogs-vs-sydney-swans
+9175,11,2027-05-28 09:40:00+00,GEEL,MELB,GMHBA Stadium,0.754,24.3,https://speccynightly.com/matches/2027-round-11-geelong-cats-vs-melbourne
+9176,11,2027-05-29 03:15:00+00,HAW,STK,UTAS Stadium,0.78,27.5,https://speccynightly.com/matches/2027-round-11-hawthorn-vs-st-kilda
+9174,11,2027-05-29 06:15:00+00,GWS,ESS,ENGIE Stadium,0.833,34.9,https://speccynightly.com/matches/2027-round-11-gws-giants-vs-essendon
+9177,11,2027-05-29 09:35:00+00,PORT,COLL,Adelaide Oval,0.411,-7.8,https://speccynightly.com/matches/2027-round-11-port-adelaide-vs-collingwood
+9178,11,2027-05-30 05:15:00+00,NMFC,WCE,Hands Oval,0.588,7.7,https://speccynightly.com/matches/2027-round-11-north-melbourne-vs-west-coast-eagles
+9179,11,2027-05-30 08:10:00+00,CARL,FRE,Marvel Stadium,0.486,-1.2,https://speccynightly.com/matches/2027-round-11-carlton-vs-fremantle
+9181,12,2027-06-03 09:30:00+00,WB,MELB,Marvel Stadium,0.61,9.7,https://speccynightly.com/matches/2027-round-12-western-bulldogs-vs-melbourne
+9180,12,2027-06-04 09:40:00+00,COLL,HAW,MCG,0.491,-0.8,https://speccynightly.com/matches/2027-round-12-collingwood-vs-hawthorn
+9182,12,2027-06-05 03:35:00+00,RICH,ADEL,MCG,0.208,-29.1,https://speccynightly.com/matches/2027-round-12-richmond-vs-adelaide-crows
+9183,12,2027-06-05 06:35:00+00,BL,GCFC,Gabba,0.822,33.2,https://speccynightly.com/matches/2027-round-12-brisbane-lions-vs-gold-coast-suns
+9184,12,2027-06-05 09:35:00+00,NMFC,FRE,Optus Stadium,0.155,-36.8,https://speccynightly.com/matches/2027-round-12-north-melbourne-vs-fremantle
+9185,12,2027-06-06 05:15:00+00,ESS,STK,Marvel Stadium,0.354,-13.1,https://speccynightly.com/matches/2027-round-12-essendon-vs-st-kilda
+9186,12,2027-06-06 10:10:00+00,WCE,CARL,Optus Stadium,0.225,-26.8,https://speccynightly.com/matches/2027-round-12-west-coast-eagles-vs-carlton
+9187,13,2027-06-10 09:30:00+00,ADEL,HAW,Adelaide Oval,0.563,5.5,https://speccynightly.com/matches/2027-round-13-adelaide-crows-vs-hawthorn
+9188,13,2027-06-11 09:40:00+00,GEEL,BL,GMHBA Stadium,0.571,6.2,https://speccynightly.com/matches/2027-round-13-geelong-cats-vs-brisbane-lions
+9189,13,2027-06-12 03:15:00+00,GCFC,PORT,People First Stadium,0.667,15.1,https://speccynightly.com/matches/2027-round-13-gold-coast-suns-vs-port-adelaide
+9190,13,2027-06-12 06:15:00+00,RICH,GWS,Marvel Stadium,0.304,-17.9,https://speccynightly.com/matches/2027-round-13-richmond-vs-gws-giants
+9191,13,2027-06-12 09:35:00+00,WCE,WB,Optus Stadium,0.247,-24.2,https://speccynightly.com/matches/2027-round-13-west-coast-eagles-vs-western-bulldogs
+9192,13,2027-06-13 05:15:00+00,SYD,STK,SCG,0.802,30.4,https://speccynightly.com/matches/2027-round-13-sydney-swans-vs-st-kilda
+9193,13,2027-06-13 09:20:00+00,CARL,ESS,MCG,0.874,42.1,https://speccynightly.com/matches/2027-round-13-carlton-vs-essendon
+9194,13,2027-06-14 05:15:00+00,MELB,COLL,MCG,0.558,5.1,https://speccynightly.com/matches/2027-round-13-melbourne-vs-collingwood
+9195,14,2027-06-17 09:30:00+00,HAW,FRE,MCG,0.554,4.7,https://speccynightly.com/matches/2027-round-14-hawthorn-vs-fremantle
+9196,14,2027-06-18 09:40:00+00,WB,GEEL,Marvel Stadium,0.467,-2.9,https://speccynightly.com/matches/2027-round-14-western-bulldogs-vs-geelong-cats
+9198,14,2027-06-19 03:35:00+00,PORT,SYD,Adelaide Oval,0.301,-18.3,https://speccynightly.com/matches/2027-round-14-port-adelaide-vs-sydney-swans
+9197,14,2027-06-19 06:35:00+00,BL,RICH,Gabba,0.931,56.5,https://speccynightly.com/matches/2027-round-14-brisbane-lions-vs-richmond
+9199,14,2027-06-19 09:35:00+00,ESS,NMFC,Marvel Stadium,0.408,-8,https://speccynightly.com/matches/2027-round-14-essendon-vs-north-melbourne
+9200,14,2027-06-20 05:15:00+00,ADEL,MELB,Adelaide Oval,0.678,16.2,https://speccynightly.com/matches/2027-round-14-adelaide-crows-vs-melbourne
+9202,14,2027-06-20 07:10:00+00,GWS,GCFC,ENGIE Stadium,0.633,11.8,https://speccynightly.com/matches/2027-round-14-gws-giants-vs-gold-coast-suns
+9203,15,2027-06-24 10:10:00+00,FRE,GEEL,Optus Stadium,0.612,9.9,https://speccynightly.com/matches/2027-round-15-fremantle-vs-geelong-cats
+9201,15,2027-06-25 09:40:00+00,SYD,BL,SCG,0.526,2.3,https://speccynightly.com/matches/2027-round-15-sydney-swans-vs-brisbane-lions
+9204,15,2027-06-26 03:15:00+00,RICH,WCE,MCG,0.604,9.2,https://speccynightly.com/matches/2027-round-15-richmond-vs-west-coast-eagles
+9205,15,2027-06-26 06:15:00+00,ADEL,NMFC,Adelaide Oval,0.803,30.5,https://speccynightly.com/matches/2027-round-15-adelaide-crows-vs-north-melbourne
+9207,15,2027-06-26 09:35:00+00,GCFC,COLL,People First Stadium,0.49,-0.9,https://speccynightly.com/matches/2027-round-15-gold-coast-suns-vs-collingwood
+9206,15,2027-06-27 05:15:00+00,STK,CARL,Marvel Stadium,0.425,-6.5,https://speccynightly.com/matches/2027-round-15-st-kilda-vs-carlton
+9208,15,2027-06-27 07:10:00+00,GWS,PORT,Corroboree Group Oval Manuka,0.696,17.9,https://speccynightly.com/matches/2027-round-15-gws-giants-vs-port-adelaide
+9210,16,2027-07-01 09:30:00+00,BL,FRE,Gabba,0.645,12.9,https://speccynightly.com/matches/2027-round-16-brisbane-lions-vs-fremantle
+9209,16,2027-07-02 09:40:00+00,SYD,MELB,SCG,0.726,21.2,https://speccynightly.com/matches/2027-round-16-sydney-swans-vs-melbourne
+9212,16,2027-07-02 10:10:00+00,WCE,ADEL,Optus Stadium,0.201,-30,https://speccynightly.com/matches/2027-round-16-west-coast-eagles-vs-adelaide-crows
+9211,16,2027-07-03 03:35:00+00,PORT,HAW,Adelaide Oval,0.323,-16.1,https://speccynightly.com/matches/2027-round-16-port-adelaide-vs-hawthorn
+9213,16,2027-07-03 06:15:00+00,GEEL,GCFC,GMHBA Stadium,0.812,31.8,https://speccynightly.com/matches/2027-round-16-geelong-cats-vs-gold-coast-suns
+9214,16,2027-07-03 06:35:00+00,COLL,GWS,MCG,0.654,13.8,https://speccynightly.com/matches/2027-round-16-collingwood-vs-gws-giants
+9215,16,2027-07-03 09:35:00+00,CARL,NMFC,Marvel Stadium,0.773,26.6,https://speccynightly.com/matches/2027-round-16-carlton-vs-north-melbourne
+9216,16,2027-07-04 05:15:00+00,ESS,RICH,Optus Stadium,0.58,7,https://speccynightly.com/matches/2027-round-16-essendon-vs-richmond
+9217,16,2027-07-04 07:10:00+00,STK,WB,Marvel Stadium,0.455,-3.9,https://speccynightly.com/matches/2027-round-16-st-kilda-vs-western-bulldogs
+9218,17,2027-07-05 02:00:00+00,COLL,BL,MCG,0.406,-8.3,https://speccynightly.com/matches/2027-round-17-collingwood-vs-brisbane-lions
+9219,17,2027-07-05 02:00:00+00,GWS,CARL,ENGIE Stadium,0.504,0.3,https://speccynightly.com/matches/2027-round-17-gws-giants-vs-carlton
+9220,17,2027-07-05 02:00:00+00,HAW,GEEL,MCG,0.564,5.6,https://speccynightly.com/matches/2027-round-17-hawthorn-vs-geelong-cats
+9221,17,2027-07-05 02:00:00+00,MELB,PORT,Marvel Stadium,0.733,21.9,https://speccynightly.com/matches/2027-round-17-melbourne-vs-port-adelaide
+9222,17,2027-07-05 02:00:00+00,NMFC,SYD,Marvel Stadium,0.294,-19,https://speccynightly.com/matches/2027-round-17-north-melbourne-vs-sydney-swans
+9223,17,2027-07-05 02:00:00+00,GCFC,WB,People First Stadium,0.492,-0.7,https://speccynightly.com/matches/2027-round-17-gold-coast-suns-vs-western-bulldogs
+9224,17,2027-07-05 02:30:00+00,ADEL,STK,Adelaide Oval,0.764,25.5,https://speccynightly.com/matches/2027-round-17-adelaide-crows-vs-st-kilda
+9225,17,2027-07-05 04:00:00+00,WCE,ESS,Optus Stadium,0.589,7.8,https://speccynightly.com/matches/2027-round-17-west-coast-eagles-vs-essendon
+9227,17,2027-07-05 04:00:00+00,FRE,RICH,Optus Stadium,0.916,51.8,https://speccynightly.com/matches/2027-round-17-fremantle-vs-richmond
+9226,18,2027-07-12 02:00:00+00,WB,ADEL,Marvel Stadium,0.528,2.5,https://speccynightly.com/matches/2027-round-18-western-bulldogs-vs-adelaide-crows
+9228,18,2027-07-12 02:00:00+00,COLL,GEEL,MCG,0.469,-2.7,https://speccynightly.com/matches/2027-round-18-collingwood-vs-geelong-cats
+9229,18,2027-07-12 02:00:00+00,CARL,MELB,MCG,0.638,12.3,https://speccynightly.com/matches/2027-round-18-carlton-vs-melbourne
+9230,18,2027-07-12 02:00:00+00,RICH,STK,MCG,0.359,-12.6,https://speccynightly.com/matches/2027-round-18-richmond-vs-st-kilda
+9231,18,2027-07-12 02:00:00+00,SYD,WCE,SCG,0.915,51.5,https://speccynightly.com/matches/2027-round-18-sydney-swans-vs-west-coast-eagles
+9232,18,2027-07-12 02:00:00+00,BL,NMFC,Gabba,0.871,41.5,https://speccynightly.com/matches/2027-round-18-brisbane-lions-vs-north-melbourne
+9233,18,2027-07-12 02:00:00+00,ESS,GWS,Marvel Stadium,0.3,-18.4,https://speccynightly.com/matches/2027-round-18-essendon-vs-gws-giants
+9234,18,2027-07-12 02:00:00+00,HAW,GCFC,UTAS Stadium,0.759,25,https://speccynightly.com/matches/2027-round-18-hawthorn-vs-gold-coast-suns
+9237,18,2027-07-12 02:30:00+00,PORT,FRE,Adelaide Oval,0.288,-19.6,https://speccynightly.com/matches/2027-round-18-port-adelaide-vs-fremantle
+9235,19,2027-07-19 02:00:00+00,WB,BL,Marvel Stadium,0.403,-8.5,https://speccynightly.com/matches/2027-round-19-western-bulldogs-vs-brisbane-lions
+9236,19,2027-07-19 02:00:00+00,GEEL,CARL,GMHBA Stadium,0.711,19.6,https://speccynightly.com/matches/2027-round-19-geelong-cats-vs-carlton
+9238,19,2027-07-19 02:00:00+00,ESS,COLL,MCG,0.242,-24.8,https://speccynightly.com/matches/2027-round-19-essendon-vs-collingwood
+9239,19,2027-07-19 02:00:00+00,NMFC,HAW,Marvel Stadium,0.308,-17.5,https://speccynightly.com/matches/2027-round-19-north-melbourne-vs-hawthorn
+9240,19,2027-07-19 02:00:00+00,GCFC,STK,People First Stadium,0.622,10.8,https://speccynightly.com/matches/2027-round-19-gold-coast-suns-vs-st-kilda
+9241,19,2027-07-19 02:00:00+00,GWS,MELB,ENGIE Stadium,0.558,5.1,https://speccynightly.com/matches/2027-round-19-gws-giants-vs-melbourne
+9242,19,2027-07-19 02:00:00+00,RICH,SYD,MCG,0.173,-34,https://speccynightly.com/matches/2027-round-19-richmond-vs-sydney-swans
+9244,19,2027-07-19 02:30:00+00,ADEL,PORT,Adelaide Oval,0.792,29.1,https://speccynightly.com/matches/2027-round-19-adelaide-crows-vs-port-adelaide
+9243,19,2027-07-19 04:00:00+00,WCE,FRE,Optus Stadium,0.154,-37,https://speccynightly.com/matches/2027-round-19-west-coast-eagles-vs-fremantle
+9245,20,2027-07-26 02:00:00+00,CARL,ADEL,Marvel Stadium,0.558,5.1,https://speccynightly.com/matches/2027-round-20-carlton-vs-adelaide-crows
+9246,20,2027-07-26 02:00:00+00,STK,GEEL,Marvel Stadium,0.34,-14.4,https://speccynightly.com/matches/2027-round-20-st-kilda-vs-geelong-cats
+9247,20,2027-07-26 02:00:00+00,BL,ESS,Gabba,0.933,57,https://speccynightly.com/matches/2027-round-20-brisbane-lions-vs-essendon
+9248,20,2027-07-26 02:00:00+00,NMFC,RICH,Marvel Stadium,0.738,22.5,https://speccynightly.com/matches/2027-round-20-north-melbourne-vs-richmond
+9249,20,2027-07-26 02:00:00+00,MELB,HAW,MCG,0.463,-3.2,https://speccynightly.com/matches/2027-round-20-melbourne-vs-hawthorn
+9250,20,2027-07-26 02:00:00+00,SYD,GCFC,SCG,0.783,27.9,https://speccynightly.com/matches/2027-round-20-sydney-swans-vs-gold-coast-suns
+9252,20,2027-07-26 02:00:00+00,WB,GWS,Mars Stadium,0.652,13.6,https://speccynightly.com/matches/2027-round-20-western-bulldogs-vs-gws-giants
+9251,20,2027-07-26 02:30:00+00,PORT,WCE,Adelaide Oval,0.759,24.9,https://speccynightly.com/matches/2027-round-20-port-adelaide-vs-west-coast-eagles
+9253,20,2027-07-26 04:00:00+00,FRE,COLL,Optus Stadium,0.716,20.1,https://speccynightly.com/matches/2027-round-20-fremantle-vs-collingwood
+9254,21,2027-08-02 02:00:00+00,STK,BL,Marvel Stadium,0.285,-19.9,https://speccynightly.com/matches/2027-round-21-st-kilda-vs-brisbane-lions
+9255,21,2027-08-02 02:00:00+00,COLL,CARL,MCG,0.559,5.1,https://speccynightly.com/matches/2027-round-21-collingwood-vs-carlton
+9256,21,2027-08-02 02:00:00+00,GCFC,FRE,People First Stadium,0.358,-12.7,https://speccynightly.com/matches/2027-round-21-gold-coast-suns-vs-fremantle
+9257,21,2027-08-02 02:00:00+00,HAW,SYD,UTAS Stadium,0.561,5.3,https://speccynightly.com/matches/2027-round-21-hawthorn-vs-sydney-swans
+9258,21,2027-08-02 02:00:00+00,GEEL,PORT,GMHBA Stadium,0.856,38.7,https://speccynightly.com/matches/2027-round-21-geelong-cats-vs-port-adelaide
+9259,21,2027-08-02 02:00:00+00,GWS,NMFC,ENGIE Stadium,0.71,19.4,https://speccynightly.com/matches/2027-round-21-gws-giants-vs-north-melbourne
+9260,21,2027-08-02 02:00:00+00,ESS,WB,Marvel Stadium,0.244,-24.5,https://speccynightly.com/matches/2027-round-21-essendon-vs-western-bulldogs
+9261,21,2027-08-02 02:30:00+00,ADEL,RICH,Adelaide Oval,0.891,45.6,https://speccynightly.com/matches/2027-round-21-adelaide-crows-vs-richmond
+9262,21,2027-08-02 04:00:00+00,WCE,MELB,Optus Stadium,0.266,-22.1,https://speccynightly.com/matches/2027-round-21-west-coast-eagles-vs-melbourne
+9263,22,2027-08-09 02:00:00+00,COLL,ADEL,MCG,0.531,2.7,https://speccynightly.com/matches/2027-round-22-collingwood-vs-adelaide-crows
+9264,22,2027-08-09 02:00:00+00,BL,GEEL,Gabba,0.662,14.6,https://speccynightly.com/matches/2027-round-22-brisbane-lions-vs-geelong-cats
+9265,22,2027-08-09 02:00:00+00,SYD,CARL,SCG,0.68,16.4,https://speccynightly.com/matches/2027-round-22-sydney-swans-vs-carlton
+9266,22,2027-08-09 02:00:00+00,RICH,HAW,MCG,0.182,-32.6,https://speccynightly.com/matches/2027-round-22-richmond-vs-hawthorn
+9267,22,2027-08-09 02:00:00+00,MELB,WB,MCG,0.561,5.3,https://speccynightly.com/matches/2027-round-22-melbourne-vs-western-bulldogs
+9268,22,2027-08-09 02:00:00+00,STK,WCE,Marvel Stadium,0.794,29.3,https://speccynightly.com/matches/2027-round-22-st-kilda-vs-west-coast-eagles
+9269,22,2027-08-09 02:00:00+00,NMFC,GCFC,Marvel Stadium,0.508,0.7,https://speccynightly.com/matches/2027-round-22-north-melbourne-vs-gold-coast-suns
+9271,22,2027-08-09 02:30:00+00,PORT,ESS,Adelaide Oval,0.755,24.5,https://speccynightly.com/matches/2027-round-22-port-adelaide-vs-essendon
+9270,22,2027-08-09 04:00:00+00,FRE,GWS,Optus Stadium,0.765,25.7,https://speccynightly.com/matches/2027-round-22-fremantle-vs-gws-giants
+9272,23,2027-08-16 02:00:00+00,GCFC,BL,People First Stadium,0.302,-18.2,https://speccynightly.com/matches/2027-round-23-gold-coast-suns-vs-brisbane-lions
+9273,23,2027-08-16 02:00:00+00,GEEL,ESS,GMHBA Stadium,0.924,54.2,https://speccynightly.com/matches/2027-round-23-geelong-cats-vs-essendon
+9274,23,2027-08-16 02:00:00+00,NMFC,MELB,Marvel Stadium,0.422,-6.8,https://speccynightly.com/matches/2027-round-23-north-melbourne-vs-melbourne
+9275,23,2027-08-16 02:00:00+00,CARL,PORT,MCG,0.773,26.6,https://speccynightly.com/matches/2027-round-23-carlton-vs-port-adelaide
+9276,23,2027-08-16 02:00:00+00,WB,RICH,Marvel Stadium,0.858,39,https://speccynightly.com/matches/2027-round-23-western-bulldogs-vs-richmond
+9277,23,2027-08-16 02:00:00+00,COLL,STK,Marvel Stadium,0.707,19.2,https://speccynightly.com/matches/2027-round-23-collingwood-vs-st-kilda
+9278,23,2027-08-16 02:00:00+00,GWS,SYD,ENGIE Stadium,0.402,-8.6,https://speccynightly.com/matches/2027-round-23-gws-giants-vs-sydney-swans
+9279,23,2027-08-16 02:30:00+00,ADEL,FRE,Adelaide Oval,0.523,2,https://speccynightly.com/matches/2027-round-23-adelaide-crows-vs-fremantle
+9280,23,2027-08-16 04:00:00+00,WCE,HAW,Optus Stadium,0.181,-32.8,https://speccynightly.com/matches/2027-round-23-west-coast-eagles-vs-hawthorn
+9281,24,2027-08-23 02:00:00+00,MELB,BL,MCG,0.38,-10.7,https://speccynightly.com/matches/2027-round-24-melbourne-vs-brisbane-lions
+9282,24,2027-08-23 02:00:00+00,GEEL,ADEL,GMHBA Stadium,0.688,17.1,https://speccynightly.com/matches/2027-round-24-geelong-cats-vs-adelaide-crows
+9283,24,2027-08-23 02:00:00+00,RICH,COLL,MCG,0.246,-24.3,https://speccynightly.com/matches/2027-round-24-richmond-vs-collingwood
+9284,24,2027-08-23 02:00:00+00,STK,NMFC,Marvel Stadium,0.641,12.6,https://speccynightly.com/matches/2027-round-24-st-kilda-vs-north-melbourne
+9285,24,2027-08-23 02:00:00+00,ESS,WCE,Marvel Stadium,0.599,8.7,https://speccynightly.com/matches/2027-round-24-essendon-vs-west-coast-eagles
+9286,24,2027-08-23 02:00:00+00,HAW,WB,MCG,0.677,16,https://speccynightly.com/matches/2027-round-24-hawthorn-vs-western-bulldogs
+9287,24,2027-08-23 02:00:00+00,CARL,GWS,Marvel Stadium,0.678,16.2,https://speccynightly.com/matches/2027-round-24-carlton-vs-gws-giants
+9288,24,2027-08-23 02:30:00+00,PORT,GCFC,Adelaide Oval,0.516,1.4,https://speccynightly.com/matches/2027-round-24-port-adelaide-vs-gold-coast-suns
+9289,24,2027-08-23 04:00:00+00,FRE,SYD,Optus Stadium,0.608,9.6,https://speccynightly.com/matches/2027-round-24-fremantle-vs-sydney-swans

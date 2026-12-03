@@ -1,0 +1,19 @@
+team,name,picks,games,expected_games,return_pct
+MELB,Melbourne,52,2261,1917.2,117.9
+HAW,Hawthorn,51,1807,1596.7,113.2
+WB,Western Bulldogs,60,2363,2086.9,113.2
+BL,Brisbane Lions,65,2709,2427.6,111.6
+FRE,Fremantle,61,2389,2186.4,109.3
+SYD,Sydney Swans,55,1970,1914.5,102.9
+STK,St Kilda,60,2048,2001.2,102.3
+PORT,Port Adelaide,48,1734,1728.2,100.3
+NMFC,North Melbourne,63,2188,2289.3,95.6
+WCE,West Coast Eagles,64,1898,1997.9,95
+GCFC,Gold Coast SUNS,51,2083,2202.9,94.6
+GEEL,Geelong Cats,62,1796,1915.7,93.8
+ADEL,Adelaide Crows,48,1715,1830.1,93.7
+COLL,Collingwood,54,1758,1883.5,93.3
+RICH,Richmond,58,1740,1895.8,91.8
+ESS,Essendon,61,1842,2040.2,90.3
+GWS,GWS GIANTS,72,3160,3505.9,90.1
+CARL,Carlton,52,1684,1912.3,88.1

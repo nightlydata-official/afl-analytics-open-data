@@ -1,0 +1,329 @@
+team,venue,city,games,wins,draws,losses,win_pct,points_for,points_against
+ADEL,Adelaide Oval,Adelaide,162,97,1,64,60.2,14744,12589
+ADEL,Marvel Stadium,Melbourne,33,19,0,14,57.6,3395,2952
+ADEL,MCG,Melbourne,32,12,1,19,39.1,2847,2996
+ADEL,AAMI Stadium,Adelaide,26,17,0,9,65.4,2429,2066
+ADEL,People First Stadium,Gold Coast,14,7,0,7,50,1276,1134
+ADEL,Gabba,Brisbane,13,5,0,8,38.5,1181,1162
+ADEL,SCG,Sydney,10,5,0,5,50,900,938
+ADEL,GMHBA Stadium,Geelong,10,0,0,10,0,706,970
+ADEL,Optus Stadium,Perth,10,4,0,6,40,824,849
+ADEL,Domain Stadium,Perth,8,4,0,4,50,752,683
+ADEL,ENGIE Stadium,Sydney,6,3,0,3,50,762,508
+ADEL,Ninja Stadium,Hobart,4,2,0,2,50,433,385
+ADEL,Mars Stadium,Ballarat,4,1,0,3,25,246,373
+ADEL,UTAS Stadium,Launceston,4,1,0,3,25,288,300
+ADEL,TIO Stadium,Darwin,3,2,0,1,66.7,293,270
+ADEL,Corroboree Group Oval Manuka,Canberra,1,0,0,1,0,92,106
+ADEL,TIO Traeger Park,Alice Springs,1,0,0,1,0,55,146
+ADEL,Cazalys Stadium,Cairns,1,1,0,0,100,66,60
+BL,Gabba,Brisbane,173,103,0,70,59.5,15795,14890
+BL,Marvel Stadium,Melbourne,45,22,0,23,48.9,3962,4338
+BL,MCG,Melbourne,35,14,0,21,40,3009,3261
+BL,People First Stadium,Gold Coast,20,12,0,8,60,1629,1652
+BL,Adelaide Oval,Adelaide,15,4,1,10,30,1186,1540
+BL,Optus Stadium,Perth,9,6,0,3,66.7,841,663
+BL,GMHBA Stadium,Geelong,9,2,0,7,22.2,748,926
+BL,SCG,Sydney,8,2,0,6,25,592,849
+BL,UTAS Stadium,Launceston,8,2,0,6,25,690,863
+BL,Domain Stadium,Perth,7,0,0,7,0,375,793
+BL,ENGIE Stadium,Sydney,7,3,0,4,42.9,560,679
+BL,Corroboree Group Oval Manuka,Canberra,3,2,0,1,66.7,266,259
+BL,Ninja Stadium,Hobart,3,2,1,0,83.3,254,196
+BL,Norwood Oval,Adelaide,2,2,0,0,100,230,139
+BL,AAMI Stadium,Adelaide,2,1,0,1,50,166,164
+BL,Mars Stadium,Ballarat,2,0,0,2,0,130,165
+BL,Cazalys Stadium,Cairns,1,1,0,0,100,73,41
+BL,Barossa Park,Lyndoch,1,1,0,0,100,92,66
+BL,Westpac Stadium,Wellington,1,1,0,0,100,82,79
+BL,TIO Stadium,Darwin,1,1,0,0,100,94,75
+BL,Adelaide Hills,Mt Barker,1,1,0,0,100,152,77
+CARL,MCG,Melbourne,128,53,2,73,42.2,10098,10841
+CARL,Marvel Stadium,Melbourne,111,47,1,63,42.8,9626,10073
+CARL,Gabba,Brisbane,16,4,0,12,25,1266,1456
+CARL,Adelaide Oval,Adelaide,14,4,0,10,28.6,977,1408
+CARL,People First Stadium,Gold Coast,13,7,0,6,53.8,944,907
+CARL,SCG,Sydney,13,1,0,12,7.7,809,1273
+CARL,Optus Stadium,Perth,13,7,0,6,53.8,1068,895
+CARL,Domain Stadium,Perth,9,3,0,6,33.3,622,764
+CARL,ENGIE Stadium,Sydney,9,3,0,6,33.3,690,919
+CARL,GMHBA Stadium,Geelong,3,1,0,2,33.3,185,279
+CARL,AAMI Stadium,Adelaide,2,1,0,1,50,149,202
+CARL,UTAS Stadium,Launceston,2,0,0,2,0,143,167
+CARL,Westpac Stadium,Wellington,1,1,0,0,100,121,81
+CARL,ANZ Stadium,Sydney,1,0,0,1,0,62,86
+CARL,TIO Stadium,Darwin,1,1,0,0,100,60,27
+CARL,Ninja Stadium,Hobart,1,0,0,1,0,30,116
+COLL,MCG,Melbourne,213,122,5,86,58.5,18486,17293
+COLL,Marvel Stadium,Melbourne,44,26,0,18,59.1,3922,3527
+COLL,Gabba,Brisbane,20,12,0,8,60,1592,1496
+COLL,Adelaide Oval,Adelaide,18,12,0,6,66.7,1391,1228
+COLL,Optus Stadium,Perth,13,8,1,4,65.4,1016,972
+COLL,SCG,Sydney,11,3,0,8,27.3,787,922
+COLL,People First Stadium,Gold Coast,10,6,0,4,60,931,748
+COLL,ENGIE Stadium,Sydney,9,4,0,5,44.4,805,749
+COLL,Domain Stadium,Perth,6,1,0,5,16.7,437,622
+COLL,ANZ Stadium,Sydney,4,3,0,1,75,337,306
+COLL,AAMI Stadium,Adelaide,2,1,0,1,50,126,135
+ESS,Marvel Stadium,Melbourne,122,61,0,61,50,10541,11384
+ESS,MCG,Melbourne,107,38,2,67,36.4,8375,9366
+ESS,Adelaide Oval,Adelaide,18,9,0,9,50,1352,1639
+ESS,People First Stadium,Gold Coast,17,6,1,10,38.2,1267,1450
+ESS,Optus Stadium,Perth,14,6,0,8,42.9,1086,1210
+ESS,Gabba,Brisbane,12,4,0,8,33.3,768,1044
+ESS,SCG,Sydney,11,1,0,10,9.1,756,1073
+ESS,ENGIE Stadium,Sydney,11,4,0,7,36.4,912,1046
+ESS,Domain Stadium,Perth,9,3,0,6,33.3,619,909
+ESS,GMHBA Stadium,Geelong,5,1,0,4,20,315,476
+ESS,AAMI Stadium,Adelaide,3,2,0,1,66.7,344,263
+ESS,UTAS Stadium,Launceston,2,1,0,1,50,122,158
+ESS,TIO Stadium,Darwin,1,0,0,1,0,61,73
+ESS,ANZ Stadium,Sydney,1,0,0,1,0,60,72
+FRE,Optus Stadium,Perth,108,68,1,39,63.4,8671,7820
+FRE,Domain Stadium,Perth,76,50,0,26,65.8,6566,5621
+FRE,Marvel Stadium,Melbourne,40,19,1,20,48.8,3304,3402
+FRE,MCG,Melbourne,31,15,0,16,48.4,2547,2599
+FRE,Adelaide Oval,Adelaide,19,7,0,12,36.8,1273,1724
+FRE,People First Stadium,Gold Coast,14,7,0,7,50,904,916
+FRE,GMHBA Stadium,Geelong,10,4,0,6,40,720,917
+FRE,SCG,Sydney,9,3,1,5,38.9,685,859
+FRE,Gabba,Brisbane,7,3,0,4,42.9,627,602
+FRE,UTAS Stadium,Launceston,7,1,0,6,14.3,492,685
+FRE,ENGIE Stadium,Sydney,5,1,0,4,20,346,495
+FRE,AAMI Stadium,Adelaide,4,2,0,2,50,303,307
+FRE,Corroboree Group Oval Manuka,Canberra,4,2,0,2,50,334,342
+FRE,TIO Stadium,Darwin,3,1,0,2,33.3,200,223
+FRE,Cazalys Stadium,Cairns,2,1,0,1,50,91,107
+FRE,Hands Oval,Bunbury,1,1,0,0,100,155,31
+FRE,Norwood Oval,Adelaide,1,1,0,0,100,100,90
+FRE,TIO Traeger Park,Alice Springs,1,1,0,0,100,141,49
+FRE,Ninja Stadium,Hobart,1,0,0,1,0,49,107
+FRE,Barossa Park,Lyndoch,1,1,0,0,100,108,47
+FRE,ANZ Stadium,Sydney,1,0,0,1,0,69,93
+GCFC,People First Stadium,Gold Coast,143,63,2,78,44.8,11779,12362
+GCFC,Marvel Stadium,Melbourne,42,14,0,28,33.3,3255,3914
+GCFC,MCG,Melbourne,20,7,0,13,35,1634,1998
+GCFC,Gabba,Brisbane,19,2,0,17,10.5,1226,1933
+GCFC,Adelaide Oval,Adelaide,14,0,0,14,0,865,1484
+GCFC,Optus Stadium,Perth,12,4,0,8,33.3,908,987
+GCFC,TIO Stadium,Darwin,12,10,0,2,83.3,1168,874
+GCFC,SCG,Sydney,10,4,0,6,40,754,937
+GCFC,GMHBA Stadium,Geelong,9,0,0,9,0,491,982
+GCFC,Domain Stadium,Perth,8,1,0,7,12.5,583,943
+GCFC,ENGIE Stadium,Sydney,8,0,0,8,0,454,927
+GCFC,Cazalys Stadium,Cairns,7,2,0,5,28.6,443,586
+GCFC,UTAS Stadium,Launceston,6,0,0,6,0,332,573
+GCFC,Corroboree Group Oval Manuka,Canberra,5,2,0,3,40,410,497
+GCFC,Mars Stadium,Ballarat,4,1,0,3,25,291,366
+GCFC,AAMI Stadium,Adelaide,2,0,0,2,0,158,266
+GCFC,Adelaide Arena at Jiangwan Stadium,Shanghai,2,0,0,2,0,80,192
+GCFC,Ninja Stadium,Hobart,2,0,0,2,0,160,204
+GCFC,Norwood Oval,Adelaide,2,0,0,2,0,158,200
+GCFC,Barossa Park,Lyndoch,1,1,0,0,100,141,89
+GCFC,TIO Traeger Park,Alice Springs,1,0,0,1,0,87,122
+GCFC,Adelaide Hills,Mt Barker,1,0,0,1,0,89,117
+GCFC,Riverway Stadium,Townsville,1,0,0,1,0,76,80
+GEEL,GMHBA Stadium,Geelong,122,101,0,21,82.8,12350,8356
+GEEL,MCG,Melbourne,94,56,0,38,59.6,8418,7643
+GEEL,Marvel Stadium,Melbourne,39,27,1,11,70.5,3992,3277
+GEEL,Adelaide Oval,Adelaide,25,14,0,11,56,2214,2037
+GEEL,Gabba,Brisbane,17,11,0,6,64.7,1503,1063
+GEEL,Optus Stadium,Perth,14,6,0,8,42.9,1076,1083
+GEEL,People First Stadium,Gold Coast,12,7,0,5,58.3,1004,907
+GEEL,SCG,Sydney,11,5,1,5,50,899,947
+GEEL,Domain Stadium,Perth,8,3,0,5,37.5,696,681
+GEEL,ENGIE Stadium,Sydney,6,2,1,3,41.7,550,555
+GEEL,AAMI Stadium,Adelaide,3,1,0,2,33.3,280,284
+GEEL,Corroboree Group Oval Manuka,Canberra,3,2,0,1,66.7,233,166
+GEEL,Ninja Stadium,Hobart,3,3,0,0,100,289,169
+GEEL,Norwood Oval,Adelaide,1,1,0,0,100,122,76
+GEEL,TIO Stadium,Darwin,1,0,0,1,0,100,164
+GEEL,ANZ Stadium,Sydney,1,0,0,1,0,77,120
+GWS,ENGIE Stadium,Sydney,114,69,1,44,61,10540,9711
+GWS,Corroboree Group Oval Manuka,Canberra,42,20,0,22,47.6,3593,3570
+GWS,Marvel Stadium,Melbourne,39,14,1,24,37.2,3179,3495
+GWS,MCG,Melbourne,33,10,0,23,30.3,2325,3002
+GWS,Adelaide Oval,Adelaide,21,9,0,12,42.9,1591,1787
+GWS,SCG,Sydney,15,5,0,10,33.3,1158,1423
+GWS,People First Stadium,Gold Coast,14,8,0,6,57.1,1075,1109
+GWS,Gabba,Brisbane,13,7,0,6,53.8,1166,1210
+GWS,Optus Stadium,Perth,12,3,0,9,25,841,931
+GWS,GMHBA Stadium,Geelong,9,5,0,4,55.6,667,809
+GWS,Domain Stadium,Perth,8,2,0,6,25,507,984
+GWS,Ninja Stadium,Hobart,6,3,1,2,58.3,520,599
+GWS,ANZ Stadium,Sydney,5,1,0,4,20,334,505
+GWS,UTAS Stadium,Launceston,5,1,1,3,30,371,471
+GWS,Mars Stadium,Ballarat,3,1,0,2,33.3,203,236
+GWS,TIO Traeger Park,Alice Springs,2,2,0,0,100,166,115
+GWS,AAMI Stadium,Adelaide,2,0,0,2,0,128,230
+GWS,Norwood Oval,Adelaide,2,2,0,0,100,187,157
+GWS,Adelaide Hills,Mt Barker,1,1,0,0,100,117,89
+GWS,Barossa Park,Lyndoch,1,1,0,0,100,131,75
+GWS,Blacktown ISP,Sydney,1,0,0,1,0,69,150
+HAW,MCG,Melbourne,158,93,4,61,60.1,14977,12959
+HAW,UTAS Stadium,Launceston,58,46,1,11,80.2,5623,4196
+HAW,Marvel Stadium,Melbourne,48,32,0,16,66.7,4682,3842
+HAW,Adelaide Oval,Adelaide,23,10,0,13,43.5,1997,1911
+HAW,Optus Stadium,Perth,13,6,0,7,46.2,1008,898
+HAW,SCG,Sydney,10,6,0,4,60,755,814
+HAW,ENGIE Stadium,Sydney,10,1,0,9,10,713,961
+HAW,Domain Stadium,Perth,8,4,0,4,50,698,636
+HAW,People First Stadium,Gold Coast,6,2,0,4,33.3,470,575
+HAW,Gabba,Brisbane,5,1,0,4,20,411,515
+HAW,ANZ Stadium,Sydney,3,2,0,1,66.7,346,264
+HAW,AAMI Stadium,Adelaide,3,3,0,0,100,321,219
+HAW,GMHBA Stadium,Geelong,2,0,0,2,0,106,218
+HAW,Corroboree Group Oval Manuka,Canberra,2,1,0,1,50,167,113
+HAW,TIO Stadium,Darwin,2,0,0,2,0,150,225
+HAW,Ninja Stadium,Hobart,1,1,0,0,100,121,75
+HAW,Norwood Oval,Adelaide,1,0,0,1,0,75,77
+MELB,MCG,Melbourne,181,85,1,95,47.2,14800,15396
+MELB,Marvel Stadium,Melbourne,36,16,0,20,44.4,3143,3190
+MELB,Adelaide Oval,Adelaide,24,13,0,11,54.2,1957,1738
+MELB,Optus Stadium,Perth,14,8,0,6,57.1,1257,1101
+MELB,Gabba,Brisbane,12,6,0,6,50,1063,1027
+MELB,TIO Traeger Park,Alice Springs,12,4,0,8,33.3,913,1080
+MELB,People First Stadium,Gold Coast,11,7,0,4,63.6,955,845
+MELB,GMHBA Stadium,Geelong,10,2,0,8,20,660,1018
+MELB,TIO Stadium,Darwin,8,2,0,6,25,572,698
+MELB,Domain Stadium,Perth,7,1,0,6,14.3,404,786
+MELB,SCG,Sydney,7,2,0,5,28.6,486,655
+MELB,ENGIE Stadium,Sydney,5,3,0,2,60,402,389
+MELB,Ninja Stadium,Hobart,5,2,0,3,40,492,444
+MELB,Corroboree Group Oval Manuka,Canberra,4,2,0,2,50,304,325
+MELB,Cazalys Stadium,Cairns,2,0,0,2,0,79,114
+MELB,UTAS Stadium,Launceston,1,1,0,0,100,125,90
+MELB,AAMI Stadium,Adelaide,1,0,0,1,0,52,120
+NMFC,Marvel Stadium,Melbourne,162,69,0,93,42.6,14494,14912
+NMFC,Ninja Stadium,Hobart,41,19,2,20,48.8,3639,3625
+NMFC,MCG,Melbourne,25,11,0,14,44,2090,2341
+NMFC,People First Stadium,Gold Coast,17,4,0,13,23.5,1078,1393
+NMFC,Adelaide Oval,Adelaide,15,0,0,15,0,1006,1639
+NMFC,Optus Stadium,Perth,12,5,0,7,41.7,808,1047
+NMFC,Gabba,Brisbane,11,4,0,7,36.4,907,953
+NMFC,Domain Stadium,Perth,10,2,0,8,20,665,910
+NMFC,GMHBA Stadium,Geelong,9,1,0,8,11.1,539,963
+NMFC,SCG,Sydney,8,2,0,6,25,558,749
+NMFC,UTAS Stadium,Launceston,7,1,0,6,14.3,490,869
+NMFC,ENGIE Stadium,Sydney,4,3,0,1,75,384,319
+NMFC,Corroboree Group Oval Manuka,Canberra,3,1,0,2,33.3,303,289
+NMFC,AAMI Stadium,Adelaide,2,0,0,2,0,163,174
+NMFC,Hands Oval,Bunbury,2,1,0,1,50,93,207
+NMFC,Barossa Park,Lyndoch,2,0,0,2,0,155,233
+NMFC,ANZ Stadium,Sydney,2,1,0,1,50,142,187
+NMFC,TIO Stadium,Darwin,2,0,0,2,0,99,229
+NMFC,Cazalys Stadium,Cairns,1,0,0,1,0,39,55
+NMFC,Norwood Oval,Adelaide,1,0,0,1,0,42,112
+NMFC,Adelaide Hills,Mt Barker,1,0,0,1,0,77,152
+PORT,Adelaide Oval,Adelaide,163,97,0,66,59.5,14334,12357
+PORT,Marvel Stadium,Melbourne,39,20,0,19,51.3,3463,3591
+PORT,MCG,Melbourne,29,14,1,14,50,2412,2404
+PORT,AAMI Stadium,Adelaide,24,11,0,13,45.8,2007,2247
+PORT,People First Stadium,Gold Coast,13,11,0,2,84.6,1025,717
+PORT,Gabba,Brisbane,13,5,0,8,38.5,1081,1120
+PORT,Optus Stadium,Perth,10,4,0,6,40,735,817
+PORT,SCG,Sydney,9,4,0,5,44.4,695,848
+PORT,Domain Stadium,Perth,8,3,0,5,37.5,636,714
+PORT,GMHBA Stadium,Geelong,7,1,0,6,14.3,542,736
+PORT,Ninja Stadium,Hobart,4,3,0,1,75,440,252
+PORT,UTAS Stadium,Launceston,4,0,0,4,0,246,390
+PORT,TIO Traeger Park,Alice Springs,4,3,0,1,75,400,288
+PORT,Corroboree Group Oval Manuka,Canberra,4,2,0,2,50,344,410
+PORT,ENGIE Stadium,Sydney,3,1,0,2,33.3,249,230
+PORT,TIO Stadium,Darwin,3,1,0,2,33.3,215,221
+PORT,Adelaide Arena at Jiangwan Stadium,Shanghai,3,3,0,0,100,331,149
+PORT,Mars Stadium,Ballarat,3,2,0,1,66.7,215,244
+PORT,Cazalys Stadium,Cairns,1,1,0,0,100,43,42
+RICH,MCG,Melbourne,194,105,4,85,55.2,16258,15660
+RICH,Marvel Stadium,Melbourne,43,17,1,25,40.7,3599,3952
+RICH,Adelaide Oval,Adelaide,24,9,0,15,37.5,1773,2111
+RICH,People First Stadium,Gold Coast,15,11,0,4,73.3,1253,930
+RICH,Optus Stadium,Perth,13,7,0,6,53.8,1168,1087
+RICH,Gabba,Brisbane,13,8,0,5,61.5,1103,1019
+RICH,ENGIE Stadium,Sydney,10,5,0,5,50,979,768
+RICH,Domain Stadium,Perth,8,5,0,3,62.5,706,570
+RICH,SCG,Sydney,5,1,0,4,20,365,627
+RICH,GMHBA Stadium,Geelong,5,0,0,5,0,328,511
+RICH,Ninja Stadium,Hobart,4,0,0,4,0,295,483
+RICH,AAMI Stadium,Adelaide,3,2,0,1,66.7,292,233
+RICH,Barossa Park,Lyndoch,2,0,0,2,0,122,239
+RICH,Cazalys Stadium,Cairns,2,1,0,1,50,141,134
+RICH,ANZ Stadium,Sydney,1,1,0,0,100,68,65
+RICH,Norwood Oval,Adelaide,1,0,0,1,0,60,67
+RICH,Corroboree Group Oval Manuka,Canberra,1,0,0,1,0,23,111
+RICH,TIO Stadium,Darwin,1,1,0,0,100,73,61
+STK,Marvel Stadium,Melbourne,179,88,2,89,49.7,15158,15484
+STK,MCG,Melbourne,36,16,0,20,44.4,2881,3126
+STK,Adelaide Oval,Adelaide,22,5,0,17,22.7,1491,2101
+STK,People First Stadium,Gold Coast,13,7,0,6,53.8,1026,1011
+STK,Gabba,Brisbane,13,6,0,7,46.2,963,945
+STK,Optus Stadium,Perth,11,4,0,7,36.4,844,910
+STK,SCG,Sydney,9,1,0,8,11.1,611,905
+STK,GMHBA Stadium,Geelong,9,0,0,9,0,547,943
+STK,Domain Stadium,Perth,7,1,0,6,14.3,464,757
+STK,ENGIE Stadium,Sydney,6,3,0,3,50,459,506
+STK,Corroboree Group Oval Manuka,Canberra,4,2,0,2,50,366,322
+STK,UTAS Stadium,Launceston,4,1,0,3,25,321,289
+STK,Ninja Stadium,Hobart,4,1,0,3,25,296,373
+STK,Westpac Stadium,Wellington,3,0,0,3,0,223,282
+STK,AAMI Stadium,Adelaide,3,0,0,3,0,243,291
+STK,Cazalys Stadium,Cairns,2,0,0,2,0,102,109
+STK,TIO Traeger Park,Alice Springs,2,1,0,1,50,140,115
+STK,Norwood Oval,Adelaide,2,1,0,1,50,149,170
+STK,Riverway Stadium,Townsville,1,1,0,0,100,80,76
+STK,Adelaide Arena at Jiangwan Stadium,Shanghai,1,0,0,1,0,69,139
+STK,TIO Stadium,Darwin,1,0,0,1,0,60,89
+SYD,SCG,Sydney,153,104,2,47,68.6,14597,11196
+SYD,MCG,Melbourne,44,22,0,22,50,3542,3572
+SYD,Marvel Stadium,Melbourne,42,31,0,11,73.8,4197,3323
+SYD,ANZ Stadium,Sydney,19,11,0,8,57.9,1698,1495
+SYD,Adelaide Oval,Adelaide,17,10,0,7,58.8,1386,1393
+SYD,Optus Stadium,Perth,13,9,0,4,69.2,1152,799
+SYD,Gabba,Brisbane,13,6,0,7,46.2,1011,1010
+SYD,People First Stadium,Gold Coast,12,7,0,5,58.3,1010,821
+SYD,GMHBA Stadium,Geelong,10,4,0,6,40,778,837
+SYD,ENGIE Stadium,Sydney,10,6,0,4,60,915,824
+SYD,Domain Stadium,Perth,9,4,0,5,44.4,760,682
+SYD,AAMI Stadium,Adelaide,4,3,0,1,75,357,247
+SYD,UTAS Stadium,Launceston,3,2,0,1,66.7,288,211
+SYD,Ninja Stadium,Hobart,3,3,0,0,100,293,240
+SYD,Cazalys Stadium,Cairns,2,1,0,1,50,108,119
+SYD,Norwood Oval,Adelaide,1,1,0,0,100,100,68
+SYD,Adelaide Hills,Mt Barker,1,1,0,0,100,104,78
+SYD,Westpac Stadium,Wellington,1,1,0,0,100,79,63
+WB,Marvel Stadium,Melbourne,179,102,1,76,57.3,16274,14916
+WB,MCG,Melbourne,32,18,0,14,56.3,2728,2763
+WB,Adelaide Oval,Adelaide,20,7,0,13,35,1402,1700
+WB,Mars Stadium,Ballarat,14,10,0,4,71.4,1255,956
+WB,Optus Stadium,Perth,13,4,0,9,30.8,1030,1149
+WB,People First Stadium,Gold Coast,12,7,0,5,58.3,847,874
+WB,GMHBA Stadium,Geelong,12,2,0,10,16.7,953,1150
+WB,Gabba,Brisbane,11,3,0,8,27.3,928,1086
+WB,SCG,Sydney,10,5,0,5,50,699,843
+WB,Corroboree Group Oval Manuka,Canberra,8,6,0,2,75,728,653
+WB,Domain Stadium,Perth,8,1,0,7,12.5,560,807
+WB,UTAS Stadium,Launceston,7,2,0,5,28.6,451,560
+WB,ENGIE Stadium,Sydney,6,4,0,2,66.7,538,507
+WB,Cazalys Stadium,Cairns,5,5,0,0,100,480,298
+WB,TIO Stadium,Darwin,4,2,0,2,50,312,282
+WB,AAMI Stadium,Adelaide,2,0,0,2,0,92,162
+WB,Norwood Oval,Adelaide,1,0,0,1,0,97,118
+WCE,Optus Stadium,Perth,108,46,0,62,42.6,8398,9513
+WCE,Domain Stadium,Perth,76,52,0,24,68.4,7638,5826
+WCE,Marvel Stadium,Melbourne,43,15,0,28,34.9,3487,4101
+WCE,MCG,Melbourne,30,10,0,20,33.3,2398,2605
+WCE,Adelaide Oval,Adelaide,22,10,0,12,45.5,1648,2201
+WCE,Gabba,Brisbane,15,8,0,7,53.3,1152,1212
+WCE,People First Stadium,Gold Coast,12,3,1,8,29.2,883,1005
+WCE,ENGIE Stadium,Sydney,9,3,0,6,33.3,727,892
+WCE,GMHBA Stadium,Geelong,7,0,0,7,0,343,887
+WCE,SCG,Sydney,5,1,0,4,20,306,554
+WCE,AAMI Stadium,Adelaide,4,2,0,2,50,327,327
+WCE,Ninja Stadium,Hobart,4,2,0,2,50,304,347
+WCE,UTAS Stadium,Launceston,2,0,0,2,0,105,265
+WCE,Hands Oval,Bunbury,1,0,0,1,0,52,62
+WCE,Blacktown ISP,Sydney,1,1,0,0,100,150,69
+WCE,TIO Traeger Park,Alice Springs,1,1,0,0,100,91,78
+WCE,Norwood Oval,Adelaide,1,0,0,1,0,76,122
+WCE,TIO Stadium,Darwin,1,1,0,0,100,114,60
+WCE,Adelaide Hills,Mt Barker,1,0,0,1,0,78,104

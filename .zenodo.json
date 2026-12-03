@@ -1,0 +1,44 @@
+{
+ "title": "AFL Analytics Open Data (Speccy Nightly)",
+ "upload_type": "dataset",
+ "description": "<p>Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated weekly from <a href=\"https://speccynightly.com\">speccynightly.com</a>.</p>",
+ "creators": [
+  {
+   "name": "Speccy Nightly",
+   "affiliation": "CR OU OÜ"
+  }
+ ],
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "version": "2026.12.03",
+ "keywords": [
+  "australian-football",
+  "sports",
+  "tabular",
+  "afl",
+  "sports analytics",
+  "open data"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://speccynightly.com/data-license",
+   "relation": "isDocumentedBy",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://github.com/nightlydata-official/afl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://huggingface.co/datasets/nightlydata/afl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  },
+  {
+   "identifier": "https://www.kaggle.com/datasets/nightlydata/afl-analytics-open-data",
+   "relation": "isIdenticalTo",
+   "resource_type": "dataset"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+season,predicted_winner,predicted_votes,real_winner,real_votes,real_winner_rank_in_prediction,top10_overlap,three_vote_hit_rate,games
+2022,Clayton Oliver,29.8,Patrick Cripps,29,4,9,0.641,198
+2023,Nick Daicos,29.1,Lachie Neale,31,7,7,0.507,207
+2024,Nick Daicos,28.6,Patrick Cripps,45,2,6,0.488,207
+2025,Nick Daicos,30.9,Matt Rowell,39,8,6,0.517,207
+2026,Nick Daicos,40.9,Nick Daicos,47,1,9,0.734,207
