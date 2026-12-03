@@ -8,11 +8,12 @@ authors:
     website: "https://speccynightly.com"
 version: "2026.12.03"
 date-released: "2026-12-03"
+doi: "10.5281/zenodo.24786108"
 license: CC-BY-4.0
 url: "https://speccynightly.com/data-license"
 repository: "https://github.com/nightlydata-official/afl-analytics-open-data"
 keywords:
-  - "australian-football"
+  - "football"
   - "sports"
   - "tabular"
   - "afl"

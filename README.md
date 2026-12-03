@@ -78,6 +78,8 @@ Career milestones players are closest to (games, goals, disposals, tackles), wit
 Live JSON: https://speccynightly.com/api/open?part=milestones
 
 ## How to cite
+DOI: [10.5281/zenodo.24786108](https://doi.org/10.5281/zenodo.24786108) (Zenodo, always resolves to the latest version)
+
 
 > Source: Speccy Nightly, speccynightly.com (CC BY 4.0)
 
