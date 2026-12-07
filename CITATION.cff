@@ -6,8 +6,8 @@ abstract: "Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote m
 authors:
   - name: "Speccy Nightly"
     website: "https://speccynightly.com"
-version: "2026.12.03"
-date-released: "2026-12-03"
+version: "2026.12.07"
+date-released: "2026-12-07"
 doi: "10.5281/zenodo.24786108"
 license: CC-BY-4.0
 url: "https://speccynightly.com/data-license"

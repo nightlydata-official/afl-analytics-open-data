@@ -1,0 +1,271 @@
+team,name,season,ladder_pos,wins,losses,draws,percentage,finals_games,finals_wins,result,premiers,elo_end,coach,url
+ADEL,Adelaide Crows,2012,2,17,5,0,132.5,3,1,Out in the Preliminary Finals,false,1624,Brenton Sanderson,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2013,11,10,12,0,108.1,0,0,,false,1514,Brenton Sanderson,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2014,10,11,11,0,114.1,0,0,,false,1530,Brenton Sanderson,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2015,7,13,8,1,115.7,2,1,Out in the Semi Finals,false,1587,Phil Walsh,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2016,5,16,6,0,138.3,2,1,Out in the Semi Finals,false,1669,Don Pyke,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2017,1,15,6,1,136,3,2,Lost Grand Final,false,1677,Don Pyke,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2018,12,12,10,0,104.1,0,0,,false,1565,Don Pyke,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2019,11,10,12,0,100.9,0,0,,false,1462,Don Pyke,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2020,18,3,14,0,64.4,0,0,,false,1346,Matthew Nicks,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2021,15,7,15,0,82,0,0,,false,1348,Matthew Nicks,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2022,14,8,14,0,86.7,0,0,,false,1373,Matthew Nicks,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2023,10,11,12,0,116.8,0,0,,false,1503,Matthew Nicks,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2024,15,8,14,1,99.1,0,0,,false,1457,Matthew Nicks,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2025,1,18,5,0,139.3,2,0,Out in the Semi Finals,false,1632,Matthew Nicks,https://speccynightly.com/clubs/adelaide-crows#era
+ADEL,Adelaide Crows,2026,6,15,8,0,117.3,2,1,Out in the Semi Finals,false,1623,Matthew Nicks,https://speccynightly.com/clubs/adelaide-crows#era
+BL,Brisbane Lions,2012,13,10,12,0,91,0,0,,false,1461,Michael Voss,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2013,12,10,12,0,89.6,0,0,,false,1465,Michael Voss,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2014,15,7,15,0,69.3,0,0,,false,1388,Justin Leppitsch,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2015,17,4,18,0,67.5,0,0,,false,1280,Justin Leppitsch,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2016,17,3,19,0,61.6,0,0,,false,1216,Justin Leppitsch,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2017,18,5,17,0,74.3,0,0,,false,1258,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2018,15,5,17,0,89.1,0,0,,false,1332,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2019,2,16,6,0,118.3,2,0,Out in the Semi Finals,false,1568,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2020,2,14,3,0,124.9,2,1,Out in the Preliminary Finals,false,1641,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2021,4,15,7,0,133.3,2,0,Out in the Semi Finals,false,1606,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2022,6,15,7,0,119.3,3,2,Out in the Preliminary Finals,false,1639,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2023,2,17,6,0,123.1,3,2,Lost Grand Final,false,1702,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2024,5,14,8,1,121.9,4,4,Premiers,true,1736,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2025,3,16,6,1,114.2,4,3,Premiers,true,1775,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+BL,Brisbane Lions,2026,3,16,7,0,121.7,4,3,Premiers,true,1748,Chris Fagan,https://speccynightly.com/clubs/brisbane-lions#era
+CARL,Carlton,2012,10,11,11,0,108,0,0,,false,1488,Brett Ratten,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2013,9,11,11,0,106.7,2,1,Out in the Semi Finals,false,1516,Mick Malthouse,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2014,13,7,14,1,89.7,0,0,,false,1438,Mick Malthouse,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2015,18,4,18,0,64.8,0,0,,false,1275,John Barker,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2016,14,7,15,0,79.3,0,0,,false,1303,Brendon Bolton,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2017,16,6,16,0,78.2,0,0,,false,1302,Brendon Bolton,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2018,18,2,20,0,59.3,0,0,,false,1186,Brendon Bolton,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2019,16,7,15,0,84.5,0,0,,false,1347,Brendon Bolton,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2020,11,7,10,0,94.3,0,0,,false,1392,David Teague,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2021,13,8,14,0,88.5,0,0,,false,1383,David Teague,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2022,9,12,10,0,108.3,0,0,,false,1468,Michael Voss,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2023,5,13,9,1,113.3,3,2,Out in the Preliminary Finals,false,1602,Michael Voss,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2024,8,13,10,0,110.2,1,0,Out in the Finals Week 1,false,1529,Michael Voss,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2025,11,9,14,0,96.7,0,0,,false,1446,Michael Voss,https://speccynightly.com/clubs/carlton#era
+CARL,Carlton,2026,10,12,10,1,101.5,2,1,Out in the Qualifying & Elimination Finals,false,1586,Josh Fraser,https://speccynightly.com/clubs/carlton#era
+COLL,Collingwood,2012,4,16,6,0,116.5,3,1,Out in the Preliminary Finals,false,1603,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2013,6,14,8,0,115,1,0,Out in the Finals Week 1,false,1587,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2014,11,11,11,0,94.1,0,0,,false,1467,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2015,12,10,12,0,106.3,0,0,,false,1453,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2016,12,9,13,0,95.6,0,0,,false,1459,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2017,13,9,12,1,99,0,0,,false,1464,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2018,3,15,7,0,120.4,4,2,Lost Grand Final,false,1640,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2019,4,15,7,0,117.7,2,1,Out in the Preliminary Finals,false,1628,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2020,8,9,7,1,109.5,2,1,Out in the Semi Finals,false,1559,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2021,17,6,16,0,85.6,0,0,,false,1381,Nathan Buckley,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2022,4,16,6,0,104.3,3,1,Out in the Preliminary Finals,false,1602,Craig McRae,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2023,1,18,5,0,127,3,3,Premiers,true,1693,Craig McRae,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2024,9,12,9,2,102.5,0,0,,false,1575,Craig McRae,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2025,4,16,7,0,122.4,2,1,Out in the Preliminary Finals,false,1637,Craig McRae,https://speccynightly.com/clubs/collingwood#era
+COLL,Collingwood,2026,9,12,9,2,102.4,1,0,Out in the Wildcard Finals,false,1559,Craig McRae,https://speccynightly.com/clubs/collingwood#era
+ESS,Essendon,2012,11,11,11,0,100,0,0,,false,1441,James Hird,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2013,7,14,8,0,107.3,0,0,,false,1504,James Hird,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2014,7,12,9,1,106.3,1,0,Out in the Finals Week 1,false,1542,Mark Thompson,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2015,15,6,16,0,74,0,0,,false,1325,James Hird,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2016,18,3,19,0,61,0,0,,false,1220,John Worsfold,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2017,7,12,10,0,106.5,1,0,Out in the Finals Week 1,false,1480,John Worsfold,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2018,11,12,10,0,105.1,0,0,,false,1576,John Worsfold,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2019,8,12,10,0,95.4,1,0,Out in the Finals Week 1,false,1513,John Worsfold,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2020,13,6,10,1,79.2,0,0,,false,1434,John Worsfold,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2021,8,11,11,0,109.1,1,0,Out in the Finals Week 1,false,1502,Ben Rutten,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2022,15,7,15,0,83.2,0,0,,false,1394,Ben Rutten,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2023,11,11,12,0,89.7,0,0,,false,1418,Brad Scott,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2024,11,11,11,1,93.5,0,0,,false,1436,Brad Scott,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2025,15,6,17,0,69.5,0,0,,false,1290,Brad Scott,https://speccynightly.com/clubs/essendon#era
+ESS,Essendon,2026,18,2,21,0,64.6,0,0,,false,1190,Dean Solomon,https://speccynightly.com/clubs/essendon#era
+FRE,Fremantle,2012,7,14,8,0,115.7,2,1,Out in the Semi Finals,false,1627,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2013,3,16,5,1,134.1,3,2,Lost Grand Final,false,1689,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2014,4,16,6,0,130.4,2,0,Out in the Semi Finals,false,1646,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2015,1,17,5,0,118.7,2,1,Out in the Preliminary Finals,false,1641,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2016,16,4,18,0,74.3,0,0,,false,1359,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2017,14,8,14,0,74.4,0,0,,false,1332,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2018,14,8,14,0,76.2,0,0,,false,1348,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2019,13,9,13,0,91.9,0,0,,false,1386,Ross Lyon,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2020,12,7,10,0,93.7,0,0,,false,1434,Justin Longmuir,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2021,11,10,12,0,86.5,0,0,,false,1434,Justin Longmuir,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2022,5,15,6,1,117,2,1,Out in the Semi Finals,false,1590,Justin Longmuir,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2023,14,10,13,0,96.7,0,0,,false,1481,Justin Longmuir,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2024,10,12,10,1,111.9,0,0,,false,1516,Justin Longmuir,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2025,6,16,7,0,109,1,0,Out in the Finals Week 1,false,1615,Justin Longmuir,https://speccynightly.com/clubs/fremantle#era
+FRE,Fremantle,2026,1,19,4,0,137.2,4,2,Lost Grand Final,false,1694,Justin Longmuir,https://speccynightly.com/clubs/fremantle#era
+GWS,GWS GIANTS,2012,18,2,20,0,46.2,0,0,,false,1224,Kevin Sheedy,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2013,18,1,21,0,51,0,0,,false,1138,Kevin Sheedy,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2014,16,6,16,0,76.7,0,0,,false,1281,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2015,11,11,11,0,99,0,0,,false,1395,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2016,4,16,6,0,143.1,2,1,Out in the Preliminary Finals,false,1663,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2017,4,14,6,2,114.8,3,1,Out in the Preliminary Finals,false,1632,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2018,7,13,8,1,114.3,2,1,Out in the Semi Finals,false,1601,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2019,6,13,9,0,115.4,4,3,Lost Grand Final,false,1576,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2020,10,8,9,0,95.6,0,0,,false,1484,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2021,7,11,10,1,99.7,2,1,Out in the Semi Finals,false,1562,Leon Cameron,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2022,16,6,16,0,84.6,0,0,,false,1392,Mark McVeigh,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2023,7,13,10,0,107.1,3,2,Out in the Preliminary Finals,false,1601,Adam Kingsley,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2024,4,15,8,0,109.1,2,0,Out in the Semi Finals,false,1594,Adam Kingsley,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2025,5,16,7,0,115.3,1,0,Out in the Finals Week 1,false,1622,Adam Kingsley,https://speccynightly.com/clubs/gws-giants#era
+GWS,GWS GIANTS,2026,12,10,13,0,98.9,0,0,,false,1495,Adam Kingsley,https://speccynightly.com/clubs/gws-giants#era
+GEEL,Geelong Cats,2012,6,15,7,0,117.1,1,0,Out in the Finals Week 1,false,1614,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2013,2,18,4,0,135.6,3,1,Out in the Preliminary Finals,false,1697,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2014,3,17,5,0,113.8,2,0,Out in the Semi Finals,false,1642,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2015,10,11,9,2,101.1,0,0,,false,1564,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2016,2,17,5,0,143.8,2,1,Out in the Preliminary Finals,false,1670,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2017,2,15,6,1,117.4,3,1,Out in the Preliminary Finals,false,1623,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2018,8,13,9,0,131.6,1,0,Out in the Finals Week 1,false,1574,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2019,1,16,6,0,135.7,3,1,Out in the Preliminary Finals,false,1614,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2020,4,12,5,0,136.8,4,2,Lost Grand Final,false,1674,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2021,3,16,6,0,126.7,3,1,Out in the Preliminary Finals,false,1649,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2022,1,18,4,0,144.2,3,3,Premiers,true,1791,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2023,12,10,12,1,112.6,0,0,,false,1528,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2024,3,15,8,0,112.2,2,1,Out in the Preliminary Finals,false,1594,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2025,2,17,6,0,141.5,3,2,Lost Grand Final,false,1688,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GEEL,Geelong Cats,2026,5,15,8,0,122.3,2,1,Out in the Semi Finals,false,1676,Chris Scott,https://speccynightly.com/clubs/geelong-cats#era
+GCFC,Gold Coast SUNS,2012,17,3,19,0,60.8,0,0,,false,1285,Guy McKenna,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2013,14,8,14,0,91.7,0,0,,false,1328,Guy McKenna,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2014,12,10,12,0,93.7,0,0,,false,1380,Guy McKenna,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2015,16,4,17,1,72.9,0,0,,false,1289,Rodney Eade,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2016,15,6,16,0,78.2,0,0,,false,1287,Rodney Eade,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2017,17,6,16,0,76,0,0,,false,1265,Rodney Eade,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2018,17,4,18,0,59.9,0,0,,false,1224,Stuart Dew,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2019,18,3,19,0,60.5,0,0,,false,1178,Stuart Dew,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2020,14,5,11,1,90.6,0,0,,false,1299,Stuart Dew,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2021,16,7,15,0,76.8,0,0,,false,1358,Stuart Dew,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2022,12,10,12,0,102.8,0,0,,false,1437,Stuart Dew,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2023,15,9,14,0,91.7,0,0,,false,1415,Stuart Dew,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2024,13,11,12,0,99.1,0,0,,false,1430,Damien Hardwick,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2025,7,15,8,0,124.9,2,1,Out in the Semi Finals,false,1576,Damien Hardwick,https://speccynightly.com/clubs/gold-coast-suns#era
+GCFC,Gold Coast SUNS,2026,13,9,14,0,94.5,0,0,,false,1455,Damien Hardwick,https://speccynightly.com/clubs/gold-coast-suns#era
+HAW,Hawthorn,2012,1,17,5,0,154.6,3,2,Lost Grand Final,false,1725,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2013,1,19,3,0,135.7,3,3,Premiers,true,1832,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2014,2,17,5,0,140.8,3,3,Premiers,true,1810,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2015,3,16,6,0,158.4,4,3,Premiers,true,1790,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2016,3,17,5,0,118.6,2,0,Out in the Semi Finals,false,1663,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2017,12,10,11,1,90.7,0,0,,false,1527,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2018,4,15,7,0,120.1,2,0,Out in the Semi Finals,false,1568,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2019,9,11,11,0,108.7,0,0,,false,1577,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2020,15,5,12,0,84.1,0,0,,false,1397,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2021,14,7,13,2,85.2,0,0,,false,1399,Alastair Clarkson,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2022,13,8,14,0,89.8,0,0,,false,1388,Sam Mitchell,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2023,16,7,16,0,80.2,0,0,,false,1369,Sam Mitchell,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2024,7,14,9,0,118.5,2,1,Out in the Semi Finals,false,1620,Sam Mitchell,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2025,8,15,8,0,120.9,3,2,Out in the Preliminary Finals,false,1678,Sam Mitchell,https://speccynightly.com/clubs/hawthorn#era
+HAW,Hawthorn,2026,4,15,6,2,120.1,2,1,Out in the Preliminary Finals,false,1654,Sam Mitchell,https://speccynightly.com/clubs/hawthorn#era
+MELB,Melbourne,2012,16,4,18,0,67.5,0,0,,false,1305,Mark Neeld,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2013,17,2,20,0,54.1,0,0,,false,1155,Mark Neeld,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2014,17,4,18,0,68.4,0,0,,false,1178,Paul Roos,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2015,13,7,15,0,77,0,0,,false,1323,Paul Roos,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2016,11,10,12,0,97.6,0,0,,false,1443,Paul Roos,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2017,9,12,10,0,105.2,0,0,,false,1517,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2018,5,14,8,0,131.4,3,2,Out in the Preliminary Finals,false,1645,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2019,17,5,17,0,78.6,0,0,,false,1350,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2020,9,9,8,0,107.8,0,0,,false,1481,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2021,1,17,4,1,130.8,3,3,Premiers,true,1738,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2022,2,16,6,0,130.5,2,0,Out in the Semi Finals,false,1643,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2023,4,16,7,0,125.2,2,0,Out in the Semi Finals,false,1646,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2024,14,11,12,0,98.5,0,0,,false,1497,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2025,14,7,16,0,93.3,0,0,,false,1379,Simon Goodwin,https://speccynightly.com/clubs/melbourne#era
+MELB,Melbourne,2026,7,15,8,0,109.6,1,0,Out in the Wildcard Finals,false,1532,Steven King,https://speccynightly.com/clubs/melbourne#era
+NMFC,North Melbourne,2012,8,14,8,0,112.5,1,0,Out in the Finals Week 1,false,1585,Brad Scott,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2013,10,10,12,0,119.5,0,0,,false,1575,Brad Scott,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2014,6,14,8,0,117,3,2,Out in the Preliminary Finals,false,1602,Brad Scott,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2015,8,13,9,0,106.5,3,2,Out in the Preliminary Finals,false,1629,Brad Scott,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2016,8,12,10,0,105.2,1,0,Out in the Finals Week 1,false,1514,Brad Scott,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2017,15,6,16,0,87.6,0,0,,false,1373,Brad Scott,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2018,9,12,10,0,108.9,0,0,,false,1493,Brad Scott,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2019,12,10,12,0,99.5,0,0,,false,1528,Rhyce Shaw,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2020,17,3,14,0,71.2,0,0,,false,1326,Rhyce Shaw,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2021,18,4,17,1,70.3,0,0,,false,1287,David Noble,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2022,18,2,20,0,55.8,0,0,,false,1176,David Noble,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2023,17,3,20,0,71.5,0,0,,false,1178,Alastair Clarkson,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2024,17,3,20,0,63.5,0,0,,false,1194,Alastair Clarkson,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2025,16,5,17,1,76.3,0,0,,false,1273,Alastair Clarkson,https://speccynightly.com/clubs/north-melbourne#era
+NMFC,North Melbourne,2026,14,9,14,0,88.8,0,0,,false,1368,Alastair Clarkson,https://speccynightly.com/clubs/north-melbourne#era
+PORT,Port Adelaide,2012,14,5,16,1,78.9,0,0,,false,1316,Matthew Primus,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2013,8,12,10,0,102.4,2,1,Out in the Semi Finals,false,1508,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2014,5,14,8,0,129.9,3,2,Out in the Preliminary Finals,false,1630,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2015,9,12,10,0,106.8,0,0,,false,1607,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2016,10,10,12,0,106,0,0,,false,1499,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2017,5,14,8,0,129.7,1,0,Out in the Finals Week 1,false,1578,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2018,10,12,10,0,107.6,0,0,,false,1515,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2019,10,11,11,0,105.4,0,0,,false,1526,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2020,1,14,3,0,136.4,2,1,Out in the Preliminary Finals,false,1660,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2021,2,17,5,0,126.3,2,1,Out in the Preliminary Finals,false,1666,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2022,11,10,12,0,110.3,0,0,,false,1545,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2023,3,17,6,0,112.7,2,0,Out in the Semi Finals,false,1585,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2024,2,16,7,0,114.8,3,1,Out in the Preliminary Finals,false,1594,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2025,13,9,14,0,79.8,0,0,,false,1442,Ken Hinkley,https://speccynightly.com/clubs/port-adelaide#era
+PORT,Port Adelaide,2026,15,7,16,0,88.1,0,0,,false,1376,Josh Carr,https://speccynightly.com/clubs/port-adelaide#era
+RICH,Richmond,2012,12,10,11,1,111.6,0,0,,false,1526,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2013,5,15,7,0,122.8,1,0,Out in the Finals Week 1,false,1608,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2014,8,12,10,0,105.8,1,0,Out in the Finals Week 1,false,1572,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2015,5,15,7,0,123.1,1,0,Out in the Finals Week 1,false,1634,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2016,13,8,14,0,79.5,0,0,,false,1446,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2017,3,15,7,0,118.3,3,3,Premiers,true,1698,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2018,1,18,4,0,136.1,2,1,Out in the Preliminary Finals,false,1725,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2019,3,16,6,0,113.7,3,3,Premiers,true,1751,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2020,3,12,4,1,129.9,4,3,Premiers,true,1755,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2021,12,9,12,1,97.9,0,0,,false,1498,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2022,7,13,8,1,121.6,1,0,Out in the Finals Week 1,false,1601,Damien Hardwick,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2023,13,10,12,1,93.6,0,0,,false,1485,Andrew McQualter,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2024,18,2,21,0,63.7,0,0,,false,1213,Adem Yze,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2025,17,5,18,0,66,0,0,,false,1233,Adem Yze,https://speccynightly.com/clubs/richmond#era
+RICH,Richmond,2026,17,3,20,0,62.5,0,0,,false,1196,Adem Yze,https://speccynightly.com/clubs/richmond#era
+STK,St Kilda,2012,9,12,10,0,123.3,0,0,,false,1557,Scott Watters,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2013,16,5,17,0,82.6,0,0,,false,1400,Scott Watters,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2014,18,4,18,0,60.8,0,0,,false,1263,Alan Richardson,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2015,14,6,15,1,78.4,0,0,,false,1329,Alan Richardson,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2016,9,12,10,0,95.7,0,0,,false,1500,Alan Richardson,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2017,11,11,11,0,96.9,0,0,,false,1499,Alan Richardson,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2018,16,4,17,1,75.6,0,0,,false,1302,Alan Richardson,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2019,14,9,13,0,83.9,0,0,,false,1351,Alan Richardson,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2020,6,10,7,0,116.2,2,1,Out in the Semi Finals,false,1527,Brett Ratten,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2021,10,10,12,0,91.5,0,0,,false,1516,Brett Ratten,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2022,10,11,11,0,99.3,0,0,,false,1483,Brett Ratten,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2023,6,13,10,0,107.8,1,0,Out in the Finals Week 1,false,1493,Ross Lyon,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2024,12,11,12,0,99.4,0,0,,false,1504,Ross Lyon,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2025,12,9,14,0,88.5,0,0,,false,1419,Ross Lyon,https://speccynightly.com/clubs/st-kilda#era
+STK,St Kilda,2026,11,10,13,0,102.8,0,0,,false,1426,Ross Lyon,https://speccynightly.com/clubs/st-kilda#era
+SYD,Sydney Swans,2012,3,16,6,0,140.6,3,3,Premiers,true,1709,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2013,4,15,6,1,132.5,3,1,Out in the Preliminary Finals,false,1648,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2014,1,17,5,0,142.9,3,2,Lost Grand Final,false,1743,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2015,4,16,6,0,127.1,2,0,Out in the Semi Finals,false,1636,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2016,1,17,5,0,151.2,4,2,Lost Grand Final,false,1725,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2017,6,14,8,0,126.8,2,1,Out in the Semi Finals,false,1695,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2018,6,14,8,0,109.5,1,0,Out in the Finals Week 1,false,1591,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2019,15,8,14,0,97.7,0,0,,false,1471,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2020,16,5,12,0,82.6,0,0,,false,1401,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2021,6,15,7,0,119.9,1,0,Out in the Finals Week 1,false,1577,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2022,3,16,6,0,127.9,3,2,Lost Grand Final,false,1690,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2023,8,12,10,1,110,1,0,Out in the Finals Week 1,false,1570,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2024,1,17,6,0,126.7,3,2,Lost Grand Final,false,1660,John Longmire,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2025,10,12,11,0,97,0,0,,false,1539,Dean Cox,https://speccynightly.com/clubs/sydney-swans#era
+SYD,Sydney Swans,2026,2,18,5,0,136.1,2,1,Out in the Preliminary Finals,false,1679,Dean Cox,https://speccynightly.com/clubs/sydney-swans#era
+WCE,West Coast Eagles,2012,5,15,7,0,124.2,2,1,Out in the Semi Finals,false,1611,John Worsfold,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2013,13,9,13,0,95.3,0,0,,false,1446,John Worsfold,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2014,9,11,11,0,116.9,0,0,,false,1526,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2015,2,16,5,1,148.2,3,2,Lost Grand Final,false,1709,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2016,6,16,6,0,130,1,0,Out in the Finals Week 1,false,1662,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2017,8,12,10,0,105.7,2,1,Out in the Semi Finals,false,1562,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2018,2,16,6,0,121.4,3,3,Premiers,true,1691,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2019,5,15,7,0,112.5,2,1,Out in the Semi Finals,false,1630,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2020,5,12,5,0,117,1,0,Out in the Finals Week 1,false,1632,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2021,9,10,12,0,93.2,0,0,,false,1451,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2022,17,2,20,0,59.8,0,0,,false,1221,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2023,18,3,20,0,53,0,0,,false,1183,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2024,16,5,18,0,68.1,0,0,,false,1247,Adam Simpson,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2025,18,1,22,0,60.1,0,0,,false,1141,Andrew McQualter,https://speccynightly.com/clubs/west-coast-eagles#era
+WCE,West Coast Eagles,2026,16,4,19,0,69.2,0,0,,false,1185,Andrew McQualter,https://speccynightly.com/clubs/west-coast-eagles#era
+WB,Western Bulldogs,2012,15,5,17,0,67,0,0,,false,1299,Brendan McCartney,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2013,15,8,14,0,85.1,0,0,,false,1393,Brendan McCartney,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2014,14,7,15,0,81.9,0,0,,false,1361,Brendan McCartney,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2015,6,14,8,0,115.1,1,0,Out in the Finals Week 1,false,1535,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2016,7,15,7,0,115.4,4,4,Premiers,true,1702,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2017,10,11,11,0,97.1,0,0,,false,1517,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2018,13,8,14,0,77.3,0,0,,false,1424,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2019,7,12,10,0,107.2,1,0,Out in the Finals Week 1,false,1543,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2020,7,10,7,0,106.7,1,0,Out in the Finals Week 1,false,1558,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2021,5,15,7,0,132.8,4,3,Lost Grand Final,false,1647,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2022,8,12,10,0,108.9,1,0,Out in the Finals Week 1,false,1565,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2023,9,12,11,0,108.7,0,0,,false,1550,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2024,6,14,9,0,125.1,1,0,Out in the Finals Week 1,false,1604,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2025,9,14,9,0,137,0,0,,false,1617,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era
+WB,Western Bulldogs,2026,8,13,9,1,95.4,2,1,Out in the Qualifying & Elimination Finals,false,1557,Luke Beveridge,https://speccynightly.com/clubs/western-bulldogs#era

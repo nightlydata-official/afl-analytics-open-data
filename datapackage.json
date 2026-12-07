@@ -2,8 +2,8 @@
  "name": "afl-analytics-open-data",
  "title": "AFL Analytics Open Data (Speccy Nightly)",
  "description": "Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated weekly from https://speccynightly.com.",
- "version": "2026.12.03",
- "created": "2026-12-03T14:58:45.719Z",
+ "version": "2026.12.07",
+ "created": "2026-12-07T06:05:12.486Z",
  "homepage": "https://speccynightly.com/data-license",
  "licenses": [
   {
@@ -549,6 +549,247 @@
       "name": "games_to_go",
       "description": "Games to go",
       "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "brownlow-tracker",
+   "path": "data/brownlow-tracker.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Brownlow Night Tracker: the model 3-2-1 for every home-and-away game of each season, with the real votes once counted.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     },
+     {
+      "name": "round",
+      "description": "Round",
+      "type": "integer"
+     },
+     {
+      "name": "match_id",
+      "description": "Match identifier",
+      "type": "integer"
+     },
+     {
+      "name": "match_url",
+      "description": "Match URL",
+      "type": "string"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "model_votes",
+      "description": "Model votes",
+      "type": "integer"
+     },
+     {
+      "name": "real_votes",
+      "description": "Real votes",
+      "type": "integer"
+     }
+    ]
+   }
+  },
+  {
+   "name": "player-radar",
+   "path": "data/player-radar.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Player Radar: position percentiles on eight axes (disposals, contested possessions, clearances, inside 50s, tackles, marks, score involvements, metres gained) for every player with 6+ games in the latest season.",
+   "schema": {
+    "fields": [
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     },
+     {
+      "name": "player_id",
+      "description": "Player identifier",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "position",
+      "description": "Playing position",
+      "type": "string"
+     },
+     {
+      "name": "games",
+      "description": "Games",
+      "type": "integer"
+     },
+     {
+      "name": "peers",
+      "description": "Peers",
+      "type": "integer"
+     },
+     {
+      "name": "mean_percentile",
+      "description": "Mean percentile",
+      "type": "integer"
+     },
+     {
+      "name": "disposals_pct",
+      "description": "Disposals percentage",
+      "type": "integer"
+     },
+     {
+      "name": "contested_poss_pct",
+      "description": "Contested poss percentage",
+      "type": "integer"
+     },
+     {
+      "name": "clearances_pct",
+      "description": "Clearances percentage",
+      "type": "integer"
+     },
+     {
+      "name": "inside50s_pct",
+      "description": "Inside 50s percentage",
+      "type": "integer"
+     },
+     {
+      "name": "tackles_pct",
+      "description": "Tackles percentage",
+      "type": "integer"
+     },
+     {
+      "name": "marks_pct",
+      "description": "Marks percentage",
+      "type": "integer"
+     },
+     {
+      "name": "score_involvements_pct",
+      "description": "Score involvements percentage",
+      "type": "integer"
+     },
+     {
+      "name": "metres_gained_pct",
+      "description": "Metres gained percentage",
+      "type": "integer"
+     },
+     {
+      "name": "url",
+      "description": "Page with more detail on the source site",
+      "type": "string"
+     }
+    ]
+   }
+  },
+  {
+   "name": "club-eras",
+   "path": "data/club-eras.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "description": "Club eras: every club ladder finish, record, percentage, finals result, end-of-season Elo rating and coach for each season since 2012.",
+   "schema": {
+    "fields": [
+     {
+      "name": "team",
+      "description": "Team (abbreviation or name)",
+      "type": "string"
+     },
+     {
+      "name": "name",
+      "description": "Name",
+      "type": "string"
+     },
+     {
+      "name": "season",
+      "description": "Season (year the season starts or is played)",
+      "type": "integer"
+     },
+     {
+      "name": "ladder_pos",
+      "description": "Ladder position",
+      "type": "integer"
+     },
+     {
+      "name": "wins",
+      "description": "Wins",
+      "type": "integer"
+     },
+     {
+      "name": "losses",
+      "description": "Losses",
+      "type": "integer"
+     },
+     {
+      "name": "draws",
+      "description": "Draws",
+      "type": "integer"
+     },
+     {
+      "name": "percentage",
+      "description": "Percentage",
+      "type": "number"
+     },
+     {
+      "name": "finals_games",
+      "description": "Finals games",
+      "type": "integer"
+     },
+     {
+      "name": "finals_wins",
+      "description": "Finals wins",
+      "type": "integer"
+     },
+     {
+      "name": "result",
+      "description": "Result",
+      "type": "string"
+     },
+     {
+      "name": "premiers",
+      "description": "Premiers",
+      "type": "boolean"
+     },
+     {
+      "name": "elo_end",
+      "description": "Elo rating end",
+      "type": "integer"
+     },
+     {
+      "name": "coach",
+      "description": "Coach",
+      "type": "string"
      },
      {
       "name": "url",

@@ -3,7 +3,7 @@
 
 Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated every week from the live data on [speccynightly.com](https://speccynightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-03** · 10 tables · License: **CC BY 4.0**
+Last update: **2026-12-07** · 13 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -102,6 +102,27 @@ Career milestones players are closest to (games, goals, disposals, tackles), wit
 - `data/milestones.csv` (300 rows, 10 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=milestones
+
+### brownlow-tracker
+Brownlow Night Tracker: the model 3-2-1 for every home-and-away game of each season, with the real votes once counted.
+
+- `data/brownlow-tracker.csv` (4119 rows, 9 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=brownlow-tracker
+
+### player-radar
+Player Radar: position percentiles on eight axes (disposals, contested possessions, clearances, inside 50s, tackles, marks, score involvements, metres gained) for every player with 6+ games in the latest season.
+
+- `data/player-radar.csv` (558 rows, 17 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=player-radar
+
+### club-eras
+Club eras: every club ladder finish, record, percentage, finals result, end-of-season Elo rating and coach for each season since 2012.
+
+- `data/club-eras.csv` (270 rows, 15 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=club-eras
 
 ## How to cite
 DOI: [10.5281/zenodo.24786108](https://doi.org/10.5281/zenodo.24786108) (Zenodo, always resolves to the latest version)
