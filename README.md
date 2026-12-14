@@ -3,7 +3,7 @@
 
 Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated every week from the live data on [speccynightly.com](https://speccynightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-07** · 13 tables · License: **CC BY 4.0**
+Last update: **2026-12-14** · 13 tables · License: **CC BY 4.0**
 
 ## Quick start
 
