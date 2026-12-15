@@ -3,7 +3,7 @@
 
 Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated every week from the live data on [speccynightly.com](https://speccynightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-14** · 13 tables · License: **CC BY 4.0**
+Last update: **2026-12-15** · 41 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -104,25 +104,221 @@ Career milestones players are closest to (games, goals, disposals, tackles), wit
 Live JSON: https://speccynightly.com/api/open?part=milestones
 
 ### brownlow-tracker
-Brownlow Night Tracker: the model 3-2-1 for every home-and-away game of each season, with the real votes once counted.
+Brownlow Night Tracker: the model's 3-2-1 for every home-and-away game of each season (the three players with the most expected votes), with the real votes once counted.
 
 - `data/brownlow-tracker.csv` (4119 rows, 9 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=brownlow-tracker
 
 ### player-radar
-Player Radar: position percentiles on eight axes (disposals, contested possessions, clearances, inside 50s, tackles, marks, score involvements, metres gained) for every player with 6+ games in the latest season.
+Player Radar: position percentiles (our calculation, no raw AFL stats) on eight axes (disposals, contested possessions, clearances, inside 50s, tackles, marks, score involvements, metres gained) for every player with 6+ games in the latest season.
 
 - `data/player-radar.csv` (558 rows, 17 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=player-radar
 
 ### club-eras
-Club eras: every club ladder finish, record, percentage, finals result, end-of-season Elo rating and coach for each season since 2012.
+Club eras: every club's ladder finish, record, percentage, finals result, end-of-season Elo rating and coach for each season since 2012.
 
 - `data/club-eras.csv` (270 rows, 15 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=club-eras
+
+### elo-history
+Elo history: one row per club per game played since 2012 (finals included), with both clubs' Elo before the bounce, the ground edge, win probability, expected margin, the score and the Elo after.
+
+- `data/elo-history.csv` (6196 rows, 21 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=elo-history
+
+### model-season-record
+Elo model record per season since 2012: games, correct tips (a draw counts as correct), accuracy, bits, mean absolute margin error and Brier score, with home-and-away and finals splits.
+
+- `data/model-season-record.csv` (15 rows, 11 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=model-season-record
+
+### model-round-record
+Elo model record per round since 2012: games, correct tips, accuracy, bits and mean absolute margin error for every round and finals week.
+
+- `data/model-round-record.csv` (408 rows, 8 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=model-round-record
+
+### model-calibration
+Elo model calibration per season since 2012: games grouped by the favourite's pre-game win probability in 5-point bands, with the mean predicted probability and how often the favourite actually won.
+
+- `data/model-calibration.csv` (143 rows, 8 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=model-calibration
+
+### club-model-record
+Each club's season against the Elo model since 2012: expected wins from pre-game probabilities, wins above expected, record as favourite and as underdog (upset wins), average real and expected margin.
+
+- `data/club-model-record.csv` (270 rows, 16 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=club-model-record
+
+### strength-of-schedule
+Strength of schedule per club per season since 2012 (home-and-away): average pre-game Elo of opponents, wins a 1500-rated team would expect from the same fixture and venues, the edge against the league mean and a hardest-draw rank.
+
+- `data/strength-of-schedule.csv` (270 rows, 9 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=strength-of-schedule
+
+### venue-profiles
+Every ground used since 2012: games, seasons, finals, average total score and winning margin, home win rate, and the real home margin against the margin the Elo model expected.
+
+- `data/venue-profiles.csv` (27 rows, 15 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=venue-profiles
+
+### club-head-to-head
+Head-to-head record of every club against every other club since 2012 (finals included): games, wins, losses, draws, points for and against, finals meetings, first and last meeting.
+
+- `data/club-head-to-head.csv` (306 rows, 14 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=club-head-to-head
+
+### club-season-splits
+Club season splits since 2012 (finals included): home and away records, interstate games and wins, close games (12 points or less), wins and losses by 40+ points, longest winning and losing streaks.
+
+- `data/club-season-splits.csv` (270 rows, 17 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=club-season-splits
+
+### ladder-by-round
+The AFL ladder after every completed home-and-away round since 2012: position, played, wins, losses, draws, premiership points, points for and against, percentage.
+
+- `data/ladder-by-round.csv` (6214 rows, 12 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=ladder-by-round
+
+### league-seasons
+League summary per season since 2012: games, average total score and winning margin, goals and behinds per game, goal accuracy, home win rate, draws, share of close games, minor premier, premiers and runner-up.
+
+- `data/league-seasons.csv` (15 rows, 15 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=league-seasons
+
+### ladder-projection
+Projected ladder for the coming season from 10,000 Elo simulations of the fixture: expected wins and position, minor premiership, top-4, top-8 and wooden spoon chances, the probability of every finishing position, and the projected own draft pick with its value on our pick curve.
+
+- `data/ladder-projection.csv` (18 rows, 37 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=ladder-projection
+
+### fixture-difficulty
+Fixture difficulty for the coming season, one row per club: wins a 1500-rated team would expect from the club's exact fixture, the edge against the league mean, a hardest-draw rank, interstate trips, double-up opponents and difficulty by six-round block.
+
+- `data/fixture-difficulty.csv` (18 rows, 15 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=fixture-difficulty
+
+### fixture-difficulty-games
+Fixture difficulty for the coming season, one row per club per game: opponent, venue, the club's Elo win probability, a 1500-rated team's win probability, difficulty 0-100, interstate trip and days of rest.
+
+- `data/fixture-difficulty-games.csv` (414 rows, 14 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=fixture-difficulty-games
+
+### brownlow-match-model
+Brownlow vote model for every player in every home-and-away game since 2022: expected votes and the probability of 3, 2 and 1 votes, with the real votes once counted.
+
+- `data/brownlow-match-model.csv` (47006 rows, 11 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=brownlow-match-model
+
+### brownlow-club-splits
+Brownlow vote model per club per season since 2022: total predicted votes, real votes once counted, and the club's top player by predicted and by real votes.
+
+- `data/brownlow-club-splits.csv` (90 rows, 9 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=brownlow-club-splits
+
+### brownlow-win-probability
+Brownlow win probability per season since 2022 from 4,000 simulated counts of the vote model, for the top 25 players by expected votes (and anyone else who wins a simulated count); a tie counts as a win for every tied player, so a season can add up to slightly more than 1.
+
+- `data/brownlow-win-probability.csv` (125 rows, 9 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=brownlow-win-probability
+
+### player-similarity
+Player similarity for every player with 8+ games in the latest season: the five closest player-seasons since 2012 on a standardised 16-measure profile, with a 0-100 match score and shared strengths (no raw stats).
+
+- `data/player-similarity.csv` (2570 rows, 12 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=player-similarity
+
+### player-grades
+Player grades per season since 2012 (our calculation, no raw stats): each player with 6+ games graded 0-100 as the mean percentile on the seven measures of his position, with tier and rank among his position.
+
+- `data/player-grades.csv` (7946 rows, 11 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=player-grades
+
+### milestones-reached
+Career milestones reached each season since 2012 (games, goals, disposals, tackles): one row per player, stat and milestone passed in that season.
+
+- `data/milestones-reached.csv` (4560 rows, 6 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=milestones-reached
+
+### pick-value-curves
+Draft pick value curves for National Draft picks 1-80: expected AFL games after 1 to 5 seasons for each pick number, and a value index with pick 1 = 1000.
+
+- `data/pick-value-curves.csv` (80 rows, 7 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=pick-value-curves
+
+### draft-class-returns
+National Draft returns per draft year since 2011: picks compared, seasons counted, games played against what the pick numbers usually return, and how many picks played a game.
+
+- `data/draft-class-returns.csv` (15 rows, 7 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=draft-class-returns
+
+### fantasy-projections
+Our model's projected averages for the coming season in SuperCoach and AFL Fantasy for every listed player, with a low-high range and our estimated SuperCoach starting price (no official averages or prices).
+
+- `data/fantasy-projections.csv` (1336 rows, 10 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=fantasy-projections
+
+### fantasy-model-backtest
+Backtest of our fantasy projection model per game and season: mean absolute error and correlation against last-season baselines, and the share of projections within 10 points.
+
+- `data/fantasy-model-backtest.csv` (12 rows, 9 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=fantasy-model-backtest
+
+### fantasy-captains
+Captain picks for every round of the coming season: the top 10 by our projected SuperCoach average times an opponent factor, with the opponent and home or away.
+
+- `data/fantasy-captains.csv` (240 rows, 11 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=fantasy-captains
+
+### aflw-club-seasons
+AFLW club seasons since 2017: ladder finish, record, premiership points, percentage, finals games and wins, finals result and premiership for every club and season.
+
+- `data/aflw-club-seasons.csv` (158 rows, 15 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=aflw-club-seasons
+
+### aflw-ladder-by-round
+The AFLW ladder after every completed home-and-away round since 2017: position, played, wins, losses, draws, premiership points, points for and against, percentage.
+
+- `data/aflw-ladder-by-round.csv` (1504 rows, 13 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=aflw-ladder-by-round
+
+### aflw-head-to-head
+AFLW head-to-head record of every club against every other club since 2017 (finals included): games, wins, losses, draws, points for and against, finals meetings, first and last meeting.
+
+- `data/aflw-head-to-head.csv` (306 rows, 13 columns)
+
+Live JSON: https://speccynightly.com/api/open?part=aflw-head-to-head
 
 ## How to cite
 DOI: [10.5281/zenodo.24786108](https://doi.org/10.5281/zenodo.24786108) (Zenodo, always resolves to the latest version)

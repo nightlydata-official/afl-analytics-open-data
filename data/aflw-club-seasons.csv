@@ -1,0 +1,159 @@
+season,year,team,name,ladder_pos,played,wins,losses,draws,points,percentage,finals_games,finals_wins,result,premiers
+2017,2017,BL,Brisbane Lions,1,7,6,0,1,26,151.4,1,0,Lost Grand Final,false
+2017,2017,ADEL,Adelaide Crows,2,7,5,2,0,20,157.3,1,1,Premiers,true
+2017,2017,MELB,Melbourne,3,7,5,2,0,20,141,0,0,,false
+2017,2017,CARL,Carlton,4,7,3,3,1,14,112.5,0,0,,false
+2017,2017,COLL,Collingwood,5,7,3,4,0,12,85.5,0,0,,false
+2017,2017,WB,Western Bulldogs,6,7,2,5,0,8,102.2,0,0,,false
+2017,2017,FRE,Fremantle,7,7,1,5,1,6,64.1,0,0,,false
+2017,2017,GWS,GWS GIANTS,8,7,1,5,1,6,51.8,0,0,,false
+2018,2018,WB,Western Bulldogs,1,7,5,2,0,20,142.5,1,1,Premiers,true
+2018,2018,BL,Brisbane Lions,2,7,4,3,0,16,126.5,1,0,Lost Grand Final,false
+2018,2018,MELB,Melbourne,3,7,4,3,0,16,115.8,0,0,,false
+2018,2018,GWS,GWS GIANTS,4,7,3,3,1,14,92.6,0,0,,false
+2018,2018,ADEL,Adelaide Crows,5,7,3,3,1,14,92.4,0,0,,false
+2018,2018,COLL,Collingwood,6,7,3,4,0,12,110.6,0,0,,false
+2018,2018,FRE,Fremantle,7,7,3,4,0,12,89.8,0,0,,false
+2018,2018,CARL,Carlton,8,7,2,5,0,8,54.1,0,0,,false
+2019,2019,ADEL,Adelaide Crows,1,7,6,1,0,24,212.9,2,2,Premiers,true
+2019,2019,FRE,Fremantle,2,7,6,1,0,24,141.2,1,0,Out in the Preliminary Finals,false
+2019,2019,NMFC,North Melbourne,3,7,5,2,0,20,123.1,0,0,,false
+2019,2019,MELB,Melbourne,4,7,4,3,0,16,111.2,0,0,,false
+2019,2019,CARL,Carlton,5,7,4,3,0,16,99.6,2,1,Lost Grand Final,false
+2019,2019,GEEL,Geelong Cats,6,7,3,4,0,12,65.5,1,0,Out in the Preliminary Finals,false
+2019,2019,WB,Western Bulldogs,7,7,2,5,0,8,75.3,0,0,,false
+2019,2019,GWS,GWS GIANTS,8,7,2,5,0,8,70.5,0,0,,false
+2019,2019,BL,Brisbane Lions,9,7,2,5,0,8,70.4,0,0,,false
+2019,2019,COLL,Collingwood,10,7,1,6,0,4,66.7,0,0,,false
+2020,2020,FRE,Fremantle,1,6,6,0,0,24,154.7,1,1,Out in the Semi Finals,false
+2020,2020,NMFC,North Melbourne,2,6,5,1,0,20,227.2,1,1,Out in the Semi Finals,false
+2020,2020,CARL,Carlton,3,6,5,1,0,20,151.8,1,1,Out in the Semi Finals,false
+2020,2020,MELB,Melbourne,4,6,4,2,0,16,164.5,1,1,Out in the Semi Finals,false
+2020,2020,COLL,Collingwood,5,6,4,2,0,16,153.7,1,0,Out in the Semi Finals,false
+2020,2020,GWS,GWS GIANTS,6,6,4,2,0,16,123.2,1,0,Out in the Semi Finals,false
+2020,2020,BL,Brisbane Lions,7,6,3,2,1,14,107,1,0,Out in the Semi Finals,false
+2020,2020,GCFC,Gold Coast SUNS,8,6,2,3,1,10,101.3,1,0,Out in the Semi Finals,false
+2020,2020,STK,St Kilda,9,6,2,4,0,8,90.6,0,0,,false
+2020,2020,GEEL,Geelong Cats,10,6,2,4,0,8,80.8,0,0,,false
+2020,2020,ADEL,Adelaide Crows,11,6,2,4,0,8,80.4,0,0,,false
+2020,2020,WB,Western Bulldogs,12,6,1,5,0,4,72.8,0,0,,false
+2020,2020,WCE,West Coast Eagles,13,6,1,5,0,4,32.1,0,0,,false
+2020,2020,RICH,Richmond,14,6,0,6,0,0,35.7,0,0,,false
+2021,2021,ADEL,Adelaide Crows,1,9,7,2,0,28,208.4,2,1,Lost Grand Final,false
+2021,2021,BL,Brisbane Lions,2,9,7,2,0,28,195,2,2,Premiers,true
+2021,2021,COLL,Collingwood,3,9,7,2,0,28,190.5,2,1,Out in the Preliminary Finals,false
+2021,2021,MELB,Melbourne,4,9,7,2,0,28,130.4,2,1,Out in the Preliminary Finals,false
+2021,2021,FRE,Fremantle,5,9,6,3,0,24,185.1,1,0,Out in the Qualifying Finals,false
+2021,2021,NMFC,North Melbourne,6,9,6,3,0,24,142.5,1,0,Out in the Qualifying Finals,false
+2021,2021,CARL,Carlton,7,9,5,4,0,20,125.8,0,0,,false
+2021,2021,WB,Western Bulldogs,8,9,5,4,0,20,88.2,0,0,,false
+2021,2021,GWS,GWS GIANTS,9,9,4,5,0,16,74.1,0,0,,false
+2021,2021,RICH,Richmond,10,9,3,6,0,12,84.6,0,0,,false
+2021,2021,STK,St Kilda,11,9,3,6,0,12,69.6,0,0,,false
+2021,2021,WCE,West Coast Eagles,12,9,2,7,0,8,53,0,0,,false
+2021,2021,GEEL,Geelong Cats,13,9,1,8,0,4,40.2,0,0,,false
+2021,2021,GCFC,Gold Coast SUNS,14,9,0,9,0,0,36.5,0,0,,false
+2022 S6,2022,ADEL,Adelaide Crows,1,10,9,1,0,36,216.6,2,2,Premiers,true
+2022 S6,2022,MELB,Melbourne,2,10,9,1,0,36,186.5,2,1,Lost Grand Final,false
+2022 S6,2022,BL,Brisbane Lions,3,10,8,2,0,32,196.8,2,1,Out in the Preliminary Final,false
+2022 S6,2022,NMFC,North Melbourne,4,10,7,3,0,28,139,1,0,Out in the Qualifying Final,false
+2022 S6,2022,FRE,Fremantle,5,10,7,3,0,28,134.9,2,1,Out in the Preliminary Final,false
+2022 S6,2022,COLL,Collingwood,6,10,6,4,0,24,123.2,1,0,Out in the Qualifying Final,false
+2022 S6,2022,WB,Western Bulldogs,7,10,4,5,1,18,95.2,0,0,,false
+2022 S6,2022,CARL,Carlton,8,10,4,6,0,16,84,0,0,,false
+2022 S6,2022,GWS,GWS GIANTS,9,10,4,6,0,16,74.1,0,0,,false
+2022 S6,2022,GCFC,Gold Coast SUNS,10,10,3,6,1,14,68.2,0,0,,false
+2022 S6,2022,RICH,Richmond,11,10,3,7,0,12,81.3,0,0,,false
+2022 S6,2022,GEEL,Geelong Cats,12,10,2,8,0,8,80.4,0,0,,false
+2022 S6,2022,STK,St Kilda,13,10,2,8,0,8,53.1,0,0,,false
+2022 S6,2022,WCE,West Coast Eagles,14,10,1,9,0,4,42.9,0,0,,false
+2022 S7,2022,BL,Brisbane Lions,1,10,9,1,0,36,282.4,3,2,Lost Grand Final,false
+2022 S7,2022,MELB,Melbourne,2,10,9,1,0,36,282.1,3,3,Premiers,true
+2022 S7,2022,ADEL,Adelaide Crows,3,10,8,2,0,32,177.6,3,1,Out in the Preliminary Finals,false
+2022 S7,2022,RICH,Richmond,4,10,7,2,1,30,147.9,2,0,Out in the Semi Finals,false
+2022 S7,2022,GEEL,Geelong Cats,5,10,7,3,0,28,173,1,0,Out in the Finals Week 1,false
+2022 S7,2022,COLL,Collingwood,6,10,7,3,0,28,118.4,2,1,Out in the Semi Finals,false
+2022 S7,2022,WB,Western Bulldogs,7,10,7,3,0,28,109.8,1,0,Out in the Finals Week 1,false
+2022 S7,2022,NMFC,North Melbourne,8,10,6,3,1,26,166.8,3,2,Out in the Preliminary Finals,false
+2022 S7,2022,GCFC,Gold Coast SUNS,9,10,5,5,0,20,88,0,0,,false
+2022 S7,2022,ESS,Essendon,10,10,4,6,0,16,98.6,0,0,,false
+2022 S7,2022,GWS,GWS GIANTS,11,10,4,6,0,16,63.1,0,0,,false
+2022 S7,2022,FRE,Fremantle,12,10,3,6,1,14,66.8,0,0,,false
+2022 S7,2022,STK,St Kilda,13,10,3,7,0,12,82.3,0,0,,false
+2022 S7,2022,CARL,Carlton,14,10,2,6,2,12,74,0,0,,false
+2022 S7,2022,HAW,Hawthorn,15,10,3,7,0,12,57.1,0,0,,false
+2022 S7,2022,WCE,West Coast Eagles,16,10,2,8,0,8,53.2,0,0,,false
+2022 S7,2022,PORT,Port Adelaide,17,10,1,8,1,6,70.6,0,0,,false
+2022 S7,2022,SYD,Sydney Swans,18,10,0,10,0,0,35.9,0,0,,false
+2023,2023,ADEL,Adelaide Crows,1,10,9,1,0,36,190.8,3,1,Out in the Preliminary Finals,false
+2023,2023,MELB,Melbourne,2,10,8,2,0,32,222.9,2,0,Out in the Semi Finals,false
+2023,2023,NMFC,North Melbourne,3,10,7,3,0,28,224.4,3,2,Lost Grand Final,false
+2023,2023,BL,Brisbane Lions,4,10,7,3,0,28,149,3,3,Premiers,true
+2023,2023,GCFC,Gold Coast SUNS,5,10,6,3,1,26,118.5,1,0,Out in the Finals Week 1,false
+2023,2023,GEEL,Geelong Cats,6,10,6,4,0,24,141.2,3,2,Out in the Preliminary Finals,false
+2023,2023,ESS,Essendon,7,10,6,4,0,24,107.1,1,0,Out in the Finals Week 1,false
+2023,2023,SYD,Sydney Swans,8,10,6,4,0,24,106.9,2,1,Out in the Semi Finals,false
+2023,2023,STK,St Kilda,9,10,6,4,0,24,102.3,0,0,,false
+2023,2023,RICH,Richmond,10,10,5,5,0,20,100.8,0,0,,false
+2023,2023,COLL,Collingwood,11,10,5,5,0,20,83,0,0,,false
+2023,2023,CARL,Carlton,12,10,4,6,0,16,86,0,0,,false
+2023,2023,FRE,Fremantle,13,10,4,6,0,16,71.9,0,0,,false
+2023,2023,HAW,Hawthorn,14,10,3,7,0,12,67.3,0,0,,false
+2023,2023,PORT,Port Adelaide,15,10,2,7,1,10,75.1,0,0,,false
+2023,2023,GWS,GWS GIANTS,16,10,2,8,0,8,53,0,0,,false
+2023,2023,WCE,West Coast Eagles,17,10,2,8,0,8,50.8,0,0,,false
+2023,2023,WB,Western Bulldogs,18,10,1,9,0,4,53.8,0,0,,false
+2024,2024,NMFC,North Melbourne,1,11,10,0,1,42,315.4,3,3,Premiers,true
+2024,2024,HAW,Hawthorn,2,11,10,1,0,40,193.2,2,0,Out in the Semi Finals,false
+2024,2024,BL,Brisbane Lions,3,11,9,2,0,36,182.4,3,2,Lost Grand Final,false
+2024,2024,ADEL,Adelaide Crows,4,11,8,3,0,32,173.3,3,1,Out in the Preliminary Finals,false
+2024,2024,FRE,Fremantle,5,11,8,3,0,32,136,2,1,Out in the Semi Finals,false
+2024,2024,PORT,Port Adelaide,6,11,7,4,0,28,118.4,3,2,Out in the Preliminary Finals,false
+2024,2024,RICH,Richmond,7,11,6,4,1,26,131.2,1,0,Out in the Finals Week 1,false
+2024,2024,ESS,Essendon,8,11,6,4,1,26,104.7,1,0,Out in the Finals Week 1,false
+2024,2024,MELB,Melbourne,9,11,6,5,0,24,87.9,0,0,,false
+2024,2024,GEEL,Geelong Cats,10,11,4,6,1,18,109.6,0,0,,false
+2024,2024,STK,St Kilda,11,11,4,7,0,16,95.7,0,0,,false
+2024,2024,WB,Western Bulldogs,12,11,4,7,0,16,63.1,0,0,,false
+2024,2024,WCE,West Coast Eagles,13,11,4,7,0,16,62.9,0,0,,false
+2024,2024,CARL,Carlton,14,11,4,7,0,16,50,0,0,,false
+2024,2024,SYD,Sydney Swans,15,11,3,8,0,12,73.4,0,0,,false
+2024,2024,GWS,GWS GIANTS,16,11,1,9,1,6,70.4,0,0,,false
+2024,2024,GCFC,Gold Coast SUNS,17,11,1,9,1,6,54.7,0,0,,false
+2024,2024,COLL,Collingwood,18,11,1,10,0,4,44.3,0,0,,false
+2025,2025,NMFC,North Melbourne,1,12,12,0,0,48,321.5,3,3,Premiers,true
+2025,2025,MELB,Melbourne,2,12,9,3,0,36,209.2,3,1,Out in the Preliminary Finals,false
+2025,2025,BL,Brisbane Lions,3,12,9,3,0,36,161.8,3,2,Lost Grand Final,false
+2025,2025,HAW,Hawthorn,4,12,9,3,0,36,104.2,2,0,Out in the Semi Finals,false
+2025,2025,CARL,Carlton,5,12,8,4,0,32,116.9,3,2,Out in the Preliminary Finals,false
+2025,2025,ADEL,Adelaide Crows,6,12,7,5,0,28,112,2,1,Out in the Semi Finals,false
+2025,2025,STK,St Kilda,7,12,7,5,0,28,87.5,1,0,Out in the Finals Week 1,false
+2025,2025,WCE,West Coast Eagles,8,12,6,6,0,24,111.6,1,0,Out in the Finals Week 1,false
+2025,2025,SYD,Sydney Swans,9,12,6,6,0,24,107.5,0,0,,false
+2025,2025,PORT,Port Adelaide,10,12,6,6,0,24,105,0,0,,false
+2025,2025,FRE,Fremantle,11,12,6,6,0,24,80.9,0,0,,false
+2025,2025,WB,Western Bulldogs,12,12,5,7,0,20,126.5,0,0,,false
+2025,2025,GEEL,Geelong Cats,13,12,5,7,0,20,92.8,0,0,,false
+2025,2025,ESS,Essendon,14,12,4,8,0,16,60,0,0,,false
+2025,2025,COLL,Collingwood,15,12,3,9,0,12,62.2,0,0,,false
+2025,2025,RICH,Richmond,16,12,2,10,0,8,59.9,0,0,,false
+2025,2025,GWS,GWS GIANTS,17,12,2,10,0,8,58.9,0,0,,false
+2025,2025,GCFC,Gold Coast SUNS,18,12,2,10,0,8,41.3,0,0,,false
+2026,2026,NMFC,North Melbourne,1,12,11,1,0,44,246.6,3,3,Premiers,true
+2026,2026,GEEL,Geelong Cats,2,12,11,1,0,44,180,2,0,Out in the Semi Finals,false
+2026,2026,MELB,Melbourne,3,12,10,2,0,40,176.5,3,2,Lost Grand Final,false
+2026,2026,CARL,Carlton,4,12,9,3,0,36,133.2,3,1,Out in the Preliminary Finals,false
+2026,2026,GCFC,Gold Coast SUNS,5,12,9,3,0,36,133,1,0,Out in the Qualifying & Elimination Finals,false
+2026,2026,SYD,Sydney Swans,6,12,9,3,0,36,115,3,2,Out in the Preliminary Finals,false
+2026,2026,WB,Western Bulldogs,7,12,8,4,0,32,110.5,1,0,Out in the Qualifying & Elimination Finals,false
+2026,2026,HAW,Hawthorn,8,12,7,5,0,28,113.1,2,1,Out in the Semi Finals,false
+2026,2026,PORT,Port Adelaide,9,12,6,6,0,24,93,0,0,,false
+2026,2026,FRE,Fremantle,10,12,5,7,0,20,97.5,0,0,,false
+2026,2026,ADEL,Adelaide Crows,11,12,5,7,0,20,97.1,0,0,,false
+2026,2026,BL,Brisbane Lions,12,12,4,8,0,16,100.4,0,0,,false
+2026,2026,WCE,West Coast Eagles,13,12,4,8,0,16,70,0,0,,false
+2026,2026,RICH,Richmond,14,12,4,8,0,16,65.5,0,0,,false
+2026,2026,GWS,GWS GIANTS,15,12,2,10,0,8,69.3,0,0,,false
+2026,2026,ESS,Essendon,16,12,2,10,0,8,59.8,0,0,,false
+2026,2026,COLL,Collingwood,17,12,1,11,0,4,54.2,0,0,,false
+2026,2026,STK,St Kilda,18,12,1,11,0,4,46.7,0,0,,false

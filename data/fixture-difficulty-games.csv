@@ -1,0 +1,415 @@
+season,team,round,opponent,home,venue,state,win_prob,average_team_win_prob,difficulty,interstate_trip,rest_days,time_confirmed,url
+2027,ADEL,1,GWS,true,Adelaide Oval,SA,0.709,0.598,40,false,,true,https://speccynightly.com/matches/2027-round-1-adelaide-crows-vs-gws-giants
+2027,ADEL,2,FRE,false,Optus Stadium,WA,0.339,0.238,76,true,6,true,https://speccynightly.com/matches/2027-round-2-fremantle-vs-adelaide-crows
+2027,ADEL,3,WB,true,Adelaide Oval,SA,0.656,0.538,46,false,8,true,https://speccynightly.com/matches/2027-round-3-adelaide-crows-vs-western-bulldogs
+2027,ADEL,4,BL,true,Adelaide Oval,SA,0.469,0.35,65,false,5,true,https://speccynightly.com/matches/2027-round-4-adelaide-crows-vs-brisbane-lions
+2027,ADEL,5,GCFC,true,Adelaide Oval,SA,0.742,0.637,36,false,9,true,https://speccynightly.com/matches/2027-round-5-adelaide-crows-vs-gold-coast-suns
+2027,ADEL,6,SYD,false,SCG,NSW,0.352,0.249,75,true,6,true,https://speccynightly.com/matches/2027-round-6-sydney-swans-vs-adelaide-crows
+2027,ADEL,7,MELB,false,TIO Traeger Park,NT,0.505,0.384,62,true,8,true,https://speccynightly.com/matches/2027-round-7-melbourne-vs-adelaide-crows
+2027,ADEL,8,PORT,false,Adelaide Oval,SA,0.657,0.538,46,false,6,true,https://speccynightly.com/matches/2027-round-8-port-adelaide-vs-adelaide-crows
+2027,ADEL,9,GEEL,true,Adelaide Oval,SA,0.542,0.419,58,false,6,true,https://speccynightly.com/matches/2027-round-9-adelaide-crows-vs-geelong-cats
+2027,ADEL,10,ESS,false,MCG,VIC,0.796,0.704,30,true,10,true,https://speccynightly.com/matches/2027-round-10-essendon-vs-adelaide-crows
+2027,ADEL,12,RICH,false,MCG,VIC,0.792,0.699,30,true,13,true,https://speccynightly.com/matches/2027-round-12-richmond-vs-adelaide-crows
+2027,ADEL,13,HAW,true,Adelaide Oval,SA,0.563,0.44,56,false,5,true,https://speccynightly.com/matches/2027-round-13-adelaide-crows-vs-hawthorn
+2027,ADEL,14,MELB,true,Adelaide Oval,SA,0.678,0.563,44,false,10,true,https://speccynightly.com/matches/2027-round-14-adelaide-crows-vs-melbourne
+2027,ADEL,15,NMFC,true,Adelaide Oval,SA,0.803,0.713,29,false,6,true,https://speccynightly.com/matches/2027-round-15-adelaide-crows-vs-north-melbourne
+2027,ADEL,16,WCE,false,Optus Stadium,WA,0.799,0.708,29,true,6,true,https://speccynightly.com/matches/2027-round-16-west-coast-eagles-vs-adelaide-crows
+2027,ADEL,17,STK,true,Adelaide Oval,SA,0.764,0.664,34,false,,false,https://speccynightly.com/matches/2027-round-17-adelaide-crows-vs-st-kilda
+2027,ADEL,18,WB,false,Marvel Stadium,VIC,0.472,0.352,65,true,,false,https://speccynightly.com/matches/2027-round-18-western-bulldogs-vs-adelaide-crows
+2027,ADEL,19,PORT,true,Adelaide Oval,SA,0.792,0.699,30,false,,false,https://speccynightly.com/matches/2027-round-19-adelaide-crows-vs-port-adelaide
+2027,ADEL,20,CARL,false,Marvel Stadium,VIC,0.442,0.326,67,true,,false,https://speccynightly.com/matches/2027-round-20-carlton-vs-adelaide-crows
+2027,ADEL,21,RICH,true,Adelaide Oval,SA,0.891,0.833,17,false,,false,https://speccynightly.com/matches/2027-round-21-adelaide-crows-vs-richmond
+2027,ADEL,22,COLL,false,MCG,VIC,0.469,0.35,65,true,,false,https://speccynightly.com/matches/2027-round-22-collingwood-vs-adelaide-crows
+2027,ADEL,23,FRE,true,Adelaide Oval,SA,0.523,0.4,60,false,,false,https://speccynightly.com/matches/2027-round-23-adelaide-crows-vs-fremantle
+2027,ADEL,24,GEEL,false,GMHBA Stadium,VIC,0.312,0.217,78,true,,false,https://speccynightly.com/matches/2027-round-24-geelong-cats-vs-adelaide-crows
+2027,BL,1,HAW,false,MCG,VIC,0.5,0.269,73,true,,true,https://speccynightly.com/matches/2027-round-1-hawthorn-vs-brisbane-lions
+2027,BL,2,COLL,true,Gabba,QLD,0.758,0.535,46,false,6,true,https://speccynightly.com/matches/2027-round-2-brisbane-lions-vs-collingwood
+2027,BL,3,CARL,false,Marvel Stadium,VIC,0.568,0.326,67,true,8,true,https://speccynightly.com/matches/2027-round-3-carlton-vs-brisbane-lions
+2027,BL,4,ADEL,false,Adelaide Oval,SA,0.531,0.294,71,true,6,true,https://speccynightly.com/matches/2027-round-4-adelaide-crows-vs-brisbane-lions
+2027,BL,5,GWS,true,Gabba,QLD,0.802,0.598,40,false,10,true,https://speccynightly.com/matches/2027-round-5-brisbane-lions-vs-gws-giants
+2027,BL,6,WCE,true,Gabba,QLD,0.934,0.839,16,false,6,true,https://speccynightly.com/matches/2027-round-6-brisbane-lions-vs-west-coast-eagles
+2027,BL,7,SYD,true,Gabba,QLD,0.658,0.415,58,false,5,true,https://speccynightly.com/matches/2027-round-7-brisbane-lions-vs-sydney-swans
+2027,BL,8,FRE,false,Optus Stadium,WA,0.459,0.238,76,true,10,true,https://speccynightly.com/matches/2027-round-8-fremantle-vs-brisbane-lions
+2027,BL,9,STK,true,Gabba,QLD,0.843,0.664,34,false,7,true,https://speccynightly.com/matches/2027-round-9-brisbane-lions-vs-st-kilda
+2027,BL,10,PORT,false,Adelaide Oval,SA,0.754,0.53,47,true,6,true,https://speccynightly.com/matches/2027-round-10-port-adelaide-vs-brisbane-lions
+2027,BL,12,GCFC,true,Gabba,QLD,0.822,0.629,37,false,14,true,https://speccynightly.com/matches/2027-round-12-brisbane-lions-vs-gold-coast-suns
+2027,BL,13,GEEL,false,GMHBA Stadium,VIC,0.429,0.217,78,true,6,true,https://speccynightly.com/matches/2027-round-13-geelong-cats-vs-brisbane-lions
+2027,BL,14,RICH,true,Gabba,QLD,0.931,0.833,17,false,8,true,https://speccynightly.com/matches/2027-round-14-brisbane-lions-vs-richmond
+2027,BL,15,SYD,false,SCG,NSW,0.474,0.249,75,true,6,true,https://speccynightly.com/matches/2027-round-15-sydney-swans-vs-brisbane-lions
+2027,BL,16,FRE,true,Gabba,QLD,0.645,0.4,60,false,6,true,https://speccynightly.com/matches/2027-round-16-brisbane-lions-vs-fremantle
+2027,BL,17,COLL,false,MCG,VIC,0.594,0.35,65,true,,false,https://speccynightly.com/matches/2027-round-17-collingwood-vs-brisbane-lions
+2027,BL,18,NMFC,true,Gabba,QLD,0.871,0.713,29,false,,false,https://speccynightly.com/matches/2027-round-18-brisbane-lions-vs-north-melbourne
+2027,BL,19,WB,false,Marvel Stadium,VIC,0.597,0.352,65,true,,false,https://speccynightly.com/matches/2027-round-19-western-bulldogs-vs-brisbane-lions
+2027,BL,20,ESS,true,Gabba,QLD,0.933,0.836,16,false,,false,https://speccynightly.com/matches/2027-round-20-brisbane-lions-vs-essendon
+2027,BL,21,STK,false,Marvel Stadium,VIC,0.715,0.48,52,true,,false,https://speccynightly.com/matches/2027-round-21-st-kilda-vs-brisbane-lions
+2027,BL,22,GEEL,true,Gabba,QLD,0.662,0.419,58,false,,false,https://speccynightly.com/matches/2027-round-22-brisbane-lions-vs-geelong-cats
+2027,BL,23,GCFC,false,People First Stadium,QLD,0.698,0.459,54,false,,false,https://speccynightly.com/matches/2027-round-23-gold-coast-suns-vs-brisbane-lions
+2027,BL,24,MELB,false,MCG,VIC,0.62,0.376,62,true,,false,https://speccynightly.com/matches/2027-round-24-melbourne-vs-brisbane-lions
+2027,CARL,1,RICH,false,MCG,VIC,0.773,0.707,29,false,,true,https://speccynightly.com/matches/2027-round-1-richmond-vs-carlton
+2027,CARL,2,NMFC,false,Marvel Stadium,VIC,0.63,0.546,45,false,6,true,https://speccynightly.com/matches/2027-round-2-north-melbourne-vs-carlton
+2027,CARL,3,BL,true,Marvel Stadium,VIC,0.432,0.35,65,false,7,true,https://speccynightly.com/matches/2027-round-3-carlton-vs-brisbane-lions
+2027,CARL,4,MELB,true,Adelaide Oval,SA,0.638,0.554,45,true,8,true,https://speccynightly.com/matches/2027-round-4-carlton-vs-melbourne
+2027,CARL,5,COLL,true,MCG,VIC,0.612,0.527,47,false,5,true,https://speccynightly.com/matches/2027-round-5-carlton-vs-collingwood
+2027,CARL,6,PORT,false,Adelaide Oval,SA,0.615,0.53,47,true,9,true,https://speccynightly.com/matches/2027-round-6-port-adelaide-vs-carlton
+2027,CARL,7,HAW,false,MCG,VIC,0.35,0.276,72,false,6,true,https://speccynightly.com/matches/2027-round-7-hawthorn-vs-carlton
+2027,CARL,8,GEEL,true,MCG,VIC,0.496,0.41,59,false,6,true,https://speccynightly.com/matches/2027-round-8-carlton-vs-geelong-cats
+2027,CARL,9,WB,true,MCG,VIC,0.614,0.529,47,false,10,true,https://speccynightly.com/matches/2027-round-9-carlton-vs-western-bulldogs
+2027,CARL,10,GCFC,false,TIO Stadium,NT,0.546,0.459,54,true,7,true,https://speccynightly.com/matches/2027-round-10-gold-coast-suns-vs-carlton
+2027,CARL,11,FRE,true,Marvel Stadium,VIC,0.486,0.4,60,false,7,true,https://speccynightly.com/matches/2027-round-11-carlton-vs-fremantle
+2027,CARL,12,WCE,false,Optus Stadium,WA,0.775,0.708,29,true,7,true,https://speccynightly.com/matches/2027-round-12-west-coast-eagles-vs-carlton
+2027,CARL,13,ESS,true,MCG,VIC,0.874,0.831,17,false,7,true,https://speccynightly.com/matches/2027-round-13-carlton-vs-essendon
+2027,CARL,15,STK,false,Marvel Stadium,VIC,0.575,0.488,51,false,14,true,https://speccynightly.com/matches/2027-round-15-st-kilda-vs-carlton
+2027,CARL,16,NMFC,true,Marvel Stadium,VIC,0.773,0.706,29,false,6,true,https://speccynightly.com/matches/2027-round-16-carlton-vs-north-melbourne
+2027,CARL,17,GWS,false,ENGIE Stadium,NSW,0.496,0.411,59,true,,false,https://speccynightly.com/matches/2027-round-17-gws-giants-vs-carlton
+2027,CARL,18,MELB,true,MCG,VIC,0.638,0.554,45,false,,false,https://speccynightly.com/matches/2027-round-18-carlton-vs-melbourne
+2027,CARL,19,GEEL,false,GMHBA Stadium,VIC,0.289,0.223,78,false,,false,https://speccynightly.com/matches/2027-round-19-geelong-cats-vs-carlton
+2027,CARL,20,ADEL,true,Marvel Stadium,VIC,0.558,0.471,53,false,,false,https://speccynightly.com/matches/2027-round-20-carlton-vs-adelaide-crows
+2027,CARL,21,COLL,false,MCG,VIC,0.441,0.358,64,false,,false,https://speccynightly.com/matches/2027-round-21-collingwood-vs-carlton
+2027,CARL,22,SYD,false,SCG,NSW,0.32,0.249,75,true,,false,https://speccynightly.com/matches/2027-round-22-sydney-swans-vs-carlton
+2027,CARL,23,PORT,true,MCG,VIC,0.773,0.707,29,false,,false,https://speccynightly.com/matches/2027-round-23-carlton-vs-port-adelaide
+2027,CARL,24,GWS,true,Marvel Stadium,VIC,0.678,0.598,40,false,,false,https://speccynightly.com/matches/2027-round-24-carlton-vs-gws-giants
+2027,COLL,1,STK,false,MCG,VIC,0.548,0.488,51,false,,true,https://speccynightly.com/matches/2027-round-1-st-kilda-vs-collingwood
+2027,COLL,2,BL,false,Gabba,QLD,0.242,0.201,80,true,5,true,https://speccynightly.com/matches/2027-round-2-brisbane-lions-vs-collingwood
+2027,COLL,3,FRE,true,MCG,VIC,0.459,0.4,60,false,7,true,https://speccynightly.com/matches/2027-round-3-collingwood-vs-fremantle
+2027,COLL,4,SYD,false,Adelaide Oval,SA,0.304,0.256,74,true,8,true,https://speccynightly.com/matches/2027-round-4-sydney-swans-vs-collingwood
+2027,COLL,5,CARL,false,MCG,VIC,0.388,0.333,67,false,6,true,https://speccynightly.com/matches/2027-round-5-carlton-vs-collingwood
+2027,COLL,6,ESS,true,MCG,VIC,0.862,0.831,17,false,10,true,https://speccynightly.com/matches/2027-round-6-collingwood-vs-essendon
+2027,COLL,7,WCE,false,Optus Stadium,WA,0.755,0.708,29,true,6,true,https://speccynightly.com/matches/2027-round-7-west-coast-eagles-vs-collingwood
+2027,COLL,8,WB,true,Marvel Stadium,VIC,0.588,0.529,47,false,6,true,https://speccynightly.com/matches/2027-round-8-collingwood-vs-western-bulldogs
+2027,COLL,9,NMFC,false,Marvel Stadium,VIC,0.605,0.546,45,false,9,true,https://speccynightly.com/matches/2027-round-9-north-melbourne-vs-collingwood
+2027,COLL,10,RICH,true,MCG,VIC,0.859,0.828,17,false,6,true,https://speccynightly.com/matches/2027-round-10-collingwood-vs-richmond
+2027,COLL,11,PORT,false,Adelaide Oval,SA,0.589,0.53,47,true,7,true,https://speccynightly.com/matches/2027-round-11-port-adelaide-vs-collingwood
+2027,COLL,12,HAW,true,MCG,VIC,0.491,0.432,57,false,6,true,https://speccynightly.com/matches/2027-round-12-collingwood-vs-hawthorn
+2027,COLL,13,MELB,false,MCG,VIC,0.442,0.384,62,false,10,true,https://speccynightly.com/matches/2027-round-13-melbourne-vs-collingwood
+2027,COLL,15,GCFC,false,People First Stadium,QLD,0.51,0.451,55,true,12,true,https://speccynightly.com/matches/2027-round-15-gold-coast-suns-vs-collingwood
+2027,COLL,16,GWS,true,MCG,VIC,0.654,0.598,40,false,7,true,https://speccynightly.com/matches/2027-round-16-collingwood-vs-gws-giants
+2027,COLL,17,BL,true,MCG,VIC,0.406,0.35,65,false,,false,https://speccynightly.com/matches/2027-round-17-collingwood-vs-brisbane-lions
+2027,COLL,18,GEEL,true,MCG,VIC,0.469,0.41,59,false,,false,https://speccynightly.com/matches/2027-round-18-collingwood-vs-geelong-cats
+2027,COLL,19,ESS,false,MCG,VIC,0.758,0.711,29,false,,false,https://speccynightly.com/matches/2027-round-19-essendon-vs-collingwood
+2027,COLL,20,FRE,false,Optus Stadium,WA,0.284,0.238,76,true,,false,https://speccynightly.com/matches/2027-round-20-fremantle-vs-collingwood
+2027,COLL,21,CARL,true,MCG,VIC,0.559,0.499,50,false,,false,https://speccynightly.com/matches/2027-round-21-collingwood-vs-carlton
+2027,COLL,22,ADEL,true,MCG,VIC,0.531,0.471,53,false,,false,https://speccynightly.com/matches/2027-round-22-collingwood-vs-adelaide-crows
+2027,COLL,23,STK,true,Marvel Stadium,VIC,0.707,0.656,34,false,,false,https://speccynightly.com/matches/2027-round-23-collingwood-vs-st-kilda
+2027,COLL,24,RICH,false,MCG,VIC,0.754,0.707,29,false,,false,https://speccynightly.com/matches/2027-round-24-richmond-vs-collingwood
+2027,ESS,1,MELB,false,MCG,VIC,0.152,0.384,62,false,,true,https://speccynightly.com/matches/2027-round-1-melbourne-vs-essendon
+2027,ESS,2,SYD,true,MCG,VIC,0.169,0.415,58,false,7,true,https://speccynightly.com/matches/2027-round-2-essendon-vs-sydney-swans
+2027,ESS,3,HAW,false,MCG,VIC,0.099,0.276,72,false,6,true,https://speccynightly.com/matches/2027-round-3-hawthorn-vs-essendon
+2027,ESS,4,NMFC,true,Norwood Oval,SA,0.408,0.706,29,true,8,true,https://speccynightly.com/matches/2027-round-4-essendon-vs-north-melbourne
+2027,ESS,5,GEEL,true,MCG,VIC,0.167,0.41,59,false,7,true,https://speccynightly.com/matches/2027-round-5-essendon-vs-geelong-cats
+2027,ESS,6,COLL,false,MCG,VIC,0.138,0.358,64,false,7,true,https://speccynightly.com/matches/2027-round-6-collingwood-vs-essendon
+2027,ESS,7,FRE,true,Marvel Stadium,VIC,0.161,0.4,60,false,6,true,https://speccynightly.com/matches/2027-round-7-essendon-vs-fremantle
+2027,ESS,8,GCFC,false,People First Stadium,QLD,0.191,0.451,55,true,7,true,https://speccynightly.com/matches/2027-round-8-gold-coast-suns-vs-essendon
+2027,ESS,9,RICH,false,MCG,VIC,0.409,0.707,29,false,6,true,https://speccynightly.com/matches/2027-round-9-richmond-vs-essendon
+2027,ESS,10,ADEL,true,MCG,VIC,0.204,0.471,53,false,9,true,https://speccynightly.com/matches/2027-round-10-essendon-vs-adelaide-crows
+2027,ESS,11,GWS,false,ENGIE Stadium,NSW,0.167,0.411,59,true,6,true,https://speccynightly.com/matches/2027-round-11-gws-giants-vs-essendon
+2027,ESS,12,STK,true,Marvel Stadium,VIC,0.354,0.656,34,false,8,true,https://speccynightly.com/matches/2027-round-12-essendon-vs-st-kilda
+2027,ESS,13,CARL,false,MCG,VIC,0.126,0.333,67,false,7,true,https://speccynightly.com/matches/2027-round-13-carlton-vs-essendon
+2027,ESS,14,NMFC,true,Marvel Stadium,VIC,0.408,0.706,29,false,6,true,https://speccynightly.com/matches/2027-round-14-essendon-vs-north-melbourne
+2027,ESS,16,RICH,true,Optus Stadium,WA,0.58,0.828,17,true,15,true,https://speccynightly.com/matches/2027-round-16-essendon-vs-richmond
+2027,ESS,17,WCE,false,Optus Stadium,WA,0.411,0.708,29,true,,false,https://speccynightly.com/matches/2027-round-17-west-coast-eagles-vs-essendon
+2027,ESS,18,GWS,true,Marvel Stadium,VIC,0.3,0.598,40,false,,false,https://speccynightly.com/matches/2027-round-18-essendon-vs-gws-giants
+2027,ESS,19,COLL,true,MCG,VIC,0.242,0.527,47,false,,false,https://speccynightly.com/matches/2027-round-19-essendon-vs-collingwood
+2027,ESS,20,BL,false,Gabba,QLD,0.067,0.201,80,true,,false,https://speccynightly.com/matches/2027-round-20-brisbane-lions-vs-essendon
+2027,ESS,21,WB,true,Marvel Stadium,VIC,0.244,0.529,47,false,,false,https://speccynightly.com/matches/2027-round-21-essendon-vs-western-bulldogs
+2027,ESS,22,PORT,false,Adelaide Oval,SA,0.245,0.53,47,true,,false,https://speccynightly.com/matches/2027-round-22-port-adelaide-vs-essendon
+2027,ESS,23,GEEL,false,GMHBA Stadium,VIC,0.076,0.223,78,false,,false,https://speccynightly.com/matches/2027-round-23-geelong-cats-vs-essendon
+2027,ESS,24,WCE,true,Marvel Stadium,VIC,0.599,0.839,16,false,,false,https://speccynightly.com/matches/2027-round-24-essendon-vs-west-coast-eagles
+2027,FRE,1,WB,true,Optus Stadium,WA,0.718,0.538,46,false,,true,https://speccynightly.com/matches/2027-round-1-fremantle-vs-western-bulldogs
+2027,FRE,2,ADEL,true,Optus Stadium,WA,0.661,0.471,53,false,8,true,https://speccynightly.com/matches/2027-round-2-fremantle-vs-adelaide-crows
+2027,FRE,3,COLL,false,MCG,VIC,0.541,0.35,65,true,6,true,https://speccynightly.com/matches/2027-round-3-collingwood-vs-fremantle
+2027,FRE,4,HAW,true,Adelaide Oval,SA,0.624,0.432,57,true,9,true,https://speccynightly.com/matches/2027-round-4-fremantle-vs-hawthorn
+2027,FRE,5,WCE,true,Optus Stadium,WA,0.917,0.834,17,false,6,true,https://speccynightly.com/matches/2027-round-5-fremantle-vs-west-coast-eagles
+2027,FRE,6,STK,true,Optus Stadium,WA,0.812,0.664,34,false,9,true,https://speccynightly.com/matches/2027-round-6-fremantle-vs-st-kilda
+2027,FRE,7,ESS,false,Marvel Stadium,VIC,0.839,0.704,30,true,6,true,https://speccynightly.com/matches/2027-round-7-essendon-vs-fremantle
+2027,FRE,8,BL,true,Optus Stadium,WA,0.541,0.35,65,false,8,true,https://speccynightly.com/matches/2027-round-8-fremantle-vs-brisbane-lions
+2027,FRE,9,GWS,false,ENGIE Stadium,NSW,0.604,0.411,59,true,6,true,https://speccynightly.com/matches/2027-round-9-gws-giants-vs-fremantle
+2027,FRE,10,MELB,true,Optus Stadium,WA,0.738,0.563,44,false,5,true,https://speccynightly.com/matches/2027-round-10-fremantle-vs-melbourne
+2027,FRE,11,CARL,false,Marvel Stadium,VIC,0.514,0.326,67,true,10,true,https://speccynightly.com/matches/2027-round-11-carlton-vs-fremantle
+2027,FRE,12,NMFC,false,Optus Stadium,WA,0.845,0.713,29,false,6,true,https://speccynightly.com/matches/2027-round-12-north-melbourne-vs-fremantle
+2027,FRE,14,HAW,false,MCG,VIC,0.446,0.269,73,true,12,true,https://speccynightly.com/matches/2027-round-14-hawthorn-vs-fremantle
+2027,FRE,15,GEEL,true,Optus Stadium,WA,0.612,0.419,58,false,7,true,https://speccynightly.com/matches/2027-round-15-fremantle-vs-geelong-cats
+2027,FRE,16,BL,false,Gabba,QLD,0.355,0.201,80,true,7,true,https://speccynightly.com/matches/2027-round-16-brisbane-lions-vs-fremantle
+2027,FRE,17,RICH,true,Optus Stadium,WA,0.916,0.833,17,false,,false,https://speccynightly.com/matches/2027-round-17-fremantle-vs-richmond
+2027,FRE,18,PORT,false,Adelaide Oval,SA,0.712,0.53,47,true,,false,https://speccynightly.com/matches/2027-round-18-port-adelaide-vs-fremantle
+2027,FRE,19,WCE,false,Optus Stadium,WA,0.846,0.715,28,false,,false,https://speccynightly.com/matches/2027-round-19-west-coast-eagles-vs-fremantle
+2027,FRE,20,COLL,true,Optus Stadium,WA,0.716,0.535,46,false,,false,https://speccynightly.com/matches/2027-round-20-fremantle-vs-collingwood
+2027,FRE,21,GCFC,false,People First Stadium,QLD,0.642,0.451,55,true,,false,https://speccynightly.com/matches/2027-round-21-gold-coast-suns-vs-fremantle
+2027,FRE,22,GWS,true,Optus Stadium,WA,0.765,0.598,40,false,,false,https://speccynightly.com/matches/2027-round-22-fremantle-vs-gws-giants
+2027,FRE,23,ADEL,false,Adelaide Oval,SA,0.477,0.294,71,true,,false,https://speccynightly.com/matches/2027-round-23-adelaide-crows-vs-fremantle
+2027,FRE,24,SYD,true,Optus Stadium,WA,0.608,0.415,58,false,,false,https://speccynightly.com/matches/2027-round-24-fremantle-vs-sydney-swans
+2027,GCFC,1,WCE,false,Optus Stadium,WA,0.669,0.708,29,true,,true,https://speccynightly.com/matches/2027-round-1-west-coast-eagles-vs-gold-coast-suns
+2027,GCFC,2,RICH,true,People First Stadium,QLD,0.806,0.833,17,false,6,true,https://speccynightly.com/matches/2027-round-2-gold-coast-suns-vs-richmond
+2027,GCFC,3,NMFC,true,People First Stadium,QLD,0.675,0.713,29,false,8,true,https://speccynightly.com/matches/2027-round-3-gold-coast-suns-vs-north-melbourne
+2027,GCFC,4,GWS,true,Barossa Park,SA,0.545,0.59,41,true,6,true,https://speccynightly.com/matches/2027-round-4-gold-coast-suns-vs-gws-giants
+2027,GCFC,5,ADEL,false,Adelaide Oval,SA,0.258,0.294,71,true,7,true,https://speccynightly.com/matches/2027-round-5-adelaide-crows-vs-gold-coast-suns
+2027,GCFC,6,HAW,true,People First Stadium,QLD,0.396,0.44,56,false,5,true,https://speccynightly.com/matches/2027-round-6-gold-coast-suns-vs-hawthorn
+2027,GCFC,7,WB,false,Mars Stadium,VIC,0.312,0.352,65,true,10,true,https://speccynightly.com/matches/2027-round-7-western-bulldogs-vs-gold-coast-suns
+2027,GCFC,8,ESS,true,People First Stadium,QLD,0.809,0.836,16,false,6,true,https://speccynightly.com/matches/2027-round-8-gold-coast-suns-vs-essendon
+2027,GCFC,9,MELB,false,MCG,VIC,0.334,0.376,62,true,7,true,https://speccynightly.com/matches/2027-round-9-melbourne-vs-gold-coast-suns
+2027,GCFC,10,CARL,true,TIO Stadium,NT,0.454,0.499,50,true,8,true,https://speccynightly.com/matches/2027-round-10-gold-coast-suns-vs-carlton
+2027,GCFC,12,BL,false,Gabba,QLD,0.178,0.207,79,false,13,true,https://speccynightly.com/matches/2027-round-12-brisbane-lions-vs-gold-coast-suns
+2027,GCFC,13,PORT,true,People First Stadium,QLD,0.667,0.707,29,false,7,true,https://speccynightly.com/matches/2027-round-13-gold-coast-suns-vs-port-adelaide
+2027,GCFC,14,GWS,false,ENGIE Stadium,NSW,0.367,0.411,59,true,8,true,https://speccynightly.com/matches/2027-round-14-gws-giants-vs-gold-coast-suns
+2027,GCFC,15,COLL,true,People First Stadium,QLD,0.49,0.535,46,false,6,true,https://speccynightly.com/matches/2027-round-15-gold-coast-suns-vs-collingwood
+2027,GCFC,16,GEEL,false,GMHBA Stadium,VIC,0.188,0.217,78,true,7,true,https://speccynightly.com/matches/2027-round-16-geelong-cats-vs-gold-coast-suns
+2027,GCFC,17,WB,true,People First Stadium,QLD,0.492,0.538,46,false,,false,https://speccynightly.com/matches/2027-round-17-gold-coast-suns-vs-western-bulldogs
+2027,GCFC,18,HAW,false,UTAS Stadium,TAS,0.241,0.276,72,true,,false,https://speccynightly.com/matches/2027-round-18-hawthorn-vs-gold-coast-suns
+2027,GCFC,19,STK,true,People First Stadium,QLD,0.622,0.664,34,false,,false,https://speccynightly.com/matches/2027-round-19-gold-coast-suns-vs-st-kilda
+2027,GCFC,20,SYD,false,SCG,NSW,0.217,0.249,75,true,,false,https://speccynightly.com/matches/2027-round-20-sydney-swans-vs-gold-coast-suns
+2027,GCFC,21,FRE,true,People First Stadium,QLD,0.358,0.4,60,false,,false,https://speccynightly.com/matches/2027-round-21-gold-coast-suns-vs-fremantle
+2027,GCFC,22,NMFC,false,Marvel Stadium,VIC,0.492,0.538,46,true,,false,https://speccynightly.com/matches/2027-round-22-north-melbourne-vs-gold-coast-suns
+2027,GCFC,23,BL,true,People First Stadium,QLD,0.302,0.342,66,false,,false,https://speccynightly.com/matches/2027-round-23-gold-coast-suns-vs-brisbane-lions
+2027,GCFC,24,PORT,false,Adelaide Oval,SA,0.484,0.53,47,true,,false,https://speccynightly.com/matches/2027-round-24-port-adelaide-vs-gold-coast-suns
+2027,GEEL,1,SYD,false,SCG,NSW,0.402,0.249,75,true,,true,https://speccynightly.com/matches/2027-round-1-sydney-swans-vs-geelong-cats
+2027,GEEL,2,HAW,true,MCG,VIC,0.606,0.432,57,false,12,true,https://speccynightly.com/matches/2027-round-2-geelong-cats-vs-hawthorn
+2027,GEEL,3,RICH,true,GMHBA Stadium,VIC,0.922,0.854,15,false,6,true,https://speccynightly.com/matches/2027-round-3-geelong-cats-vs-richmond
+2027,GEEL,4,STK,false,Barossa Park,SA,0.66,0.488,51,true,7,true,https://speccynightly.com/matches/2027-round-4-st-kilda-vs-geelong-cats
+2027,GEEL,5,ESS,false,MCG,VIC,0.833,0.711,29,false,7,true,https://speccynightly.com/matches/2027-round-5-essendon-vs-geelong-cats
+2027,GEEL,6,NMFC,true,GMHBA Stadium,VIC,0.856,0.745,25,false,6,true,https://speccynightly.com/matches/2027-round-6-geelong-cats-vs-north-melbourne
+2027,GEEL,7,GWS,false,ENGIE Stadium,NSW,0.586,0.411,59,true,7,true,https://speccynightly.com/matches/2027-round-7-gws-giants-vs-geelong-cats
+2027,GEEL,8,CARL,false,MCG,VIC,0.504,0.333,67,false,5,true,https://speccynightly.com/matches/2027-round-8-carlton-vs-geelong-cats
+2027,GEEL,9,ADEL,false,Adelaide Oval,SA,0.458,0.294,71,true,7,true,https://speccynightly.com/matches/2027-round-9-adelaide-crows-vs-geelong-cats
+2027,GEEL,10,WCE,true,GMHBA Stadium,VIC,0.928,0.863,14,false,9,true,https://speccynightly.com/matches/2027-round-10-geelong-cats-vs-west-coast-eagles
+2027,GEEL,11,MELB,true,GMHBA Stadium,VIC,0.754,0.602,40,false,6,true,https://speccynightly.com/matches/2027-round-11-geelong-cats-vs-melbourne
+2027,GEEL,13,BL,true,GMHBA Stadium,VIC,0.571,0.396,60,false,14,true,https://speccynightly.com/matches/2027-round-13-geelong-cats-vs-brisbane-lions
+2027,GEEL,14,WB,false,Marvel Stadium,VIC,0.533,0.36,64,false,7,true,https://speccynightly.com/matches/2027-round-14-western-bulldogs-vs-geelong-cats
+2027,GEEL,15,FRE,false,Optus Stadium,WA,0.388,0.238,76,true,6,true,https://speccynightly.com/matches/2027-round-15-fremantle-vs-geelong-cats
+2027,GEEL,16,GCFC,true,GMHBA Stadium,VIC,0.812,0.681,32,false,9,true,https://speccynightly.com/matches/2027-round-16-geelong-cats-vs-gold-coast-suns
+2027,GEEL,17,HAW,false,MCG,VIC,0.436,0.276,72,false,,false,https://speccynightly.com/matches/2027-round-17-hawthorn-vs-geelong-cats
+2027,GEEL,18,COLL,false,MCG,VIC,0.531,0.358,64,false,,false,https://speccynightly.com/matches/2027-round-18-collingwood-vs-geelong-cats
+2027,GEEL,19,CARL,true,GMHBA Stadium,VIC,0.711,0.548,45,false,,false,https://speccynightly.com/matches/2027-round-19-geelong-cats-vs-carlton
+2027,GEEL,20,STK,false,Marvel Stadium,VIC,0.66,0.488,51,false,,false,https://speccynightly.com/matches/2027-round-20-st-kilda-vs-geelong-cats
+2027,GEEL,21,PORT,true,GMHBA Stadium,VIC,0.856,0.746,25,false,,false,https://speccynightly.com/matches/2027-round-21-geelong-cats-vs-port-adelaide
+2027,GEEL,22,BL,false,Gabba,QLD,0.338,0.201,80,true,,false,https://speccynightly.com/matches/2027-round-22-brisbane-lions-vs-geelong-cats
+2027,GEEL,23,ESS,true,GMHBA Stadium,VIC,0.924,0.857,14,false,,false,https://speccynightly.com/matches/2027-round-23-geelong-cats-vs-essendon
+2027,GEEL,24,ADEL,true,GMHBA Stadium,VIC,0.688,0.52,48,false,,false,https://speccynightly.com/matches/2027-round-24-geelong-cats-vs-adelaide-crows
+2027,GWS,1,ADEL,false,Adelaide Oval,SA,0.291,0.294,71,true,,true,https://speccynightly.com/matches/2027-round-1-adelaide-crows-vs-gws-giants
+2027,GWS,2,WCE,true,Corroboree Group Oval Manuka,ACT,0.831,0.834,17,true,7,true,https://speccynightly.com/matches/2027-round-2-gws-giants-vs-west-coast-eagles
+2027,GWS,3,SYD,false,SCG,NSW,0.252,0.256,74,false,6,true,https://speccynightly.com/matches/2027-round-3-sydney-swans-vs-gws-giants
+2027,GWS,4,GCFC,false,Barossa Park,SA,0.455,0.459,54,true,8,true,https://speccynightly.com/matches/2027-round-4-gold-coast-suns-vs-gws-giants
+2027,GWS,5,BL,false,Gabba,QLD,0.198,0.201,80,true,8,true,https://speccynightly.com/matches/2027-round-5-brisbane-lions-vs-gws-giants
+2027,GWS,6,WB,true,Corroboree Group Oval Manuka,ACT,0.525,0.529,47,true,7,true,https://speccynightly.com/matches/2027-round-6-gws-giants-vs-western-bulldogs
+2027,GWS,7,GEEL,true,ENGIE Stadium,NSW,0.414,0.419,58,false,6,true,https://speccynightly.com/matches/2027-round-7-gws-giants-vs-geelong-cats
+2027,GWS,8,HAW,false,UTAS Stadium,TAS,0.272,0.276,72,true,8,true,https://speccynightly.com/matches/2027-round-8-hawthorn-vs-gws-giants
+2027,GWS,9,FRE,true,ENGIE Stadium,NSW,0.396,0.4,60,false,6,true,https://speccynightly.com/matches/2027-round-9-gws-giants-vs-fremantle
+2027,GWS,10,STK,false,Marvel Stadium,VIC,0.475,0.48,52,true,8,true,https://speccynightly.com/matches/2027-round-10-st-kilda-vs-gws-giants
+2027,GWS,11,ESS,true,ENGIE Stadium,NSW,0.833,0.836,16,false,6,true,https://speccynightly.com/matches/2027-round-11-gws-giants-vs-essendon
+2027,GWS,13,RICH,false,Marvel Stadium,VIC,0.696,0.699,30,true,14,true,https://speccynightly.com/matches/2027-round-13-richmond-vs-gws-giants
+2027,GWS,14,GCFC,true,ENGIE Stadium,NSW,0.633,0.637,36,false,8,true,https://speccynightly.com/matches/2027-round-14-gws-giants-vs-gold-coast-suns
+2027,GWS,15,PORT,true,Corroboree Group Oval Manuka,ACT,0.696,0.699,30,true,7,true,https://speccynightly.com/matches/2027-round-15-gws-giants-vs-port-adelaide
+2027,GWS,16,COLL,false,MCG,VIC,0.346,0.35,65,true,6,true,https://speccynightly.com/matches/2027-round-16-collingwood-vs-gws-giants
+2027,GWS,17,CARL,true,ENGIE Stadium,NSW,0.504,0.508,49,false,,false,https://speccynightly.com/matches/2027-round-17-gws-giants-vs-carlton
+2027,GWS,18,ESS,false,Marvel Stadium,VIC,0.7,0.704,30,true,,false,https://speccynightly.com/matches/2027-round-18-essendon-vs-gws-giants
+2027,GWS,19,MELB,true,ENGIE Stadium,NSW,0.558,0.563,44,false,,false,https://speccynightly.com/matches/2027-round-19-gws-giants-vs-melbourne
+2027,GWS,20,WB,false,Mars Stadium,VIC,0.348,0.352,65,true,,false,https://speccynightly.com/matches/2027-round-20-western-bulldogs-vs-gws-giants
+2027,GWS,21,NMFC,true,ENGIE Stadium,NSW,0.71,0.713,29,false,,false,https://speccynightly.com/matches/2027-round-21-gws-giants-vs-north-melbourne
+2027,GWS,22,FRE,false,Optus Stadium,WA,0.235,0.238,76,true,,false,https://speccynightly.com/matches/2027-round-22-fremantle-vs-gws-giants
+2027,GWS,23,SYD,true,ENGIE Stadium,NSW,0.402,0.407,59,false,,false,https://speccynightly.com/matches/2027-round-23-gws-giants-vs-sydney-swans
+2027,GWS,24,CARL,false,Marvel Stadium,VIC,0.322,0.326,67,true,,false,https://speccynightly.com/matches/2027-round-24-carlton-vs-gws-giants
+2027,HAW,1,BL,true,MCG,VIC,0.5,0.35,65,false,,true,https://speccynightly.com/matches/2027-round-1-hawthorn-vs-brisbane-lions
+2027,HAW,2,GEEL,false,MCG,VIC,0.394,0.259,74,false,10,true,https://speccynightly.com/matches/2027-round-2-geelong-cats-vs-hawthorn
+2027,HAW,3,ESS,true,MCG,VIC,0.901,0.831,17,false,5,true,https://speccynightly.com/matches/2027-round-3-hawthorn-vs-essendon
+2027,HAW,4,FRE,false,Adelaide Oval,SA,0.376,0.244,76,true,7,true,https://speccynightly.com/matches/2027-round-4-fremantle-vs-hawthorn
+2027,HAW,5,WB,false,Marvel Stadium,VIC,0.512,0.36,64,false,7,true,https://speccynightly.com/matches/2027-round-5-western-bulldogs-vs-hawthorn
+2027,HAW,6,GCFC,false,People First Stadium,QLD,0.604,0.451,55,true,5,true,https://speccynightly.com/matches/2027-round-6-gold-coast-suns-vs-hawthorn
+2027,HAW,7,CARL,true,MCG,VIC,0.65,0.499,50,false,8,true,https://speccynightly.com/matches/2027-round-7-hawthorn-vs-carlton
+2027,HAW,8,GWS,true,UTAS Stadium,TAS,0.728,0.59,41,true,9,true,https://speccynightly.com/matches/2027-round-8-hawthorn-vs-gws-giants
+2027,HAW,9,PORT,true,Marvel Stadium,VIC,0.818,0.707,29,false,6,true,https://speccynightly.com/matches/2027-round-9-hawthorn-vs-port-adelaide
+2027,HAW,10,SYD,false,SCG,NSW,0.382,0.249,75,true,6,true,https://speccynightly.com/matches/2027-round-10-sydney-swans-vs-hawthorn
+2027,HAW,11,STK,true,UTAS Stadium,TAS,0.78,0.656,34,true,8,true,https://speccynightly.com/matches/2027-round-11-hawthorn-vs-st-kilda
+2027,HAW,12,COLL,false,MCG,VIC,0.509,0.358,64,false,6,true,https://speccynightly.com/matches/2027-round-12-collingwood-vs-hawthorn
+2027,HAW,13,ADEL,false,Adelaide Oval,SA,0.437,0.294,71,true,6,true,https://speccynightly.com/matches/2027-round-13-adelaide-crows-vs-hawthorn
+2027,HAW,14,FRE,true,MCG,VIC,0.554,0.4,60,false,7,true,https://speccynightly.com/matches/2027-round-14-hawthorn-vs-fremantle
+2027,HAW,16,PORT,false,Adelaide Oval,SA,0.677,0.53,47,true,16,true,https://speccynightly.com/matches/2027-round-16-port-adelaide-vs-hawthorn
+2027,HAW,17,GEEL,true,MCG,VIC,0.564,0.41,59,false,,false,https://speccynightly.com/matches/2027-round-17-hawthorn-vs-geelong-cats
+2027,HAW,18,GCFC,true,UTAS Stadium,TAS,0.759,0.629,37,true,,false,https://speccynightly.com/matches/2027-round-18-hawthorn-vs-gold-coast-suns
+2027,HAW,19,NMFC,false,Marvel Stadium,VIC,0.692,0.546,45,false,,false,https://speccynightly.com/matches/2027-round-19-north-melbourne-vs-hawthorn
+2027,HAW,20,MELB,false,MCG,VIC,0.537,0.384,62,false,,false,https://speccynightly.com/matches/2027-round-20-melbourne-vs-hawthorn
+2027,HAW,21,SYD,true,UTAS Stadium,TAS,0.561,0.407,59,true,,false,https://speccynightly.com/matches/2027-round-21-hawthorn-vs-sydney-swans
+2027,HAW,22,RICH,false,MCG,VIC,0.818,0.707,29,false,,false,https://speccynightly.com/matches/2027-round-22-richmond-vs-hawthorn
+2027,HAW,23,WCE,false,Optus Stadium,WA,0.819,0.708,29,true,,false,https://speccynightly.com/matches/2027-round-23-west-coast-eagles-vs-hawthorn
+2027,HAW,24,WB,true,MCG,VIC,0.677,0.529,47,false,,false,https://speccynightly.com/matches/2027-round-24-hawthorn-vs-western-bulldogs
+2027,MELB,1,ESS,true,MCG,VIC,0.848,0.831,17,false,,true,https://speccynightly.com/matches/2027-round-1-melbourne-vs-essendon
+2027,MELB,2,PORT,false,Adelaide Oval,SA,0.562,0.53,47,true,6,true,https://speccynightly.com/matches/2027-round-2-port-adelaide-vs-melbourne
+2027,MELB,3,STK,false,Marvel Stadium,VIC,0.52,0.488,51,false,7,true,https://speccynightly.com/matches/2027-round-3-st-kilda-vs-melbourne
+2027,MELB,4,CARL,false,Adelaide Oval,SA,0.362,0.333,67,true,7,true,https://speccynightly.com/matches/2027-round-4-carlton-vs-melbourne
+2027,MELB,5,SYD,true,MCG,VIC,0.447,0.415,58,false,6,true,https://speccynightly.com/matches/2027-round-5-melbourne-vs-sydney-swans
+2027,MELB,6,RICH,true,MCG,VIC,0.845,0.828,17,false,8,true,https://speccynightly.com/matches/2027-round-6-melbourne-vs-richmond
+2027,MELB,7,ADEL,true,TIO Traeger Park,NT,0.495,0.463,54,true,7,true,https://speccynightly.com/matches/2027-round-7-melbourne-vs-adelaide-crows
+2027,MELB,8,WCE,true,MCG,VIC,0.855,0.839,16,false,8,true,https://speccynightly.com/matches/2027-round-8-melbourne-vs-west-coast-eagles
+2027,MELB,9,GCFC,true,MCG,VIC,0.666,0.637,36,false,6,true,https://speccynightly.com/matches/2027-round-9-melbourne-vs-gold-coast-suns
+2027,MELB,10,FRE,false,Optus Stadium,WA,0.262,0.238,76,true,5,true,https://speccynightly.com/matches/2027-round-10-fremantle-vs-melbourne
+2027,MELB,11,GEEL,false,GMHBA Stadium,VIC,0.246,0.223,78,false,8,true,https://speccynightly.com/matches/2027-round-11-geelong-cats-vs-melbourne
+2027,MELB,12,WB,false,Marvel Stadium,VIC,0.39,0.36,64,false,6,true,https://speccynightly.com/matches/2027-round-12-western-bulldogs-vs-melbourne
+2027,MELB,13,COLL,true,MCG,VIC,0.558,0.527,47,false,11,true,https://speccynightly.com/matches/2027-round-13-melbourne-vs-collingwood
+2027,MELB,14,ADEL,false,Adelaide Oval,SA,0.322,0.294,71,true,6,true,https://speccynightly.com/matches/2027-round-14-adelaide-crows-vs-melbourne
+2027,MELB,16,SYD,false,SCG,NSW,0.274,0.249,75,true,12,true,https://speccynightly.com/matches/2027-round-16-sydney-swans-vs-melbourne
+2027,MELB,17,PORT,true,Marvel Stadium,VIC,0.733,0.707,29,false,,false,https://speccynightly.com/matches/2027-round-17-melbourne-vs-port-adelaide
+2027,MELB,18,CARL,false,MCG,VIC,0.362,0.333,67,false,,false,https://speccynightly.com/matches/2027-round-18-carlton-vs-melbourne
+2027,MELB,19,GWS,false,ENGIE Stadium,NSW,0.442,0.411,59,true,,false,https://speccynightly.com/matches/2027-round-19-gws-giants-vs-melbourne
+2027,MELB,20,HAW,true,MCG,VIC,0.463,0.432,57,false,,false,https://speccynightly.com/matches/2027-round-20-melbourne-vs-hawthorn
+2027,MELB,21,WCE,false,Optus Stadium,WA,0.734,0.708,29,true,,false,https://speccynightly.com/matches/2027-round-21-west-coast-eagles-vs-melbourne
+2027,MELB,22,WB,true,MCG,VIC,0.561,0.529,47,false,,false,https://speccynightly.com/matches/2027-round-22-melbourne-vs-western-bulldogs
+2027,MELB,23,NMFC,false,Marvel Stadium,VIC,0.578,0.546,45,false,,false,https://speccynightly.com/matches/2027-round-23-north-melbourne-vs-melbourne
+2027,MELB,24,BL,true,MCG,VIC,0.38,0.35,65,false,,false,https://speccynightly.com/matches/2027-round-24-melbourne-vs-brisbane-lions
+2027,NMFC,1,PORT,true,Marvel Stadium,VIC,0.586,0.707,29,false,,true,https://speccynightly.com/matches/2027-round-1-north-melbourne-vs-port-adelaide
+2027,NMFC,2,CARL,true,Marvel Stadium,VIC,0.37,0.499,50,false,5,true,https://speccynightly.com/matches/2027-round-2-north-melbourne-vs-carlton
+2027,NMFC,3,GCFC,false,People First Stadium,QLD,0.325,0.451,55,true,9,true,https://speccynightly.com/matches/2027-round-3-gold-coast-suns-vs-north-melbourne
+2027,NMFC,4,ESS,false,Norwood Oval,SA,0.592,0.711,29,true,7,true,https://speccynightly.com/matches/2027-round-4-essendon-vs-north-melbourne
+2027,NMFC,5,RICH,false,MCG,VIC,0.586,0.707,29,false,6,true,https://speccynightly.com/matches/2027-round-5-richmond-vs-north-melbourne
+2027,NMFC,6,GEEL,false,GMHBA Stadium,VIC,0.144,0.223,78,false,7,true,https://speccynightly.com/matches/2027-round-6-geelong-cats-vs-north-melbourne
+2027,NMFC,7,STK,true,Marvel Stadium,VIC,0.528,0.656,34,false,8,true,https://speccynightly.com/matches/2027-round-7-north-melbourne-vs-st-kilda
+2027,NMFC,8,SYD,false,SCG,NSW,0.163,0.249,75,true,6,true,https://speccynightly.com/matches/2027-round-8-sydney-swans-vs-north-melbourne
+2027,NMFC,9,COLL,true,Marvel Stadium,VIC,0.395,0.527,47,false,8,true,https://speccynightly.com/matches/2027-round-9-north-melbourne-vs-collingwood
+2027,NMFC,10,WB,false,Marvel Stadium,VIC,0.249,0.36,64,false,6,true,https://speccynightly.com/matches/2027-round-10-western-bulldogs-vs-north-melbourne
+2027,NMFC,11,WCE,true,Hands Oval,WA,0.588,0.708,29,true,8,true,https://speccynightly.com/matches/2027-round-11-north-melbourne-vs-west-coast-eagles
+2027,NMFC,12,FRE,true,Optus Stadium,WA,0.155,0.238,76,true,6,true,https://speccynightly.com/matches/2027-round-12-north-melbourne-vs-fremantle
+2027,NMFC,14,ESS,false,Marvel Stadium,VIC,0.592,0.711,29,false,14,true,https://speccynightly.com/matches/2027-round-14-essendon-vs-north-melbourne
+2027,NMFC,15,ADEL,false,Adelaide Oval,SA,0.197,0.294,71,true,7,true,https://speccynightly.com/matches/2027-round-15-adelaide-crows-vs-north-melbourne
+2027,NMFC,16,CARL,false,Marvel Stadium,VIC,0.227,0.333,67,false,7,true,https://speccynightly.com/matches/2027-round-16-carlton-vs-north-melbourne
+2027,NMFC,17,SYD,true,Marvel Stadium,VIC,0.294,0.415,58,false,,false,https://speccynightly.com/matches/2027-round-17-north-melbourne-vs-sydney-swans
+2027,NMFC,18,BL,false,Gabba,QLD,0.129,0.201,80,true,,false,https://speccynightly.com/matches/2027-round-18-brisbane-lions-vs-north-melbourne
+2027,NMFC,19,HAW,true,Marvel Stadium,VIC,0.308,0.432,57,false,,false,https://speccynightly.com/matches/2027-round-19-north-melbourne-vs-hawthorn
+2027,NMFC,20,RICH,true,Marvel Stadium,VIC,0.738,0.828,17,false,,false,https://speccynightly.com/matches/2027-round-20-north-melbourne-vs-richmond
+2027,NMFC,21,GWS,false,ENGIE Stadium,NSW,0.29,0.411,59,true,,false,https://speccynightly.com/matches/2027-round-21-gws-giants-vs-north-melbourne
+2027,NMFC,22,GCFC,true,Marvel Stadium,VIC,0.508,0.637,36,false,,false,https://speccynightly.com/matches/2027-round-22-north-melbourne-vs-gold-coast-suns
+2027,NMFC,23,MELB,true,Marvel Stadium,VIC,0.422,0.554,45,false,,false,https://speccynightly.com/matches/2027-round-23-north-melbourne-vs-melbourne
+2027,NMFC,24,STK,false,Marvel Stadium,VIC,0.359,0.488,51,false,,false,https://speccynightly.com/matches/2027-round-24-st-kilda-vs-north-melbourne
+2027,PORT,1,NMFC,false,Marvel Stadium,VIC,0.414,0.538,46,true,,true,https://speccynightly.com/matches/2027-round-1-north-melbourne-vs-port-adelaide
+2027,PORT,2,MELB,true,Adelaide Oval,SA,0.438,0.563,44,false,6,true,https://speccynightly.com/matches/2027-round-2-port-adelaide-vs-melbourne
+2027,PORT,3,WCE,false,Optus Stadium,WA,0.596,0.708,29,true,8,true,https://speccynightly.com/matches/2027-round-3-west-coast-eagles-vs-port-adelaide
+2027,PORT,4,WB,true,Adelaide Oval,SA,0.414,0.538,46,false,7,true,https://speccynightly.com/matches/2027-round-4-port-adelaide-vs-western-bulldogs
+2027,PORT,5,STK,false,Marvel Stadium,VIC,0.359,0.48,52,true,7,true,https://speccynightly.com/matches/2027-round-5-st-kilda-vs-port-adelaide
+2027,PORT,6,CARL,true,Adelaide Oval,SA,0.385,0.508,49,false,6,true,https://speccynightly.com/matches/2027-round-6-port-adelaide-vs-carlton
+2027,PORT,7,RICH,false,Ninja Stadium,TAS,0.594,0.707,29,true,8,true,https://speccynightly.com/matches/2027-round-7-richmond-vs-port-adelaide
+2027,PORT,8,ADEL,true,Adelaide Oval,SA,0.343,0.463,54,false,5,true,https://speccynightly.com/matches/2027-round-8-port-adelaide-vs-adelaide-crows
+2027,PORT,9,HAW,false,Marvel Stadium,VIC,0.182,0.269,73,true,8,true,https://speccynightly.com/matches/2027-round-9-hawthorn-vs-port-adelaide
+2027,PORT,10,BL,true,Adelaide Oval,SA,0.246,0.35,65,false,7,true,https://speccynightly.com/matches/2027-round-10-port-adelaide-vs-brisbane-lions
+2027,PORT,11,COLL,true,Adelaide Oval,SA,0.411,0.535,46,false,7,true,https://speccynightly.com/matches/2027-round-11-port-adelaide-vs-collingwood
+2027,PORT,13,GCFC,false,People First Stadium,QLD,0.333,0.451,55,true,14,true,https://speccynightly.com/matches/2027-round-13-gold-coast-suns-vs-port-adelaide
+2027,PORT,14,SYD,true,Adelaide Oval,SA,0.301,0.415,58,false,7,true,https://speccynightly.com/matches/2027-round-14-port-adelaide-vs-sydney-swans
+2027,PORT,15,GWS,false,Corroboree Group Oval Manuka,ACT,0.304,0.419,58,true,8,true,https://speccynightly.com/matches/2027-round-15-gws-giants-vs-port-adelaide
+2027,PORT,16,HAW,true,Adelaide Oval,SA,0.323,0.44,56,false,6,true,https://speccynightly.com/matches/2027-round-16-port-adelaide-vs-hawthorn
+2027,PORT,17,MELB,false,Marvel Stadium,VIC,0.267,0.376,62,true,,false,https://speccynightly.com/matches/2027-round-17-melbourne-vs-port-adelaide
+2027,PORT,18,FRE,true,Adelaide Oval,SA,0.288,0.4,60,false,,false,https://speccynightly.com/matches/2027-round-18-port-adelaide-vs-fremantle
+2027,PORT,19,ADEL,false,Adelaide Oval,SA,0.208,0.302,70,false,,false,https://speccynightly.com/matches/2027-round-19-adelaide-crows-vs-port-adelaide
+2027,PORT,20,WCE,true,Adelaide Oval,SA,0.759,0.839,16,false,,false,https://speccynightly.com/matches/2027-round-20-port-adelaide-vs-west-coast-eagles
+2027,PORT,21,GEEL,false,GMHBA Stadium,VIC,0.144,0.217,78,true,,false,https://speccynightly.com/matches/2027-round-21-geelong-cats-vs-port-adelaide
+2027,PORT,22,ESS,true,Adelaide Oval,SA,0.755,0.836,16,false,,false,https://speccynightly.com/matches/2027-round-22-port-adelaide-vs-essendon
+2027,PORT,23,CARL,false,MCG,VIC,0.227,0.326,67,true,,false,https://speccynightly.com/matches/2027-round-23-carlton-vs-port-adelaide
+2027,PORT,24,GCFC,true,Adelaide Oval,SA,0.516,0.637,36,false,,false,https://speccynightly.com/matches/2027-round-24-port-adelaide-vs-gold-coast-suns
+2027,RICH,1,CARL,true,MCG,VIC,0.227,0.499,50,false,,true,https://speccynightly.com/matches/2027-round-1-richmond-vs-carlton
+2027,RICH,2,GCFC,false,People First Stadium,QLD,0.194,0.451,55,true,7,true,https://speccynightly.com/matches/2027-round-2-gold-coast-suns-vs-richmond
+2027,RICH,3,GEEL,false,GMHBA Stadium,VIC,0.078,0.223,78,false,8,true,https://speccynightly.com/matches/2027-round-3-geelong-cats-vs-richmond
+2027,RICH,4,WCE,true,Norwood Oval,SA,0.596,0.834,17,true,6,true,https://speccynightly.com/matches/2027-round-4-richmond-vs-west-coast-eagles
+2027,RICH,5,NMFC,true,MCG,VIC,0.414,0.706,29,false,7,true,https://speccynightly.com/matches/2027-round-5-richmond-vs-north-melbourne
+2027,RICH,6,MELB,false,MCG,VIC,0.155,0.384,62,false,7,true,https://speccynightly.com/matches/2027-round-6-melbourne-vs-richmond
+2027,RICH,7,PORT,true,Ninja Stadium,TAS,0.406,0.699,30,true,8,true,https://speccynightly.com/matches/2027-round-7-richmond-vs-port-adelaide
+2027,RICH,8,STK,false,Marvel Stadium,VIC,0.219,0.488,51,false,6,true,https://speccynightly.com/matches/2027-round-8-st-kilda-vs-richmond
+2027,RICH,9,ESS,true,MCG,VIC,0.591,0.831,17,false,6,true,https://speccynightly.com/matches/2027-round-9-richmond-vs-essendon
+2027,RICH,10,COLL,false,MCG,VIC,0.141,0.358,64,false,8,true,https://speccynightly.com/matches/2027-round-10-collingwood-vs-richmond
+2027,RICH,12,ADEL,true,MCG,VIC,0.208,0.471,53,false,14,true,https://speccynightly.com/matches/2027-round-12-richmond-vs-adelaide-crows
+2027,RICH,13,GWS,true,Marvel Stadium,VIC,0.304,0.598,40,false,7,true,https://speccynightly.com/matches/2027-round-13-richmond-vs-gws-giants
+2027,RICH,14,BL,false,Gabba,QLD,0.069,0.201,80,true,7,true,https://speccynightly.com/matches/2027-round-14-brisbane-lions-vs-richmond
+2027,RICH,15,WCE,true,MCG,VIC,0.604,0.839,16,false,7,true,https://speccynightly.com/matches/2027-round-15-richmond-vs-west-coast-eagles
+2027,RICH,16,ESS,false,Optus Stadium,WA,0.42,0.711,29,true,8,true,https://speccynightly.com/matches/2027-round-16-essendon-vs-richmond
+2027,RICH,17,FRE,false,Optus Stadium,WA,0.084,0.238,76,true,,false,https://speccynightly.com/matches/2027-round-17-fremantle-vs-richmond
+2027,RICH,18,STK,true,MCG,VIC,0.359,0.656,34,false,,false,https://speccynightly.com/matches/2027-round-18-richmond-vs-st-kilda
+2027,RICH,19,SYD,true,MCG,VIC,0.173,0.415,58,false,,false,https://speccynightly.com/matches/2027-round-19-richmond-vs-sydney-swans
+2027,RICH,20,NMFC,false,Marvel Stadium,VIC,0.262,0.546,45,false,,false,https://speccynightly.com/matches/2027-round-20-north-melbourne-vs-richmond
+2027,RICH,21,ADEL,false,Adelaide Oval,SA,0.109,0.294,71,true,,false,https://speccynightly.com/matches/2027-round-21-adelaide-crows-vs-richmond
+2027,RICH,22,HAW,true,MCG,VIC,0.182,0.432,57,false,,false,https://speccynightly.com/matches/2027-round-22-richmond-vs-hawthorn
+2027,RICH,23,WB,false,Marvel Stadium,VIC,0.142,0.36,64,false,,false,https://speccynightly.com/matches/2027-round-23-western-bulldogs-vs-richmond
+2027,RICH,24,COLL,true,MCG,VIC,0.246,0.527,47,false,,false,https://speccynightly.com/matches/2027-round-24-richmond-vs-collingwood
+2027,STK,1,COLL,true,MCG,VIC,0.452,0.527,47,false,,true,https://speccynightly.com/matches/2027-round-1-st-kilda-vs-collingwood
+2027,STK,2,WB,false,Marvel Stadium,VIC,0.295,0.36,64,false,8,true,https://speccynightly.com/matches/2027-round-2-western-bulldogs-vs-st-kilda
+2027,STK,3,MELB,true,Marvel Stadium,VIC,0.48,0.554,45,false,6,true,https://speccynightly.com/matches/2027-round-3-st-kilda-vs-melbourne
+2027,STK,4,GEEL,true,Barossa Park,SA,0.34,0.41,59,true,8,true,https://speccynightly.com/matches/2027-round-4-st-kilda-vs-geelong-cats
+2027,STK,5,PORT,true,Marvel Stadium,VIC,0.641,0.707,29,false,7,true,https://speccynightly.com/matches/2027-round-5-st-kilda-vs-port-adelaide
+2027,STK,6,FRE,false,Optus Stadium,WA,0.188,0.238,76,true,7,true,https://speccynightly.com/matches/2027-round-6-fremantle-vs-st-kilda
+2027,STK,7,NMFC,false,Marvel Stadium,VIC,0.472,0.546,45,false,7,true,https://speccynightly.com/matches/2027-round-7-north-melbourne-vs-st-kilda
+2027,STK,8,RICH,true,Marvel Stadium,VIC,0.781,0.828,17,false,6,true,https://speccynightly.com/matches/2027-round-8-st-kilda-vs-richmond
+2027,STK,9,BL,false,Gabba,QLD,0.157,0.201,80,true,8,true,https://speccynightly.com/matches/2027-round-9-brisbane-lions-vs-st-kilda
+2027,STK,10,GWS,true,Marvel Stadium,VIC,0.525,0.598,40,false,7,true,https://speccynightly.com/matches/2027-round-10-st-kilda-vs-gws-giants
+2027,STK,11,HAW,false,UTAS Stadium,TAS,0.22,0.276,72,true,6,true,https://speccynightly.com/matches/2027-round-11-hawthorn-vs-st-kilda
+2027,STK,12,ESS,false,Marvel Stadium,VIC,0.646,0.711,29,false,8,true,https://speccynightly.com/matches/2027-round-12-essendon-vs-st-kilda
+2027,STK,13,SYD,false,SCG,NSW,0.198,0.249,75,true,7,true,https://speccynightly.com/matches/2027-round-13-sydney-swans-vs-st-kilda
+2027,STK,15,CARL,true,Marvel Stadium,VIC,0.425,0.499,50,false,14,true,https://speccynightly.com/matches/2027-round-15-st-kilda-vs-carlton
+2027,STK,16,WB,true,Marvel Stadium,VIC,0.455,0.529,47,false,7,true,https://speccynightly.com/matches/2027-round-16-st-kilda-vs-western-bulldogs
+2027,STK,17,ADEL,false,Adelaide Oval,SA,0.236,0.294,71,true,,false,https://speccynightly.com/matches/2027-round-17-adelaide-crows-vs-st-kilda
+2027,STK,18,RICH,false,MCG,VIC,0.641,0.707,29,false,,false,https://speccynightly.com/matches/2027-round-18-richmond-vs-st-kilda
+2027,STK,19,GCFC,false,People First Stadium,QLD,0.378,0.451,55,true,,false,https://speccynightly.com/matches/2027-round-19-gold-coast-suns-vs-st-kilda
+2027,STK,20,GEEL,true,Marvel Stadium,VIC,0.34,0.41,59,false,,false,https://speccynightly.com/matches/2027-round-20-st-kilda-vs-geelong-cats
+2027,STK,21,BL,true,Marvel Stadium,VIC,0.285,0.35,65,false,,false,https://speccynightly.com/matches/2027-round-21-st-kilda-vs-brisbane-lions
+2027,STK,22,WCE,true,Marvel Stadium,VIC,0.794,0.839,16,false,,false,https://speccynightly.com/matches/2027-round-22-st-kilda-vs-west-coast-eagles
+2027,STK,23,COLL,false,Marvel Stadium,VIC,0.293,0.358,64,false,,false,https://speccynightly.com/matches/2027-round-23-collingwood-vs-st-kilda
+2027,STK,24,NMFC,true,Marvel Stadium,VIC,0.641,0.706,29,false,,false,https://speccynightly.com/matches/2027-round-24-st-kilda-vs-north-melbourne
+2027,SYD,1,GEEL,true,SCG,NSW,0.598,0.419,58,false,,true,https://speccynightly.com/matches/2027-round-1-sydney-swans-vs-geelong-cats
+2027,SYD,2,ESS,false,MCG,VIC,0.831,0.704,30,true,11,true,https://speccynightly.com/matches/2027-round-2-essendon-vs-sydney-swans
+2027,SYD,3,GWS,true,SCG,NSW,0.748,0.59,41,false,5,true,https://speccynightly.com/matches/2027-round-3-sydney-swans-vs-gws-giants
+2027,SYD,4,COLL,true,Adelaide Oval,SA,0.696,0.527,47,true,7,true,https://speccynightly.com/matches/2027-round-4-sydney-swans-vs-collingwood
+2027,SYD,5,MELB,false,MCG,VIC,0.553,0.376,62,true,7,true,https://speccynightly.com/matches/2027-round-5-melbourne-vs-sydney-swans
+2027,SYD,6,ADEL,true,SCG,NSW,0.648,0.471,53,false,7,true,https://speccynightly.com/matches/2027-round-6-sydney-swans-vs-adelaide-crows
+2027,SYD,7,BL,false,Gabba,QLD,0.342,0.201,80,true,6,true,https://speccynightly.com/matches/2027-round-7-brisbane-lions-vs-sydney-swans
+2027,SYD,8,NMFC,true,SCG,NSW,0.837,0.713,29,false,9,true,https://speccynightly.com/matches/2027-round-8-sydney-swans-vs-north-melbourne
+2027,SYD,9,WCE,false,Optus Stadium,WA,0.833,0.708,29,true,7,true,https://speccynightly.com/matches/2027-round-9-west-coast-eagles-vs-sydney-swans
+2027,SYD,10,HAW,true,SCG,NSW,0.618,0.44,56,false,6,true,https://speccynightly.com/matches/2027-round-10-sydney-swans-vs-hawthorn
+2027,SYD,11,WB,false,Marvel Stadium,VIC,0.529,0.352,65,true,6,true,https://speccynightly.com/matches/2027-round-11-western-bulldogs-vs-sydney-swans
+2027,SYD,13,STK,true,SCG,NSW,0.802,0.664,34,false,17,true,https://speccynightly.com/matches/2027-round-13-sydney-swans-vs-st-kilda
+2027,SYD,14,PORT,false,Adelaide Oval,SA,0.699,0.53,47,true,6,true,https://speccynightly.com/matches/2027-round-14-port-adelaide-vs-sydney-swans
+2027,SYD,15,BL,true,SCG,NSW,0.526,0.35,65,false,6,true,https://speccynightly.com/matches/2027-round-15-sydney-swans-vs-brisbane-lions
+2027,SYD,16,MELB,true,SCG,NSW,0.726,0.563,44,false,7,true,https://speccynightly.com/matches/2027-round-16-sydney-swans-vs-melbourne
+2027,SYD,17,NMFC,false,Marvel Stadium,VIC,0.706,0.538,46,true,,false,https://speccynightly.com/matches/2027-round-17-north-melbourne-vs-sydney-swans
+2027,SYD,18,WCE,true,SCG,NSW,0.915,0.839,16,false,,false,https://speccynightly.com/matches/2027-round-18-sydney-swans-vs-west-coast-eagles
+2027,SYD,19,RICH,false,MCG,VIC,0.827,0.699,30,true,,false,https://speccynightly.com/matches/2027-round-19-richmond-vs-sydney-swans
+2027,SYD,20,GCFC,true,SCG,NSW,0.783,0.637,36,false,,false,https://speccynightly.com/matches/2027-round-20-sydney-swans-vs-gold-coast-suns
+2027,SYD,21,HAW,false,UTAS Stadium,TAS,0.439,0.276,72,true,,false,https://speccynightly.com/matches/2027-round-21-hawthorn-vs-sydney-swans
+2027,SYD,22,CARL,true,SCG,NSW,0.68,0.508,49,false,,false,https://speccynightly.com/matches/2027-round-22-sydney-swans-vs-carlton
+2027,SYD,23,GWS,false,ENGIE Stadium,NSW,0.598,0.419,58,false,,false,https://speccynightly.com/matches/2027-round-23-gws-giants-vs-sydney-swans
+2027,SYD,24,FRE,false,Optus Stadium,WA,0.392,0.238,76,true,,false,https://speccynightly.com/matches/2027-round-24-fremantle-vs-sydney-swans
+2027,WB,1,FRE,false,Optus Stadium,WA,0.282,0.238,76,true,,true,https://speccynightly.com/matches/2027-round-1-fremantle-vs-western-bulldogs
+2027,WB,2,STK,true,Marvel Stadium,VIC,0.705,0.656,34,false,10,true,https://speccynightly.com/matches/2027-round-2-western-bulldogs-vs-st-kilda
+2027,WB,3,ADEL,false,Adelaide Oval,SA,0.344,0.294,71,true,6,true,https://speccynightly.com/matches/2027-round-3-adelaide-crows-vs-western-bulldogs
+2027,WB,4,PORT,false,Adelaide Oval,SA,0.586,0.53,47,true,8,true,https://speccynightly.com/matches/2027-round-4-port-adelaide-vs-western-bulldogs
+2027,WB,5,HAW,true,Marvel Stadium,VIC,0.488,0.432,57,false,6,true,https://speccynightly.com/matches/2027-round-5-western-bulldogs-vs-hawthorn
+2027,WB,6,GWS,false,Corroboree Group Oval Manuka,ACT,0.475,0.419,58,true,8,true,https://speccynightly.com/matches/2027-round-6-gws-giants-vs-western-bulldogs
+2027,WB,7,GCFC,true,Mars Stadium,VIC,0.688,0.637,36,false,7,true,https://speccynightly.com/matches/2027-round-7-western-bulldogs-vs-gold-coast-suns
+2027,WB,8,COLL,false,Marvel Stadium,VIC,0.412,0.358,64,false,5,true,https://speccynightly.com/matches/2027-round-8-collingwood-vs-western-bulldogs
+2027,WB,9,CARL,false,MCG,VIC,0.386,0.333,67,false,9,true,https://speccynightly.com/matches/2027-round-9-carlton-vs-western-bulldogs
+2027,WB,10,NMFC,true,Marvel Stadium,VIC,0.751,0.706,29,false,6,true,https://speccynightly.com/matches/2027-round-10-western-bulldogs-vs-north-melbourne
+2027,WB,11,SYD,true,Marvel Stadium,VIC,0.471,0.415,58,false,5,true,https://speccynightly.com/matches/2027-round-11-western-bulldogs-vs-sydney-swans
+2027,WB,12,MELB,true,Marvel Stadium,VIC,0.61,0.554,45,false,7,true,https://speccynightly.com/matches/2027-round-12-western-bulldogs-vs-melbourne
+2027,WB,13,WCE,false,Optus Stadium,WA,0.753,0.708,29,true,9,true,https://speccynightly.com/matches/2027-round-13-west-coast-eagles-vs-western-bulldogs
+2027,WB,14,GEEL,true,Marvel Stadium,VIC,0.467,0.41,59,false,6,true,https://speccynightly.com/matches/2027-round-14-western-bulldogs-vs-geelong-cats
+2027,WB,16,STK,false,Marvel Stadium,VIC,0.545,0.488,51,false,16,true,https://speccynightly.com/matches/2027-round-16-st-kilda-vs-western-bulldogs
+2027,WB,17,GCFC,false,People First Stadium,QLD,0.508,0.451,55,true,,false,https://speccynightly.com/matches/2027-round-17-gold-coast-suns-vs-western-bulldogs
+2027,WB,18,ADEL,true,Marvel Stadium,VIC,0.528,0.471,53,false,,false,https://speccynightly.com/matches/2027-round-18-western-bulldogs-vs-adelaide-crows
+2027,WB,19,BL,true,Marvel Stadium,VIC,0.403,0.35,65,false,,false,https://speccynightly.com/matches/2027-round-19-western-bulldogs-vs-brisbane-lions
+2027,WB,20,GWS,true,Mars Stadium,VIC,0.652,0.598,40,false,,false,https://speccynightly.com/matches/2027-round-20-western-bulldogs-vs-gws-giants
+2027,WB,21,ESS,false,Marvel Stadium,VIC,0.756,0.711,29,false,,false,https://speccynightly.com/matches/2027-round-21-essendon-vs-western-bulldogs
+2027,WB,22,MELB,false,MCG,VIC,0.439,0.384,62,false,,false,https://speccynightly.com/matches/2027-round-22-melbourne-vs-western-bulldogs
+2027,WB,23,RICH,true,Marvel Stadium,VIC,0.858,0.828,17,false,,false,https://speccynightly.com/matches/2027-round-23-western-bulldogs-vs-richmond
+2027,WB,24,HAW,false,MCG,VIC,0.323,0.276,72,false,,false,https://speccynightly.com/matches/2027-round-24-hawthorn-vs-western-bulldogs
+2027,WCE,1,GCFC,true,Optus Stadium,WA,0.331,0.637,36,false,,true,https://speccynightly.com/matches/2027-round-1-west-coast-eagles-vs-gold-coast-suns
+2027,WCE,2,GWS,false,Corroboree Group Oval Manuka,ACT,0.169,0.419,58,true,6,true,https://speccynightly.com/matches/2027-round-2-gws-giants-vs-west-coast-eagles
+2027,WCE,3,PORT,true,Optus Stadium,WA,0.404,0.707,29,false,8,true,https://speccynightly.com/matches/2027-round-3-west-coast-eagles-vs-port-adelaide
+2027,WCE,4,RICH,false,Norwood Oval,SA,0.404,0.707,29,true,6,true,https://speccynightly.com/matches/2027-round-4-richmond-vs-west-coast-eagles
+2027,WCE,5,FRE,false,Optus Stadium,WA,0.083,0.244,76,false,6,true,https://speccynightly.com/matches/2027-round-5-fremantle-vs-west-coast-eagles
+2027,WCE,6,BL,false,Gabba,QLD,0.066,0.201,80,true,8,true,https://speccynightly.com/matches/2027-round-6-brisbane-lions-vs-west-coast-eagles
+2027,WCE,7,COLL,true,Optus Stadium,WA,0.245,0.535,46,false,7,true,https://speccynightly.com/matches/2027-round-7-west-coast-eagles-vs-collingwood
+2027,WCE,8,MELB,false,MCG,VIC,0.145,0.376,62,true,8,true,https://speccynightly.com/matches/2027-round-8-melbourne-vs-west-coast-eagles
+2027,WCE,9,SYD,true,Optus Stadium,WA,0.167,0.415,58,false,6,true,https://speccynightly.com/matches/2027-round-9-west-coast-eagles-vs-sydney-swans
+2027,WCE,10,GEEL,false,GMHBA Stadium,VIC,0.072,0.217,78,true,7,true,https://speccynightly.com/matches/2027-round-10-geelong-cats-vs-west-coast-eagles
+2027,WCE,11,NMFC,false,Hands Oval,WA,0.412,0.713,29,false,8,true,https://speccynightly.com/matches/2027-round-11-north-melbourne-vs-west-coast-eagles
+2027,WCE,12,CARL,true,Optus Stadium,WA,0.225,0.508,49,false,7,true,https://speccynightly.com/matches/2027-round-12-west-coast-eagles-vs-carlton
+2027,WCE,13,WB,true,Optus Stadium,WA,0.247,0.538,46,false,6,true,https://speccynightly.com/matches/2027-round-13-west-coast-eagles-vs-western-bulldogs
+2027,WCE,15,RICH,false,MCG,VIC,0.396,0.699,30,true,14,true,https://speccynightly.com/matches/2027-round-15-richmond-vs-west-coast-eagles
+2027,WCE,16,ADEL,true,Optus Stadium,WA,0.201,0.471,53,false,6,true,https://speccynightly.com/matches/2027-round-16-west-coast-eagles-vs-adelaide-crows
+2027,WCE,17,ESS,true,Optus Stadium,WA,0.589,0.836,16,false,,false,https://speccynightly.com/matches/2027-round-17-west-coast-eagles-vs-essendon
+2027,WCE,18,SYD,false,SCG,NSW,0.085,0.249,75,true,,false,https://speccynightly.com/matches/2027-round-18-sydney-swans-vs-west-coast-eagles
+2027,WCE,19,FRE,true,Optus Stadium,WA,0.154,0.392,61,false,,false,https://speccynightly.com/matches/2027-round-19-west-coast-eagles-vs-fremantle
+2027,WCE,20,PORT,false,Adelaide Oval,SA,0.241,0.53,47,true,,false,https://speccynightly.com/matches/2027-round-20-port-adelaide-vs-west-coast-eagles
+2027,WCE,21,MELB,true,Optus Stadium,WA,0.266,0.563,44,false,,false,https://speccynightly.com/matches/2027-round-21-west-coast-eagles-vs-melbourne
+2027,WCE,22,STK,false,Marvel Stadium,VIC,0.206,0.48,52,true,,false,https://speccynightly.com/matches/2027-round-22-st-kilda-vs-west-coast-eagles
+2027,WCE,23,HAW,true,Optus Stadium,WA,0.181,0.44,56,false,,false,https://speccynightly.com/matches/2027-round-23-west-coast-eagles-vs-hawthorn
+2027,WCE,24,ESS,false,Marvel Stadium,VIC,0.401,0.704,30,true,,false,https://speccynightly.com/matches/2027-round-24-essendon-vs-west-coast-eagles
