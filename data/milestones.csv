@@ -10,9 +10,9 @@ CD_I996554,Jake Waterman,WCE,goals,198,200,2,2.13,1,https://speccynightly.com/pl
 CD_I296294,Blake Acres,CARL,games,199,200,1,1,1,https://speccynightly.com/players/blake-acres
 CD_I997846,Conor McKenna,BL,games,149,150,1,1,1,https://speccynightly.com/players/conor-mckenna
 CD_I1011659,Tom Powell,NMFC,games,99,100,1,1,1,https://speccynightly.com/players/tom-powell
-CD_I1021031,Luke Nankervis,ADEL,games,49,50,1,1,1,https://speccynightly.com/players/luke-nankervis
 CD_I1012218,Luke Pedlar,PORT,games,49,50,1,1,1,https://speccynightly.com/players/luke-pedlar
 CD_I1020339,Angus Sheldrick,SYD,games,49,50,1,1,1,https://speccynightly.com/players/angus-sheldrick
+CD_I1021031,Luke Nankervis,ADEL,games,49,50,1,1,1,https://speccynightly.com/players/luke-nankervis
 CD_I1027790,Hugo Garcia,STK,games,49,50,1,1,1,https://speccynightly.com/players/hugo-garcia
 CD_I1027899,Nate Caddy,ESS,games,49,50,1,1,1,https://speccynightly.com/players/nate-caddy
 CD_I1011558,Isaiah Dudley,FRE,goals,49,50,1,1.259,1,https://speccynightly.com/players/isaiah-dudley
@@ -26,14 +26,14 @@ CD_I293871,Jack Crisp,COLL,games,298,300,2,1,2,https://speccynightly.com/players
 CD_I291969,Stephen Coniglio,GWS,games,248,250,2,1,2,https://speccynightly.com/players/stephen-coniglio
 CD_I996708,Bailey Dale,WB,games,198,200,2,1,2,https://speccynightly.com/players/bailey-dale
 CD_I1002235,Cam Rayner,BL,goals,198,200,2,1,2,https://speccynightly.com/players/cam-rayner
-CD_I297523,Reilly O'Brien,ADEL,games,148,150,2,1,2,https://speccynightly.com/players/reilly-o-brien
 CD_I1000860,Lachie Schultz,COLL,games,148,150,2,1,2,https://speccynightly.com/players/lachie-schultz
+CD_I297523,Reilly O'Brien,ADEL,games,148,150,2,1,2,https://speccynightly.com/players/reilly-o-brien
 CD_I1009253,Lachie Ash,GWS,games,148,150,2,1,2,https://speccynightly.com/players/lachie-ash
 CD_I993820,Tom Cole,WCE,games,148,150,2,1,2,https://speccynightly.com/players/tom-cole
-CD_I1023167,Brady Hough,WCE,games,98,100,2,1,2,https://speccynightly.com/players/brady-hough
 CD_I991773,Billy Frampton,COLL,games,98,100,2,1,2,https://speccynightly.com/players/billy-frampton
 CD_I1008123,Jake Riccardi,GWS,games,98,100,2,1,2,https://speccynightly.com/players/jake-riccardi
 CD_I1002947,Paul Curtis,NMFC,games,98,100,2,1,2,https://speccynightly.com/players/paul-curtis
+CD_I1023167,Brady Hough,WCE,games,98,100,2,1,2,https://speccynightly.com/players/brady-hough
 CD_I1023270,Marcus Windhager,STK,games,98,100,2,1,2,https://speccynightly.com/players/marcus-windhager
 CD_I1017065,Zac Taylor,ADEL,games,48,50,2,1,2,https://speccynightly.com/players/zac-taylor
 CD_I1017122,Blake Howes,MELB,games,48,50,2,1,2,https://speccynightly.com/players/blake-howes
@@ -107,9 +107,9 @@ CD_I1020371,Jack Williams,WCE,goals,46,50,4,0.75,6,https://speccynightly.com/pla
 CD_I1027875,Darcy Wilson,STK,goals,46,50,4,0.727,6,https://speccynightly.com/players/darcy-wilson
 CD_I1032629,Joe Fonti,GWS,games,44,50,6,1,6,https://speccynightly.com/players/joe-fonti
 CD_I1008083,Connor Idun,GWS,disposals,2370,2500,130,20.826,7,https://speccynightly.com/players/connor-idun
-CD_I1005326,Jackson Mead,PORT,disposals,920,1000,80,12.5,7,https://speccynightly.com/players/jackson-mead
 CD_I294036,George Hewett,CARL,tackles,971,1000,29,4.238,7,https://speccynightly.com/players/george-hewett
 CD_I1018018,Cooper Sharman,STK,disposals,926,1000,74,11.238,7,https://speccynightly.com/players/cooper-sharman
+CD_I1005326,Jackson Mead,PORT,disposals,920,1000,80,12.5,7,https://speccynightly.com/players/jackson-mead
 CD_I1027925,Harvey Thomas,GWS,disposals,881,1000,119,19.227,7,https://speccynightly.com/players/harvey-thomas
 CD_I293581,Lincoln McCarthy,BL,tackles,488,500,12,1.75,7,https://speccynightly.com/players/lincoln-mccarthy
 CD_I1012014,Chad Warner,SYD,tackles,477,500,23,3.591,7,https://speccynightly.com/players/chad-warner
@@ -130,8 +130,8 @@ CD_I1023640,Koltyn Tholstrup,MELB,games,43,50,7,1,7,https://speccynightly.com/pl
 CD_I1011558,Isaiah Dudley,FRE,games,43,50,7,1,7,https://speccynightly.com/players/isaiah-dudley
 CD_I1031988,Cooper Trembath,NMFC,goals,41,50,9,1.391,7,https://speccynightly.com/players/cooper-trembath
 CD_I1004870,Zach Guthrie,GEEL,disposals,2385,2500,115,16,8,https://speccynightly.com/players/zach-guthrie
-CD_I1009208,Matt Rowell,GCFC,tackles,947,1000,53,6.944,8,https://speccynightly.com/players/matt-rowell
 CD_I290627,Dion Prestia,RICH,tackles,977,1000,23,3.059,8,https://speccynightly.com/players/dion-prestia
+CD_I1009208,Matt Rowell,GCFC,tackles,947,1000,53,6.944,8,https://speccynightly.com/players/matt-rowell
 CD_I1013230,Logan McDonald,SYD,disposals,919,1000,81,10.913,8,https://speccynightly.com/players/logan-mcdonald
 CD_I1023275,Seth Campbell,RICH,disposals,881,1000,119,15.609,8,https://speccynightly.com/players/seth-campbell
 CD_I298268,Liam Duggan,WCE,tackles,484,500,16,2,8,https://speccynightly.com/players/liam-duggan
@@ -155,8 +155,8 @@ CD_I1015507,Nasiah Wanganeen-Milera,STK,goals,42,50,8,1.118,8,https://speccynigh
 CD_I1017718,Rhett Bazzo,WCE,games,42,50,8,1,8,https://speccynightly.com/players/rhett-bazzo
 CD_I1019938,Logan Evans,PORT,games,42,50,8,1,8,https://speccynightly.com/players/logan-evans
 CD_I1031913,Jobe Shanahan,WCE,goals,41,50,9,1.261,8,https://speccynightly.com/players/jobe-shanahan
-CD_I1013220,Nathan O'Driscoll,RICH,disposals,849,1000,151,17,9,https://speccynightly.com/players/nathan-o-driscoll
 CD_I997142,Peter Ladhams,SYD,disposals,878,1000,122,14.5,9,https://speccynightly.com/players/peter-ladhams
+CD_I1013220,Nathan O'Driscoll,RICH,disposals,849,1000,151,17,9,https://speccynightly.com/players/nathan-o-driscoll
 CD_I1014026,Kai Lohmann,BL,disposals,894,1000,106,12.741,9,https://speccynightly.com/players/kai-lohmann
 CD_I1020339,Angus Sheldrick,SYD,disposals,826,1000,174,19.5,9,https://speccynightly.com/players/angus-sheldrick
 CD_I1009199,Noah Anderson,GCFC,tackles,468,500,32,3.591,9,https://speccynightly.com/players/noah-anderson
@@ -226,8 +226,8 @@ CD_I295136,Caleb Daniel,NMFC,games,238,250,12,1,12,https://speccynightly.com/pla
 CD_I294508,Aidan Corr,NMFC,games,188,200,12,1,12,https://speccynightly.com/players/aidan-corr
 CD_I1012819,Josh Treacy,FRE,goals,175,200,25,2.111,12,https://speccynightly.com/players/josh-treacy
 CD_I1000963,Harry Morrison,HAW,games,138,150,12,1,12,https://speccynightly.com/players/harry-morrison
-CD_I992468,Rowan Marshall,GEEL,goals,92,100,8,0.667,12,https://speccynightly.com/players/rowan-marshall
 CD_I1004592,Tim English,WB,goals,96,100,4,0.353,12,https://speccynightly.com/players/tim-english
+CD_I992468,Rowan Marshall,GEEL,goals,92,100,8,0.667,12,https://speccynightly.com/players/rowan-marshall
 CD_I1008154,Matthew Cottrell,CARL,games,88,100,12,1,12,https://speccynightly.com/players/matthew-cottrell
 CD_I1008436,Kieren Briggs,RICH,games,88,100,12,1,12,https://speccynightly.com/players/kieren-briggs
 CD_I1027899,Nate Caddy,ESS,goals,75,100,25,2.091,12,https://speccynightly.com/players/nate-caddy
@@ -241,8 +241,8 @@ CD_I1008747,Mykelti Lefau,RICH,goals,37,50,13,1.095,12,https://speccynightly.com
 CD_I1023494,Zane Duursma,MELB,games,38,50,12,1,12,https://speccynightly.com/players/zane-duursma
 CD_I1028554,Isaac Kako,ESS,games,38,50,12,1,12,https://speccynightly.com/players/isaac-kako
 CD_I291790,Adam Treloar,WB,disposals,7291,7500,209,16.6,13,https://speccynightly.com/players/adam-treloar
-CD_I297504,Daniel McStay,COLL,tackles,462,500,38,3.042,13,https://speccynightly.com/players/daniel-mcstay
 CD_I998215,Will Setterfield,ESS,tackles,437,500,63,5.182,13,https://speccynightly.com/players/will-setterfield
+CD_I297504,Daniel McStay,COLL,tackles,462,500,38,3.042,13,https://speccynightly.com/players/daniel-mcstay
 CD_I297373,Marcus Bontempelli,WB,goals,284,300,16,1.292,13,https://speccynightly.com/players/marcus-bontempelli
 CD_I298272,Touk Miller,GCFC,games,237,250,13,1,13,https://speccynightly.com/players/touk-miller
 CD_I1011803,Cody Weightman,WB,games,87,100,13,1,13,https://speccynightly.com/players/cody-weightman
@@ -295,7 +295,7 @@ CD_I294674,Nick Vlastuin,RICH,disposals,4762,5000,238,15.818,16,https://speccyni
 CD_I298280,Jayden Laverde,GWS,disposals,2280,2500,220,14.211,16,https://speccynightly.com/players/jayden-laverde
 CD_I998114,Jack Scrimshaw,HAW,disposals,2229,2500,271,17.333,16,https://speccynightly.com/players/jack-scrimshaw
 CD_I999391,Tom Sparrow,MELB,disposals,2152,2500,348,21.75,16,https://speccynightly.com/players/tom-sparrow
-CD_I1021031,Luke Nankervis,ADEL,disposals,758,1000,242,15.333,16,https://speccynightly.com/players/luke-nankervis
 CD_I298211,Darcy Fort,BL,disposals,832,1000,168,10.769,16,https://speccynightly.com/players/darcy-fort
 CD_I1017720,Jacob van Rooyen,MELB,disposals,816,1000,184,11.909,16,https://speccynightly.com/players/jacob-van-rooyen
+CD_I1021031,Luke Nankervis,ADEL,disposals,758,1000,242,15.333,16,https://speccynightly.com/players/luke-nankervis
 CD_I1028495,Finn O'Sullivan,NMFC,disposals,691,1000,309,19.789,16,https://speccynightly.com/players/finn-o-sullivan

@@ -3,7 +3,7 @@
 
 Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated every week from the live data on [speccynightly.com](https://speccynightly.com/data-license?utm_source=github).
 
-Last update: **2026-12-15** · 41 tables · License: **CC BY 4.0**
+Last update: **2026-12-21** · 41 tables · License: **CC BY 4.0**
 
 ## Quick start
 
@@ -239,7 +239,7 @@ Live JSON: https://speccynightly.com/api/open?part=brownlow-club-splits
 ### brownlow-win-probability
 Brownlow win probability per season since 2022 from 4,000 simulated counts of the vote model, for the top 25 players by expected votes (and anyone else who wins a simulated count); a tie counts as a win for every tied player, so a season can add up to slightly more than 1.
 
-- `data/brownlow-win-probability.csv` (125 rows, 9 columns)
+- `data/brownlow-win-probability.csv` (126 rows, 9 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=brownlow-win-probability
 

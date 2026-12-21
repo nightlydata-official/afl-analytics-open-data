@@ -2,8 +2,8 @@
  "name": "afl-analytics-open-data",
  "title": "AFL Analytics Open Data (Speccy Nightly)",
  "description": "Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated weekly from https://speccynightly.com.",
- "version": "2026.12.15",
- "created": "2026-12-15T19:39:23.680Z",
+ "version": "2026.12.21",
+ "created": "2026-12-21T06:09:43.331Z",
  "homepage": "https://speccynightly.com/data-license",
  "licenses": [
   {
