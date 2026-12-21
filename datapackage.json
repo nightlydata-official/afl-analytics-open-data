@@ -3,7 +3,60 @@
  "title": "AFL Analytics Open Data (Speccy Nightly)",
  "description": "Weekly AFL Elo ratings, match odds, premiership odds, Brownlow vote model and draft pick value. Updated weekly from https://speccynightly.com.",
  "version": "2026.12.21",
- "created": "2026-12-21T06:09:43.331Z",
+ "created": "2026-12-21T10:05:43.484Z",
+ "as_of": "2026-12-21T10:05:40Z",
+ "model_version": "elo:k40-hga60-travel66-reg0.3; brownlow:fit-2026-12-16; code 61bc9a0a",
+ "code_version": "61bc9a0a",
+ "point_in_time": {
+  "as_of_utc": "2026-12-21T10:05:40Z",
+  "data_as_of_utc": "2026-12-21T09:52:50.956Z",
+  "code_version": "61bc9a0a",
+  "model_versions": {
+   "elo": "k40-hga60-travel66-reg0.3",
+   "brownlow": "fit-2026-12-16"
+  },
+  "end_utc_coverage": {
+   "rule": "Recorded from the 2027 season (time our live tracker first saw the game over, polled about every minute during games: the feed's own update time when it falls between two polls, else the poll time); null for earlier games, games still to play and any game whose finish was not seen live. Never estimated.",
+   "start_utc_rule": "Scheduled bounce time of every game from the official fixture, stored in UTC (no estimate); null only while a time is still to be confirmed.",
+   "tables": {
+    "match-odds": {
+     "rows": 207,
+     "with_end_utc": 0,
+     "earliest_end_utc": null
+    },
+    "model-tips": {
+     "rows": 3316,
+     "with_end_utc": 0,
+     "earliest_end_utc": null
+    },
+    "brownlow-tracker": {
+     "rows": 4119,
+     "with_end_utc": 0,
+     "earliest_end_utc": null
+    },
+    "elo-history": {
+     "rows": 6196,
+     "with_end_utc": 0,
+     "earliest_end_utc": null
+    },
+    "fixture-difficulty-games": {
+     "rows": 414,
+     "with_end_utc": 0,
+     "earliest_end_utc": null
+    },
+    "brownlow-match-model": {
+     "rows": 47006,
+     "with_end_utc": 0,
+     "earliest_end_utc": null
+    }
+   }
+  },
+  "note": "This copy is overwritten weekly. Frozen monthly versions with a DOI are on Zenodo (https://doi.org/10.5281/zenodo.24786108): use them for point-in-time research."
+ },
+ "time_coverage": {
+  "start_utc": "Scheduled bounce time of every game from the official fixture, stored in UTC (no estimate); null only while a time is still to be confirmed.",
+  "end_utc": "Recorded from the 2027 season (time our live tracker first saw the game over, polled about every minute during games: the feed's own update time when it falls between two polls, else the poll time); null for earlier games, games still to play and any game whose finish was not seen live. Never estimated."
+ },
  "homepage": "https://speccynightly.com/data-license",
  "licenses": [
   {
@@ -40,6 +93,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Team Elo ratings now (all games since 2012, with the off-season regression applied before a new season).",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -72,6 +126,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Win probability and expected margin for every remaining game of the season, from the Elo model.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 0,
+    "rows": 207,
+    "earliest_end_utc": null
+   },
    "schema": {
     "fields": [
      {
@@ -86,8 +146,9 @@
      },
      {
       "name": "start_utc",
-      "description": "Start (UTC)",
-      "type": "string"
+      "description": "Scheduled bounce time of the game in UTC (ISO 8601), from the official fixture; empty while the time is still to be confirmed",
+      "type": "datetime",
+      "format": "any"
      },
      {
       "name": "home",
@@ -118,6 +179,12 @@
       "name": "url",
       "description": "Page with more detail on the source site",
       "type": "string"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time the game finished in UTC (ISO 8601), as first recorded by our live tracker (from the 2027 season, about one-minute precision); empty when not recorded or not yet played. Never estimated",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -129,6 +196,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every game since 2012 as the Elo model saw it before the bounce: home win probability, expected margin, the tip and the result.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 0,
+    "rows": 3316,
+    "earliest_end_utc": null
+   },
    "schema": {
     "fields": [
      {
@@ -185,6 +258,18 @@
       "name": "correct",
       "description": "1 if the model's pick was right, 0 if wrong, 0.5 for a draw",
       "type": "number"
+     },
+     {
+      "name": "start_utc",
+      "description": "Scheduled bounce time of the game in UTC (ISO 8601), from the official fixture; empty while the time is still to be confirmed",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time the game finished in UTC (ISO 8601), as first recorded by our live tracker (from the 2027 season, about one-minute precision); empty when not recorded or not yet played. Never estimated",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -196,6 +281,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Premiership, top-4 and finals odds per club after each round, from 6,000 simulated seasons including the finals series.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -248,6 +334,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Predicted Brownlow votes per player per season from the Speccy Nightly vote model, with the real votes once counted.",
+   "data_as_of": "2026-12-21T09:33:03.398Z",
    "schema": {
     "fields": [
      {
@@ -310,6 +397,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Brownlow model backtest: predicted against real winner, rank of the real winner and top-10 overlap per season.",
+   "data_as_of": "2026-12-16T16:38:16.757Z",
    "schema": {
     "fields": [
      {
@@ -367,6 +455,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Draft pick value curve: expected AFL games in the first five seasons for each National Draft pick number since 2011.",
+   "data_as_of": "2026-12-20T13:01:35.894Z",
    "schema": {
     "fields": [
      {
@@ -399,6 +488,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "National Draft returns per club since 2011: games played against what the pick numbers usually return.",
+   "data_as_of": "2026-12-20T13:01:35.894Z",
    "schema": {
     "fields": [
      {
@@ -441,6 +531,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every club's win-loss record at every ground since 2012, finals included.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -503,6 +594,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Career milestones players are closest to (games, goals, disposals, tackles), with the season pace.",
+   "data_as_of": "2026-12-21T08:17:03.107Z",
    "schema": {
     "fields": [
      {
@@ -565,6 +657,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Brownlow Night Tracker: the model's 3-2-1 for every home-and-away game of each season (the three players with the most expected votes), with the real votes once counted.",
+   "data_as_of": "2026-12-21T09:33:03.398Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 0,
+    "rows": 4119,
+    "earliest_end_utc": null
+   },
    "schema": {
     "fields": [
      {
@@ -611,6 +709,18 @@
       "name": "real_votes",
       "description": "Real votes",
       "type": "integer"
+     },
+     {
+      "name": "start_utc",
+      "description": "Scheduled bounce time of the game in UTC (ISO 8601), from the official fixture; empty while the time is still to be confirmed",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time the game finished in UTC (ISO 8601), as first recorded by our live tracker (from the 2027 season, about one-minute precision); empty when not recorded or not yet played. Never estimated",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -622,6 +732,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Player Radar: position percentiles (our calculation, no raw AFL stats) on eight axes (disposals, contested possessions, clearances, inside 50s, tackles, marks, score involvements, metres gained) for every player with 6+ games in the latest season.",
+   "data_as_of": "2026-11-25T15:14:07.753Z",
    "schema": {
     "fields": [
      {
@@ -719,6 +830,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Club eras: every club's ladder finish, record, percentage, finals result, end-of-season Elo rating and coach for each season since 2012.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -806,6 +918,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Elo history: one row per club per game played since 2012 (finals included), with both clubs' Elo before the bounce, the ground edge, win probability, expected margin, the score and the Elo after.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 0,
+    "rows": 6196,
+    "earliest_end_utc": null
+   },
    "schema": {
     "fields": [
      {
@@ -912,6 +1030,18 @@
       "name": "elo_change",
       "description": "Elo rating change",
       "type": "number"
+     },
+     {
+      "name": "start_utc",
+      "description": "Scheduled bounce time of the game in UTC (ISO 8601), from the official fixture; empty while the time is still to be confirmed",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time the game finished in UTC (ISO 8601), as first recorded by our live tracker (from the 2027 season, about one-minute precision); empty when not recorded or not yet played. Never estimated",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -923,6 +1053,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Elo model record per season since 2012: games, correct tips (a draw counts as correct), accuracy, bits, mean absolute margin error and Brier score, with home-and-away and finals splits.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -990,6 +1121,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Elo model record per round since 2012: games, correct tips, accuracy, bits and mean absolute margin error for every round and finals week.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1042,6 +1174,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Elo model calibration per season since 2012: games grouped by the favourite's pre-game win probability in 5-point bands, with the mean predicted probability and how often the favourite actually won.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1094,6 +1227,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Each club's season against the Elo model since 2012: expected wins from pre-game probabilities, wins above expected, record as favourite and as underdog (upset wins), average real and expected margin.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1186,6 +1320,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Strength of schedule per club per season since 2012 (home-and-away): average pre-game Elo of opponents, wins a 1500-rated team would expect from the same fixture and venues, the edge against the league mean and a hardest-draw rank.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1243,6 +1378,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Every ground used since 2012: games, seasons, finals, average total score and winning margin, home win rate, and the real home margin against the margin the Elo model expected.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1330,6 +1466,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Head-to-head record of every club against every other club since 2012 (finals included): games, wins, losses, draws, points for and against, finals meetings, first and last meeting.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1412,6 +1549,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Club season splits since 2012 (finals included): home and away records, interstate games and wins, close games (12 points or less), wins and losses by 40+ points, longest winning and losing streaks.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1509,6 +1647,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The AFL ladder after every completed home-and-away round since 2012: position, played, wins, losses, draws, premiership points, points for and against, percentage.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1581,6 +1720,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "League summary per season since 2012: games, average total score and winning margin, goals and behinds per game, goal accuracy, home win rate, draws, share of close games, minor premier, premiers and runner-up.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1668,6 +1808,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Projected ladder for the coming season from 10,000 Elo simulations of the fixture: expected wins and position, minor premiership, top-4, top-8 and wooden spoon chances, the probability of every finishing position, and the projected own draft pick with its value on our pick curve.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1865,6 +2006,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Fixture difficulty for the coming season, one row per club: wins a 1500-rated team would expect from the club's exact fixture, the edge against the league mean, a hardest-draw rank, interstate trips, double-up opponents and difficulty by six-round block.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
    "schema": {
     "fields": [
      {
@@ -1952,6 +2094,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Fixture difficulty for the coming season, one row per club per game: opponent, venue, the club's Elo win probability, a 1500-rated team's win probability, difficulty 0-100, interstate trip and days of rest.",
+   "data_as_of": "2026-12-21T09:22:42.090Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 0,
+    "rows": 414,
+    "earliest_end_utc": null
+   },
    "schema": {
     "fields": [
      {
@@ -2023,6 +2171,18 @@
       "name": "url",
       "description": "Page with more detail on the source site",
       "type": "string"
+     },
+     {
+      "name": "start_utc",
+      "description": "Scheduled bounce time of the game in UTC (ISO 8601), from the official fixture; empty while the time is still to be confirmed",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time the game finished in UTC (ISO 8601), as first recorded by our live tracker (from the 2027 season, about one-minute precision); empty when not recorded or not yet played. Never estimated",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -2034,6 +2194,12 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Brownlow vote model for every player in every home-and-away game since 2022: expected votes and the probability of 3, 2 and 1 votes, with the real votes once counted.",
+   "data_as_of": "2026-12-21T09:33:03.398Z",
+   "end_utc_coverage": {
+    "rows_with_end_utc": 0,
+    "rows": 47006,
+    "earliest_end_utc": null
+   },
    "schema": {
     "fields": [
      {
@@ -2090,6 +2256,18 @@
       "name": "real_votes",
       "description": "Real votes",
       "type": "integer"
+     },
+     {
+      "name": "start_utc",
+      "description": "Scheduled bounce time of the game in UTC (ISO 8601), from the official fixture; empty while the time is still to be confirmed",
+      "type": "datetime",
+      "format": "any"
+     },
+     {
+      "name": "end_utc",
+      "description": "Time the game finished in UTC (ISO 8601), as first recorded by our live tracker (from the 2027 season, about one-minute precision); empty when not recorded or not yet played. Never estimated",
+      "type": "datetime",
+      "format": "any"
      }
     ]
    }
@@ -2101,6 +2279,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Brownlow vote model per club per season since 2022: total predicted votes, real votes once counted, and the club's top player by predicted and by real votes.",
+   "data_as_of": "2026-12-21T09:33:03.398Z",
    "schema": {
     "fields": [
      {
@@ -2158,6 +2337,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Brownlow win probability per season since 2022 from 4,000 simulated counts of the vote model, for the top 25 players by expected votes (and anyone else who wins a simulated count); a tie counts as a win for every tied player, so a season can add up to slightly more than 1.",
+   "data_as_of": "2026-12-21T09:33:03.398Z",
    "schema": {
     "fields": [
      {
@@ -2215,6 +2395,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Player similarity for every player with 8+ games in the latest season: the five closest player-seasons since 2012 on a standardised 16-measure profile, with a 0-100 match score and shared strengths (no raw stats).",
+   "data_as_of": "2026-11-25T15:14:07.753Z",
    "schema": {
     "fields": [
      {
@@ -2287,6 +2468,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Player grades per season since 2012 (our calculation, no raw stats): each player with 6+ games graded 0-100 as the mean percentile on the seven measures of his position, with tier and rank among his position.",
+   "data_as_of": "2026-11-25T15:14:07.753Z",
    "schema": {
     "fields": [
      {
@@ -2354,6 +2536,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Career milestones reached each season since 2012 (games, goals, disposals, tackles): one row per player, stat and milestone passed in that season.",
+   "data_as_of": "2026-11-25T15:14:07.753Z",
    "schema": {
     "fields": [
      {
@@ -2396,6 +2579,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Draft pick value curves for National Draft picks 1-80: expected AFL games after 1 to 5 seasons for each pick number, and a value index with pick 1 = 1000.",
+   "data_as_of": "2026-12-20T13:01:35.894Z",
    "schema": {
     "fields": [
      {
@@ -2443,6 +2627,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "National Draft returns per draft year since 2011: picks compared, seasons counted, games played against what the pick numbers usually return, and how many picks played a game.",
+   "data_as_of": "2026-12-20T13:01:35.894Z",
    "schema": {
     "fields": [
      {
@@ -2490,6 +2675,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Our model's projected averages for the coming season in SuperCoach and AFL Fantasy for every listed player, with a low-high range and our estimated SuperCoach starting price (no official averages or prices).",
+   "data_as_of": "2026-12-21T08:40:03.808Z",
    "schema": {
     "fields": [
      {
@@ -2552,6 +2738,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Backtest of our fantasy projection model per game and season: mean absolute error and correlation against last-season baselines, and the share of projections within 10 points.",
+   "data_as_of": "2026-12-21T08:40:03.808Z",
    "schema": {
     "fields": [
      {
@@ -2609,6 +2796,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "Captain picks for every round of the coming season: the top 10 by our projected SuperCoach average times an opponent factor, with the opponent and home or away.",
+   "data_as_of": "2026-12-21T08:40:03.808Z",
    "schema": {
     "fields": [
      {
@@ -2676,6 +2864,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "AFLW club seasons since 2017: ladder finish, record, premiership points, percentage, finals games and wins, finals result and premiership for every club and season.",
+   "data_as_of": "2026-12-21T09:21:18.864Z",
    "schema": {
     "fields": [
      {
@@ -2763,6 +2952,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "The AFLW ladder after every completed home-and-away round since 2017: position, played, wins, losses, draws, premiership points, points for and against, percentage.",
+   "data_as_of": "2026-12-21T09:21:18.864Z",
    "schema": {
     "fields": [
      {
@@ -2840,6 +3030,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "description": "AFLW head-to-head record of every club against every other club since 2017 (finals included): games, wins, losses, draws, points for and against, finals meetings, first and last meeting.",
+   "data_as_of": "2026-12-21T09:21:18.864Z",
    "schema": {
     "fields": [
      {

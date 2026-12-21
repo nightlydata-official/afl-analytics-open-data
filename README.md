@@ -43,14 +43,14 @@ Live JSON: https://speccynightly.com/api/open?part=elo
 ### match-odds
 Win probability and expected margin for every remaining game of the season, from the Elo model.
 
-- `data/match-odds.csv` (207 rows, 9 columns)
+- `data/match-odds.csv` (207 rows, 10 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=match-odds
 
 ### model-tips
 Every game since 2012 as the Elo model saw it before the bounce: home win probability, expected margin, the tip and the result.
 
-- `data/model-tips.csv` (3316 rows, 11 columns)
+- `data/model-tips.csv` (3316 rows, 13 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=model-tips
 
@@ -106,7 +106,7 @@ Live JSON: https://speccynightly.com/api/open?part=milestones
 ### brownlow-tracker
 Brownlow Night Tracker: the model's 3-2-1 for every home-and-away game of each season (the three players with the most expected votes), with the real votes once counted.
 
-- `data/brownlow-tracker.csv` (4119 rows, 9 columns)
+- `data/brownlow-tracker.csv` (4119 rows, 11 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=brownlow-tracker
 
@@ -127,7 +127,7 @@ Live JSON: https://speccynightly.com/api/open?part=club-eras
 ### elo-history
 Elo history: one row per club per game played since 2012 (finals included), with both clubs' Elo before the bounce, the ground edge, win probability, expected margin, the score and the Elo after.
 
-- `data/elo-history.csv` (6196 rows, 21 columns)
+- `data/elo-history.csv` (6196 rows, 23 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=elo-history
 
@@ -218,14 +218,14 @@ Live JSON: https://speccynightly.com/api/open?part=fixture-difficulty
 ### fixture-difficulty-games
 Fixture difficulty for the coming season, one row per club per game: opponent, venue, the club's Elo win probability, a 1500-rated team's win probability, difficulty 0-100, interstate trip and days of rest.
 
-- `data/fixture-difficulty-games.csv` (414 rows, 14 columns)
+- `data/fixture-difficulty-games.csv` (414 rows, 16 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=fixture-difficulty-games
 
 ### brownlow-match-model
 Brownlow vote model for every player in every home-and-away game since 2022: expected votes and the probability of 3, 2 and 1 votes, with the real votes once counted.
 
-- `data/brownlow-match-model.csv` (47006 rows, 11 columns)
+- `data/brownlow-match-model.csv` (47006 rows, 13 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=brownlow-match-model
 
@@ -319,6 +319,21 @@ AFLW head-to-head record of every club against every other club since 2017 (fina
 - `data/aflw-head-to-head.csv` (306 rows, 13 columns)
 
 Live JSON: https://speccynightly.com/api/open?part=aflw-head-to-head
+
+## Point-in-time and versions
+
+- Data as of: **2026-12-21T10:05:40Z** (time of this export, UTC). Each table reflects Speccy Nightly's live data at that moment; the most recent data refresh behind these tables was 2026-12-21T09:33:03.398Z (per table: `datapackage.json`, field `data_as_of`).
+- Model version: `elo:k40-hga60-travel66-reg0.3; brownlow:fit-2026-12-16; code 61bc9a0a` (model identifiers published by the site's open API and the short hash of the site code in production when the export ran). The same value is in `datapackage.json` (`model_version`).
+- This GitHub / Hugging Face / Kaggle copy is **overwritten every week** and current-season tables are recomputed, so figures can change between weeks (late corrections, model retraining). For point-in-time research (backtests, reproducible papers) use the **monthly Zenodo versions**: each one is frozen, never edited, and has its own DOI (all versions: https://doi.org/10.5281/zenodo.24786108).
+- Game, match and fight times: `start_utc` and `end_utc` are ISO 8601 UTC. `end_utc` is filled only from a recorded time (never estimated) and is empty when unknown or when the game has not finished.
+  - start_utc: Scheduled bounce time of every game from the official fixture, stored in UTC (no estimate); null only while a time is still to be confirmed.
+  - end_utc: Recorded from the 2027 season (time our live tracker first saw the game over, polled about every minute during games: the feed's own update time when it falls between two polls, else the poll time); null for earlier games, games still to play and any game whose finish was not seen live. Never estimated.
+  - `match-odds`: end_utc filled in 0 of 207 rows
+  - `model-tips`: end_utc filled in 0 of 3316 rows
+  - `brownlow-tracker`: end_utc filled in 0 of 4119 rows
+  - `elo-history`: end_utc filled in 0 of 6196 rows
+  - `fixture-difficulty-games`: end_utc filled in 0 of 414 rows
+  - `brownlow-match-model`: end_utc filled in 0 of 47006 rows
 
 ## How to cite
 DOI: [10.5281/zenodo.24786108](https://doi.org/10.5281/zenodo.24786108) (Zenodo, always resolves to the latest version)

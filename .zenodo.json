@@ -11,6 +11,7 @@
  "license": "cc-by-4.0",
  "access_right": "open",
  "version": "2026.12.21",
+ "notes": "Data as of 2026-12-21T10:05:40Z (UTC). Model version: elo:k40-hga60-travel66-reg0.3; brownlow:fit-2026-12-16; code 61bc9a0a. This Zenodo version is frozen: use it for point-in-time research.",
  "keywords": [
   "football",
   "sports",
